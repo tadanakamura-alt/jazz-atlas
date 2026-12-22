@@ -38,7 +38,7 @@ async function album(id,alive,show,busy){const k='a-'+id;let d=await load(k);if(
   const main=new Set(d.c.map(c=>c[0]));for(const m of r.media||[])for(const t of m.tracks||[])for(const [i,n] of cr(t))if(!main.has(i)&&!VA.has(i)){const e=p[i]??={i,n,r:new Set(),c:0};e.c++;if(!e.r.size)e.r.add('featured')}
   d.label=(r['label-info']||[]).map(l=>l.label?.name).find(n=>n&&n!=='[no label]')||'';d.tr=(r.media||[]).flatMap(m=>(m.tracks||[]).map(t=>[t.title,cr(t)])).slice(0,60)}
  d.p=Object.values(p).map(e=>({...e,r:[...e.r]})).sort((a,b)=>b.c-a.c);
- d.q=[...x.releases,g].flatMap(r=>r.relations||[]).map(y=>y.url?.resource).find(u=>/^https:\/\/www\.qobuz\.com\//.test(u||''))||'';d.full=1;await keep(k,d);show(d)}
+ d.q=[...x.releases,g].flatMap(r=>r.relations||[]).map(y=>y.url?.resource).find(u=>/^https:\/\/(www|open|play)\.qobuz\.com\/(.*\/)?album\//.test(u||''))||'';d.full=1;await keep(k,d);show(d)}
 const search=async(v,alive,show,busy)=>{const q=encodeURIComponent(v),k='s-'+v.toLowerCase();const c=mem.get(k);if(c)return show(c);
  const a=await get(`artist?query=${q}&dismax=true&limit=12`,alive,busy),o={a:a.artists.filter(x=>x.score>45&&!VA.has(x.id)).map(x=>({i:x.id,n:x.name,d:x.disambiguation||'',cc:x.country||'',s:x.score,al:(x.aliases||[]).map(z=>z.name)}))};show(o);
  const g=await get(`release-group?query=${q}&dismax=true&limit=12`,alive,busy);o.g=g['release-groups'].filter(x=>x.score>45).map(x=>rg(x,cr(x)));mem.set(k,o);show(o)};
