@@ -19,7 +19,7 @@ for(const id of ids){recOf[R[id].mb]=id;for(const [i,n] of R[id].c||[])nameOf[i]
 const who=(n,i)=>i&&!L.VA.has(i)?`<a href="#p-${i}">${E(nameOf[i]||n)}</a>`:E(n),nm=(i,n)=>nameOf[i]||n;
 const been=i=>st.vis.includes(i);
 /* ---- 保存（この端末のみ） ---- */
-const KEY='jazz-atlas-1',FAV=['Nujabes','Shing02','Bill Evans','Alfa Mist','Robert Glasper','Keith Jarrett','Ashley Henry','Uyama Hiroto'],blank=()=>({path:[],r:{},trail:[],vis:[],nm:{},al:{},fav:FAV.map(n=>[pid(n),n])});let st=blank();
+const KEY='jazz-atlas-1',FAV=['Nujabes','Shing02','Bill Evans','Alfa Mist','Robert Glasper','Keith Jarrett','Ashley Henry','Uyama Hiroto'],blank=()=>({path:[],r:{},trail:[],vis:[],nm:{},al:{},qa:{},fav:FAV.map(n=>[pid(n),n])});let st=blank();
 /* 自分で開いた盤は R に加え、断面にも載せる */
 const reg=a=>{R[a.i]??={id:a.i,t:a.t,by:a.by,y:a.y,mb:a.i,people:[],ja:'',live:1}};
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&Array.isArray(v.path)){st={...st,...v};for(const i in st.al)reg({...st.al[i],i});st.path=st.path.filter(i=>R[i]);st.trail=st.trail.filter(k=>st.nm[k])}}catch{}
@@ -38,6 +38,13 @@ const DROID=/Android/i.test(navigator.userAgent)||(/Linux/.test(navigator.userAg
 const qlink=(path,web)=>DROID?`href="${E(`intent://open.qobuz.com/${path}#Intent;scheme=https;package=com.qobuz.music;S.browser_fallback_url=${encodeURIComponent(web)};end`)}"`:`href="${E(web)}" target="_blank" rel="noopener"`;
 const qAlbum=u=>{const id=u.split(/[?#]/)[0].replace(/\/$/,'').split('/').pop();return qlink('album/'+id,/^https:\/\/www\./.test(u)?u:'https://www.qobuz.com/jp-ja/album/-/'+id)};
 const qFind=(...x)=>qlink('search/'+qurl(...x),'https://www.qobuz.com/jp-ja/search/albums/'+qurl(...x));
+/* 人は番号がわかればアプリのアーティストページへ直行。順に：自分で貼った番号、確認済みの表、MusicBrainzの登録 */
+const qnum=u=>(/qobuz\.com\/(?:[^\s?#]*\/)?(?:interpreter\/[^\/\s?#]+|artist)\/(\d+)/.exec(u)||[])[1]||'';
+const qid=(i,d)=>st.qa[i]||window.QOBUZ[i]||d?.qa||'';
+const qslug=n=>n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const qweb=n=>/^[\x00-\u024f\u2010-\u2019]+$/.test(n)&&qslug(n)?`https://www.qobuz.com/jp-ja/interpreter/${qslug(n)}/download-streaming-albums`:`https://www.qobuz.com/jp-ja/search/artists/${qurl(n)}`;
+const qwho=(i,n,d)=>{const q=qid(i,d);return q?`<a class="btn" ${qlink('artist/'+q,'https://www.qobuz.com/jp-ja/interpreter/-/'+q)}>Qobuzで開く</a>`:`<a class="btn" ${qFind(n)}>Qobuzで探す</a>`};
+const qset=(i,n,d)=>`<details class="qs"><summary>${qid(i,d)?'Qobuzで違う人が開くとき':'次からQobuzのこの人のページを直接開く'}</summary><ol><li><a href="${E(qweb(n))}" target="_blank" rel="noopener">Qobuzのページ</a>か、アプリの「シェア」で、この人のリンクをコピーする</li><li>ここに貼って保存する</li></ol><div class="qf"><input id="qv" type="text" inputmode="url" autocomplete="off" placeholder="https://open.qobuz.com/artist/…" aria-label="Qobuzのアーティストのリンク"><button class="btn" data-qs="${i}">保存する</button>${st.qa[i]?`<button class="btn alt" data-qx="${i}">貼ったリンクを消す</button>`:''}</div><p class="sub" id="qm" role="status"></p></details>`;
 const qb=(r,alt='')=>`<a class="btn ${alt}" ${r.q?qAlbum(r.q):qFind(r.by,r.t)}>${r.q?'Qobuzで聴く':'Qobuzで探す'}</a>`;
 const qn=r=>r.q?'Qobuzに商品ページがあることを確認済み（2026年12月）。日本での配信は開いて確かめてください。':'Qobuzでの配信は未確認です。検索を開きます。';
 const react=id=>`<div class="react" data-r="${id}">${[['like','また聴く'],['later','あとで'],['no','いまは違う']].map(([k,l])=>`<button aria-pressed="${st.r[id]===k}" data-k="${k}">${l}</button>`).join('')}</div>`;
@@ -79,7 +86,7 @@ let note='';const load=`<p class="load" role="status">MusicBrainzに問い合わ
 function person(id,d){const n=nm(id,d?.n||''),here=ids.filter(i=>R[i].people.some(p=>pid(p.n)===id)||(R[i].c||[]).some(c=>c[0]===id));
  d??={id,n,own:[],feat:[],rel:[]};const nx=near(d);let land='';try{land=d.cc&&d.cc.length===2&&!/^X/.test(d.cc)?new Intl.DisplayNames(['ja'],{type:'region'}).of(d.cc):''}catch{}
  const life=d.b0?(d.gr?`${d.b0}年結成`:`${d.b0}年生まれ`)+(d.b1?`、${d.b1}年${d.gr?'まで活動':'没'}`:''):'';
- return trail()+`<section class="band ph"><div class="in"><h1>${E(n||'　')}</h1><p class="sub">${E([land,life,d.dis].filter(Boolean).join('　'))}</p><div class="acts" style="margin-top:18px"><a class="btn" ${qFind(n)}>Qobuzで探す</a>${n?star(id,n):''}</div>${status(d)}</div></section>`
+ return trail()+`<section class="band ph"><div class="in"><h1>${E(n||'　')}</h1><p class="sub">${E([land,life,d.dis].filter(Boolean).join('　'))}</p><div class="acts" style="margin-top:18px">${qwho(id,n,d)}${n?star(id,n):''}</div>${n?qset(id,n,d):''}${status(d)}</div></section>`
  +(nx.length?`<section class="band go"><div class="in"><h2>次に掘る人</h2><div class="pc">${nx.slice(0,6).map(e=>pcard(e.i,e.n,e.t)).join('')}</div>${nx.length>6?`<details><summary>ほか${nx.length-6}人</summary><div class="pc">${nx.slice(6,60).map(e=>pcard(e.i,e.n,e.t)).join('')}</div></details>`:''}</div></section>`:'')
  +(here.length?`<section class="band"><div class="in"><h2>解説つきの盤</h2><div class="row" style="margin-top:18px">${here.map(i=>`<a href="#r-${i}">${cov(R[i])}<span class="cap">${E(R[i].t)}<br>${R[i].y}</span></a>`).join('')}</div></div></section>`:'')
  +(d.own.length||d.feat.length||d.full?`<section class="band"><div class="in two even"><div><h2>本人の作品</h2>${d.own.length?`<p class="sub" style="margin-top:6px">盤を開くと、参加者を調べられます。</p>${list(d.own)}`:'<p class="prose">本人名義の作品は登録がありません。</p>'}${d.more?`<p class="sub">ほかに${d.more}作の登録があります。</p>`:''}</div><div>${d.feat.length?`<h2>ほかの人の作品に参加</h2>${list(d.feat)}`:''}</div></div><p class="sub in" style="margin-top:28px">いまMusicBrainzに登録されている情報です。抜けや誤りがあるかもしれません。<a href="https://musicbrainz.org/artist/${id}" target="_blank" rel="noopener">MusicBrainzで見る</a></p></section>`:'')}
@@ -125,7 +132,7 @@ function light(n){const b=[...document.querySelectorAll('#chips button')],on=n&&
  if(v){const y=v.map(i=>R[i].y);$('#say').innerHTML=`${E(n)}は、この地層の${v.length}枚に、${Math.min(...y)}年から${Math.max(...y)}年まで現れます。${pid(n)?`<a href="#p-${pid(n)}">${E(n)}をさらに掘る</a>`:''}`}else if($('#say'))$('#say').textContent=''}
 let turn=0;const FAIL='<p class="load stop" role="alert">MusicBrainzから取得できませんでした。混み合っているか、通信が切れています。<button data-retry>もう一度試す</button></p>';
 /* 届いた分だけ描き直す。読んでいる位置と開いた一覧は保つ */
-function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let cur,first=1;const paint=()=>{const y=scrollY,op=[...app.querySelectorAll('details')].map(x=>x.open);app.innerHTML=draw(id,cur)+FOOT;app.querySelectorAll('details').forEach((x,i)=>x.open=!!op[i]);scrollTo(0,y)};
+function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let cur,first=1;const paint=()=>{const y=scrollY,op=[...app.querySelectorAll('details')].map(x=>x.open),qv=$('#qv')?.value,qf=document.activeElement?.id==='qv';app.innerHTML=draw(id,cur)+FOOT;app.querySelectorAll('details').forEach((x,i)=>x.open=!!op[i]);if(qv&&$('#qv'))$('#qv').value=qv;if(qf)$('#qv')?.focus();scrollTo(0,y)};
  paint();L[kind](id,alive,d=>{if(!alive())return;cur=d;note='';if(first){first=0;seen(d)}paint()},()=>{if(alive()&&!note){note='<p class="load" role="status">MusicBrainzが混み合っています。順番を待っています</p>';paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){note=FAIL;paint()}})}
 const FOOT='<footer class="foot">JAZZ ATLAS（仮称）構想試作。盤の情報は実在の資料に基づき、解釈は区別して表示しています。<a href="#about">典拠と確かめ方</a></footer>';
 const UU=/^[0-9a-f]{8}-[0-9a-f-]{27}$/;
@@ -145,10 +152,12 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
  if(b.id==='open'){const a=$('#ans'),o=a.hidden;a.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'答えを閉じる':'聴いたので、答えを見る'}
  else if('retry' in b.dataset){const f=$('#fq');f?f.dispatchEvent(new Event('input',{bubbles:true})):go()}
  else if(b.dataset.fav){const i=b.dataset.fav,on=st.fav.some(f=>f[0]===i);st.fav=on?st.fav.filter(f=>f[0]!==i):[[i,b.dataset.name],...st.fav];save();b.outerHTML=star(i,b.dataset.name)}
+ else if(b.dataset.qs){const q=qnum($('#qv').value);if(q){st.qa[b.dataset.qs]=q;save();go()}else $('#qm').textContent='アーティストのリンクではないようです。アドレスに interpreter か artist と、番号が入っているものを貼ってください。'}
+ else if(b.dataset.qx){delete st.qa[b.dataset.qx];save();go()}
  else if(b.dataset.n)light(b.dataset.n);
  else if(b.dataset.k){const d=b.parentElement.dataset.r;st.r[d]===b.dataset.k?delete st.r[d]:st.r[d]=b.dataset.k;save();b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',st.r[d]===x.dataset.k));if(location.hash==='#cut'){const y=scrollY;app.innerHTML=cut();plot();scrollTo(0,y)}}
  else if(b.id==='keep'){const t=C.tours.find(x=>'#t-'+x.id===location.hash);for(const [i] of t.s)if(st.path.at(-1)!==i)st.path.push(i);save();location.hash='cut'}
- else if(b.id==='reset'){for(const i in st.al)delete R[i];st={...blank(),fav:st.fav};save();go()}});
+ else if(b.id==='reset'){for(const i in st.al)delete R[i];st={...blank(),fav:st.fav,qa:st.qa};save();go()}});
 addEventListener('hashchange',go);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(plot,120)});
 window.ATLAS={R,edges,nb,next,near,get st(){return st}};save();go();
 }
