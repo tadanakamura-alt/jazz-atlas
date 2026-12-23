@@ -54,6 +54,7 @@ const nuj='1595addf-f76b-450a-a097-af852ff35f27',evans='8247a3f2-3a8e-4256-b322-
 [nuj,'f9288855-58f9-42ed-8001-6edc34d2f00a','アニメ『サムライチャンプルー』の音楽を、二人とも担当しています。ここで知り合って友人になり、Fat Jonはその後のNujabesの音楽に強い影響を与えたとされています。',...en('Nujabes')],
 [nuj,'ff139930-ec21-4c01-8737-4e4c05bdd472','Uyama Hirotoは、Nujabesの作品に何度も参加した音楽家です。2008年のデビューアルバム『A Son of the Sun』は、Nujabesのレーベルから発売されました。Nujabesの死後に完成した『Spiritual State』にも参加しています。',...en('Nujabes')],
 [nuj,'55210efc-9dee-4e81-8741-7af235084e7b','Pase Rockは、Nujabesの作品に何度も参加したラッパーです。「Luv(sic)」のビートも、もとはPase Rockのために作られたものでした。',...en('Nujabes')],
+['2968722f-03d8-4e2f-88bc-f9975f147503','e2345fdf-2be7-47c5-a6dd-be64353ad134','Cat Stevensのデビューシングル「I Love My Dog」は、Yusef Lateefの「The Plum Blossom」に歌詞をつけた曲です。Stevens本人があとからそう認め、Lateefに連絡して印税を支払うようになりました。今は作曲者としてLateefの名前も並んでいます。元の曲は『Eastern Sounds』で聴けます。',...en('I_Love_My_Dog')],
 [evans,'97cc902a-2850-4db8-8218-186f3b5a1ea5','LaFaroは、1959年からBill Evansのトリオでベースを弾きました。ピアノ、ベース、ドラムの3人が対等に音楽を作る、という考え方で知られるトリオです。1961年のヴィレッジ・ヴァンガードでの公演の10日後に、LaFaroは交通事故で亡くなりました。',...en('Bill_Evans')],
 [evans,miles,'Evansは1958年にMiles Davisのバンドに入り、翌年の『Kind of Blue』でピアノを弾きました。Davisから2つの和音を書いた紙を渡され、「これで何ができる？」と聞かれて、一晩で書いたのが「Blue in Green」だとされています。',...en('Bill_Evans')],
 [miles,herb,'Hancockは1963年5月、23歳でMiles Davisのバンドに加わりました。17歳のドラマーTony Williamsと一緒の加入で、Davisは「また夢中になれた」と話しています。',...en('Miles_Davis')],
