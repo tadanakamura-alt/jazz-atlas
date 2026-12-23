@@ -57,7 +57,24 @@ async function similar(id,alive,show){const k='m-'+id;let d=await load(k);if(d){
  /* 珍しいジャンルの一致ほど重く見る */
  const all=Object.values(T),df={};all.flat().forEach(g=>df[g]=(df[g]||0)+1);const w=g=>Math.log(1+all.length/df[g])**2,sum=l=>l.reduce((a,g)=>a+w(g),0),me=T[id]||[];
  d={...d,me,g:1,l:d.l.map(x=>{const g=T[x.i]||[],c=me.filter(y=>g.includes(y)).sort((a,b)=>df[a]-df[b]);return{...x,g,c,m:c.length?sum(c)/Math.sqrt(sum(me)*sum(g)):0}})};await keep(k,d);show(d)}
+/* 説明文。Wikidataで対応する記事を引き、Wikipedia（日本語、無ければ英語）から抜き出す。MusicBrainzの順番待ちとは別に動く */
+const wj=async(u,alive)=>{for(let n=0;n<3;n++){if(!alive())throw new Gone();const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);try{const r=await fetch(u+'&format=json&formatversion=2&origin=*',{signal:c.signal});if(r.ok)return await r.json()}catch{}finally{clearTimeout(t)}await wait(1500*(n+1))}throw new Error('wiki')};
+const SKIP=/ディスコ|脚注|関連|外部|注釈|出典|参考|曲目|収録|トラック|パーソネル|クレジット|演奏者|メンバー|チャート|参加|映像|書籍|文献|作品|シングル|アルバム|リリース|CM|出演|受賞|セールス|カバー|discograph|references|external|see also|notes|further|track list|personnel|charts|awards|certific|filmograph|bibliograph|sources|citations|members|release history|works|tours/i;
+const FIRST=/エピソード|逸話|人物|人柄|背景|制作|概要|anecdote|background|recording|personal/i;
+const tidy=x=>x.replace(/（[、,\s]*）|\([,;\s]*\)/g,'').replace(/\[\d+\]/g,'').replace(/\n{2,}/g,'\n').trim();
+const cutAt=(x,n,ja)=>{if(x.length<=n)return[x,0];const c=x.slice(0,n),i=ja?c.lastIndexOf('。')+1:c.lastIndexOf('. ')+1;return[i>n*.4?c.slice(0,i):c+'…',1]};
+async function wiki(kind,id,alive){const k='w-'+id;let d=await load(k);if(d&&Date.now()-d.at<KEEP)return d;
+ d={at:Date.now()};const q=(await wj('https://www.wikidata.org/w/api.php?action=query&list=search&srlimit=1&srsearch='+encodeURIComponent(`haswbstatement:${kind==='person'?'P434':'P436'}=${id}`),alive)).query.search[0]?.title;
+ const sl=q&&(await wj('https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks&sitefilter=jawiki|enwiki&ids='+q,alive)).entities[q]?.sitelinks,ja=!!sl?.jawiki,t=(sl?.jawiki||sl?.enwiki)?.title;
+ if(t){const lang=ja?'ja':'en',x=(await wj(`https://${lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&titles=${encodeURIComponent(t)}`,alive)).query.pages[0]?.extract||'';
+  const parts=x.split(/^== (.+?) ==$/m),lead=cutAt(tidy(parts[0]),ja?500:900,ja),secs=[];
+  for(let i=1;i<parts.length;i+=2){const h=parts[i].trim();if(SKIP.test(h))continue;
+   /* 小見出しは残し、表や一覧だけの部分は落とす */
+   const sub=parts[i+1].split(/^===+ (.+?) ===+$/m);let b=tidy(sub[0]);for(let j=1;j<sub.length;j+=2){const y=tidy(sub[j+1]);if(!SKIP.test(sub[j])&&y.length>60)b+=`\n■${sub[j]}\n${y}`}
+   b=b.trim();if(b.length<60||(b.match(ja?/。/g:/\. |\.$/g)||[]).length<2)continue;secs.push([h,...cutAt(b,ja?1200:2000,ja)])}
+  if(lead[0])Object.assign(d,{t,lang,u:`https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,'_'))}`,lead,secs:secs.map((v,i)=>[v,i]).sort((a,b)=>FIRST.test(b[0][0])-FIRST.test(a[0][0])||a[1]-b[1]).map(v=>v[0]).slice(0,6)})}
+ await keep(k,d);return d}
 const search=async(v,alive,show,busy)=>{const q=encodeURIComponent(v),k='s-'+v.toLowerCase();const c=mem.get(k);if(c)return show(c);
  const a=await get(`artist?query=${q}&dismax=true&limit=12`,alive,busy),o={a:a.artists.filter(x=>x.score>45&&!VA.has(x.id)).map(x=>({i:x.id,n:x.name,d:x.disambiguation||'',cc:x.country||'',s:x.score,al:(x.aliases||[]).map(z=>z.name)}))};show(o);
  const g=await get(`release-group?query=${q}&dismax=true&limit=12`,alive,busy);o.g=g['release-groups'].filter(x=>x.score>45).map(x=>rg(x,cr(x)));mem.set(k,o);show(o)};
-return{drop,similar,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
+return{drop,similar,wiki,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
