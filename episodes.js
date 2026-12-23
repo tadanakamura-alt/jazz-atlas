@@ -69,3 +69,23 @@ const nuj='1595addf-f76b-450a-a097-af852ff35f27',evans='8247a3f2-3a8e-4256-b322-
 [hir,'cf816800-4e0e-4d80-9cca-50a725e93787','Ahmad Jamalは、上原ひろみのデビュー作『Another Mind』の制作に加わりました。上原は、影響を受けた音楽家の一人にもJamalを挙げています。',...ja('上原ひろみ')],
 ['fdbffd97-c991-433c-9137-cafee3ded97a','fe5e321e-cbea-4b2d-8bfa-9c9074bed66d','二人はYussef Kamaalという名前で、2016年に『Black Focus』を発表しました。翌年に解散したため、二人のスタジオアルバムはこの1枚だけです。',...en('Black_Focus')]
 ]})();
+
+/* 意外なつながりのうち、サンプリングなど手で確かめたもの。[人, 相手, 相手の名前, 一覧に出す文, 相手のページに出す文, 資料名, URL] */
+window.KIN=(()=>{const nuj='1595addf-f76b-450a-a097-af852ff35f27',mm=['Wikipedia「Metaphorical Music」（英語版）','https://en.wikipedia.org/wiki/Metaphorical_Music'],wb=['The Word Is Bond「Nujabes – Samples」（英語）','https://www.thewordisbond.com/feature-nujabes-samples/'],mb=i=>['MusicBrainz','https://musicbrainz.org/artist/'+i+'/relationships'];return[
+[nuj,'f926459e-1bd2-42a6-a174-8994ad950591','Luiz Bonfá','「Lady Brown」のサンプリング元です。映画『黒いオルフェ』の音楽で知られるブラジルのギタリストです。','Nujabesの「Lady Brown」は、Luiz Bonfáの「The Shade of the Mango Tree」をサンプリングした曲です。Bonfáは、映画『黒いオルフェ』の音楽で知られるブラジルのギタリスト、作曲家です。',...mm],
+[nuj,'963e93e1-3161-4d1d-9366-1be0e6c910a2','Gigi Masin','「Latitude (Remix)」のサンプリング元です。ヴェネツィア出身のアンビエントの音楽家です。','Nujabesの「Latitude (Remix)」は、Gigi Masinの「Clouds」をサンプリングした曲です。Masinはヴェネツィア出身で、アンビエントを作る音楽家です。サンプリング元については、To Rococo Rotの「Die Dinge des Lebens」とする資料もあります。',...mm],
+[nuj,'ddec1c79-0653-4d7a-a92a-ceaabc60748f','Francis Lai','「Think Different」のサンプリング元です。映画『ある愛の詩』の音楽で知られるフランスの作曲家です。','Nujabesの「Think Different」は、Francis Laiが映画『パリのめぐり逢い』（Vivre pour vivre）のために書いた曲をサンプリングしています。Laiは、『ある愛の詩』の音楽でアカデミー賞を受けたフランスの作曲家です。',...mm],
+[nuj,'c23280a8-abc8-4435-ab44-43762ce0c89c','Laurindo Almeida','「Aruarian Dance」のサンプリング元です。クラシックとジャズの両方で活動したブラジルのギタリストです。','Nujabesの「Aruarian Dance」は、Laurindo Almeidaが演奏した「The Lamp Is Low」をサンプリングした曲です。Almeidaは、クラシックとジャズの両方で活動したブラジルのギタリストです。',...mb('c23280a8-abc8-4435-ab44-43762ce0c89c')],
+[nuj,'c5597943-f7bc-48de-b00e-4b34c9f8558c','Nana Caymmi','「Luv(sic) Part 3」のサンプリング元です。ブラジルの歌手です。','NujabesとShing02の「Luv(sic) Part 3」は、ブラジルの歌手Nana Caymmiの「Tens (Calmaria)」をサンプリングした曲です。',...wb],
+[nuj,'2f31098d-1258-4f8f-af5f-95815b02f2d2','Ivan Lins','「Luv(sic) Part 2」のサンプリング元とされています。ブラジルのシンガーソングライターです。','NujabesとShing02の「Luv(sic) Part 2」は、ブラジルのシンガーソングライターIvan Linsの「Qualquer Dia」をサンプリングした曲とされています。',...wb],
+[nuj,'390ff98c-0614-4927-8b94-db7b40a92bbe','Toquinho','「F.I.L.O.」のサンプリング元です。ブラジルの歌手、ギタリストです。','Nujabesの「F.I.L.O.」は、Toquinhoがギターで弾いた「Deixa」をサンプリングした曲です。もとの曲は、同じブラジルのギタリスト、Baden Powellが作りました。',...mm],
+[nuj,'9fdc68d1-98ac-463c-a309-181b58c74aed','大象體操','こちらはNujabesをサンプリングした側です。「Speechless」に「Luv(sic) Grand Finale」が使われています。','大象體操（Elephant Gym）は台湾のバンドです。「Speechless」という曲で、Nujabesの「Luv(sic) Grand Finale」をサンプリングしています。',...mb('9fdc68d1-98ac-463c-a309-181b58c74aed')],
+[nuj,'cab9162d-a5f2-4beb-83f2-b93562a82bfb','Kenny Rankin','「Reflection Eternal」のサンプリング元の一人です。アメリカのシンガーソングライターです。','Nujabesの「Reflection Eternal」は、Kenny RankinとNoriko Koseの録音をサンプリングした曲です。Rankinはアメリカのシンガーソングライターです。','Tracklib（英語）','https://www.tracklib.com/blog/nujabes-lofi-samples-originals'],
+[nuj,'3c004c98-aab6-4b63-a2df-e07c98e73b0a','José Feliciano','「Counting Stars」のサンプリング元とされています。クリスマスの曲「Feliz Navidad」で知られる歌手、ギタリストです。','Nujabesの「Counting Stars」は、José Felicianoの「Affirmation」をサンプリングした曲とされています。Felicianoはプエルトリコ出身の歌手、ギタリストで、クリスマスの曲「Feliz Navidad」で知られています。',...wb],
+[nuj,'7daac7f9-8fcc-485f-a14f-f8091d98cf25','Pat Metheny','「A Day by Atmosphere Supreme」のサンプリング元です。ジャズギタリストです。','Nujabesの「A Day by Atmosphere Supreme」は、Pat MethenyとLyle Maysの「September Fifteenth」をサンプリングした曲です。もとの曲は、Bill Evansにささげて作られました。',...mm],
+[nuj,'fe19b809-e86c-4736-882a-53b72e23171b','Ramsey Lewis','「Hikari」のサンプリング元です。The Beatlesの「Julia」を弾いた録音が使われています。','Nujabesの「Hikari」は、ジャズピアニストのRamsey Lewisが演奏した「Julia」をサンプリングした曲です。「Julia」はもともとThe Beatlesの曲です。',...wb],
+[nuj,'1ba1d493-7114-45e2-b163-a36d49a0c065','Chet Baker','「Sea of Clouds」のサンプリング元とされています。ジャズのトランペット奏者、歌手です。','Nujabesの「Sea of Clouds」は、Chet Bakerの「She Was Too Good to Me」をサンプリングした曲とされています。',...wb],
+[nuj,'2968722f-03d8-4e2f-88bc-f9975f147503','Yusef Lateef','「The Final View」と「Feather」のサンプリング元です。どちらも同じアルバム『Eastern Sounds』の曲です。','Nujabesは、Yusef Lateefの『Eastern Sounds』から2曲をサンプリングしています。「The Final View」では『スパルタカス』、「Feather」では『聖衣』の愛のテーマを使いました。',...wb],
+[nuj,'561d854a-6a28-4aa7-8c99-323e6ce46c2a','Miles Davis','「Horn in the Middle」のサンプリング元です。Milesの「Joshua」が使われています。','Nujabesの「Horn in the Middle」は、Miles Davisの「Joshua」をサンプリングした曲です。「Joshua」は『Seven Steps to Heaven』に入っています。',...mm],
+[nuj,'b3a0912a-a62a-4388-9368-7cb21ed5caf9','Pharoah Sanders','「Blessing It (Remix)」のサンプリング元です。ジャズのサックス奏者です。','Nujabesの「Blessing It (Remix)」は、Pharoah Sandersの「Save Our Children」をサンプリングした曲です。',...mm]
+]})();
