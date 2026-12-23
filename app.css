@@ -101,3 +101,5 @@ summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weig
 .vd{display:inline-block;font-style:normal;font-size:12px;margin-left:10px;padding:1px 8px;border:1px solid currentColor;opacity:.75;vertical-align:middle}
 
 #off{background:#14130f;color:#fff;font-size:14px;line-height:1.6;padding:8px max(4vw,16px)}.bkf{position:relative;cursor:pointer}.bkf input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;font-size:0}.bkf:focus-within{outline:3px solid #e4572e;outline-offset:2px}#bm:not(:empty){margin-top:16px}
+
+.rc{display:flex;gap:12px;align-items:flex-start;border-top:1px solid}.rc>a{flex:1;min-width:0;border:0}.rc>button,.lnk{background:none;border:0;color:inherit;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.rc>button{flex:none;padding:16px 4px;color:var(--sub);min-height:44px}.lnk{padding:12px 0;text-align:left}.fst .nx{font-weight:700}.fst .acts{margin-top:12px}
