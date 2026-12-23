@@ -82,27 +82,28 @@ function rec(id){const r=R[id],m={};for(const e of nb(id))(m[e.to]??=[]).push(e)
  <section class="band"><div class="in"><h2>つながりのあるアルバム</h2><p class="prose" style="margin-top:10px">新しい順に並んでいます。黒いラベルは資料で確認できたつながり、点線の「推測」は、資料では確認できていないものです。</p><div class="dig">${up.length?`<div class="layer"><h3>これより新しいアルバム（${up.length}枚）</h3><div class="doors">${up.map(door).join('')}</div></div>`:''}<div class="layer now">${r.y}　このアルバム：${E(r.t)}</div>${eq.length?`<div class="layer"><h3>同じ年のアルバム</h3><div class="doors">${eq.map(door).join('')}</div></div>`:''}${dn.length?`<div class="layer"><h3>これより古いアルバム（${dn.length}枚）</h3><div class="doors">${dn.map(door).join('')}</div></div>`:''}</div></div></section>`}
 const alb=g=>`<li><b>${g.y||'―'}</b><div><a class="t" href="#r-${recOf[g.i]||g.i}">${E(g.t)}</a>${g.k?`<em>${g.k}</em>`:''}${recOf[g.i]?'<em class="has">解説あり</em>':''}<span class="cr">${g.c.map(([i,n,j])=>who(n,i)+E(j)).join('')}</span></div></li>`;
 const list=(l,n=8)=>`<ul class="alb">${l.slice(0,n).map(alb).join('')}</ul>${l.length>n?`<details><summary>残り${l.length-n}作を表示</summary><ul class="alb">${l.slice(n).map(alb).join('')}</ul></details>`:''}`;
-const pcard=(i,n,t)=>(seenN[i]??=n,`<a href="#p-${i}"><strong>${E(nm(i,n))}</strong><p>${E(t)}</p></a>`);
+const pcard=(i,n,t,v)=>(seenN[i]??=n,`<a href="#p-${i}"><strong>${E(nm(i,n))}</strong>${v?'<em class="vd">見たことがあります</em>':''}<p>${E(t)}</p></a>`);
 const star=(i,n)=>{const on=st.fav.some(f=>f[0]===i);return`<button class="btn alt" data-fav="${i}" data-name="${E(n)}" aria-pressed="${on}">${on?'お気に入りから外す':'お気に入りに追加'}</button>`};
 const RT={'member of band1':(a,b)=>`${a}が所属するグループです。`,'member of band0':(a,b)=>`${a}のメンバーです。`,'collaboration1':(a,b)=>`${a}が${b}に参加しています。`,'collaboration0':(a,b)=>`${b}が${a}に参加しています。`,'teacher1':(a,b)=>`${a}の教え子です。`,'teacher0':(a,b)=>`${a}の先生です。`,'instrumental supporting musician1':(a,b)=>`${a}がサポートで演奏しています。`,'instrumental supporting musician0':(a,b)=>`${a}のサポートで演奏しています。`,'vocal supporting musician1':(a,b)=>`${a}がサポートで歌っています。`,'vocal supporting musician0':(a,b)=>`${a}のサポートで歌っています。`};
-/* 次に掘る人：連名・参加・所属・解説つきの盤での同席を集める。訪ねた人は後ろへ */
+/* 次に掘る人：連名・参加・所属・解説つきの盤での同席を集める。訪ねた人も順番は変えず、印をつける */
 function near(d){const m={},me=nm(d.id,d.n),at=(i,n)=>i===d.id||L.VA.has(i)?null:m[i]??={i,n,w:[],on:[],rel:'',room:[],s:0};
  for(const g of d.own)for(const [i,n] of g.c)at(i,n)?.w.push(g);for(const g of d.feat)for(const [i,n] of g.c)at(i,n)?.on.push(g);
  for(const [t,f,i,n] of d.rel){const x=RT[t+f];if(x){const e=at(i,n);if(e)e.rel=x(me,nm(i,n))}}
  for(const id of ids)if(R[id].people.some(p=>pid(p.n)===d.id))for(const p of R[id].people)if(pid(p.n))at(pid(p.n),p.n)?.room.push(id);
  const Y=g=>`『${g.t}』${g.y?`（${g.y}年）`:''}`;
  return Object.values(m).map(e=>{const t=[];if(e.rel)t.push(e.rel);if(e.w.length)t.push(`${Y(e.w[0])}${e.w.length>1?`など${e.w.length}作`:''}を一緒に発表しています。`);if(e.on.length&&t.length<2)t.push(`この人の${Y(e.on[0])}${e.on.length>1?`など${e.on.length}作`:''}に、${me}が参加しています。`);if(e.room.length&&t.length<2&&!t.join('').includes(R[e.room[0]].t))t.push(`『${R[e.room[0]].t}』に二人とも参加しています。`);
-  return{...e,t:t.join(''),s:Math.min(5,e.w.length*1.5+e.on.length)+(e.rel?2:0)+Math.min(3,e.room.length*1.5)-(been(e.i)?99:0)}}).sort((a,b)=>b.s-a.s)}
+  return{...e,t:t.join(''),s:Math.min(5,e.w.length*1.5+e.on.length)+(e.rel?2:0)+Math.min(3,e.room.length*1.5)}}).sort((a,b)=>b.s-a.s)}
 let note='';const load=`<p class="load" role="status">読み込んでいます</p>`,status=d=>d?.full?'':note||load;
 /* 次に掘る人：音楽が近い／よく一緒に聴かれている／共演した人。前の二つからは共演者と本人名義のグループを除く */
 let sim=null,redraw=null,again=null,tapped=false;const TABS=[['mus','音楽が近い'],['lis','よく一緒に聴かれている'],['co','共演した人']];
-function nextBox(id,N,n,d,nx,end){const co=new Set(nx.map(e=>e.i)),z=nz(n||'-'),s=sim?.d,ok=x=>!co.has(x.i)&&!nz(x.n).startsWith(z),last=(a,b)=>been(a.i)-been(b.i);
- const lis=s&&end?s.l.filter(ok).sort((a,b)=>last(a,b)||b.s-a.s).slice(0,40):[],mus=s?.g&&end?s.l.filter(x=>ok(x)&&x.m>.12).sort((a,b)=>last(a,b)||b.m-a.m).slice(0,30):[];
+function nextBox(id,N,n,d,nx,end){const co=new Set(nx.map(e=>e.i)),z=nz(n||'-'),s=sim?.d,ok=x=>!co.has(x.i)&&!nz(x.n).startsWith(z);
+ const lis=s&&end?s.l.filter(ok).sort((a,b)=>b.s-a.s).slice(0,40):[],mus=s?.g&&end?s.l.filter(x=>ok(x)&&x.m>.12).sort((a,b)=>b.m-a.m).slice(0,30):[];
  const wait2=sim&&!sim.err&&!s?.g,L3={mus,lis,co:nx};let t=TABS.some(x=>x[0]===st.tab)?st.tab:'mus';if(end&&!wait2&&!tapped&&!sim?.err&&!L3[t].length)t=['mus','lis','co'].find(k=>L3[k].length)||t;
  const say={mus:`${N}とジャンルの傾向が近いアーティストです。`,lis:`${N}を聴いた人が、続けてよく聴いているアーティストです。`,co:`${N}と共演した人や、同じグループの人です。`}[t];
  const line=e=>t==='co'?e.t:t==='mus'?`共通のジャンル：${e.c.slice(0,3).join('、')}`:e.g.slice(0,3).join('、');
- const l=L3[t],loading=!end||(t==='mus'&&wait2)||(t==='lis'&&!s&&!sim?.err);
- const body=l.length?`<div class="pc">${l.slice(0,8).map(e=>pcard(e.i,e.n,line(e))).join('')}</div>${l.length>8?`<details><summary>ほかの${Math.min(52,l.length-8)}人を表示</summary><div class="pc">${l.slice(8,60).map(e=>pcard(e.i,e.n,line(e))).join('')}</div></details>`:''}`
+ const l=L3[t];/* まだ見ていない人が8人入るところまで最初に見せる */let cut=0;for(let u=0;cut<l.length&&u<8&&cut<20;cut++)if(!been(l[cut].i))u++;
+ const loading=!end||(t==='mus'&&wait2)||(t==='lis'&&!s&&!sim?.err);
+ const body=l.length?`<div class="pc">${l.slice(0,cut).map(e=>pcard(e.i,e.n,line(e),been(e.i))).join('')}</div>${l.length>cut?`<details><summary>ほかの${Math.min(60,l.length)-cut}人を表示</summary><div class="pc">${l.slice(cut,60).map(e=>pcard(e.i,e.n,line(e),been(e.i))).join('')}</div></details>`:''}`
   :loading?busy(t==='co'?'共演した人を調べています':'近いアーティストを調べています'):sim?.err&&t!=='co'?'<p class="load stop" role="alert">近いアーティストの情報を取得できませんでした。<button data-again>もう一度試す</button></p>':'<p class="prose" style="margin-top:14px">見つかりませんでした。</p>';
  return`<section class="band go"><div class="in"><h2>次に掘る人</h2><div class="tabs" role="group" aria-label="探し方">${TABS.map(([k,v])=>`<button data-tab="${k}" aria-pressed="${k===t}">${v}</button>`).join('')}</div><p class="sub" style="color:inherit;margin-top:12px">${say}</p>${body}</div></section>`}
 const busy=t=>note===FAIL?'':`<p class="load" role="status">${t}</p>`;
