@@ -66,6 +66,12 @@ window.QOBUZ={
 'ee69197a-ca57-42ba-bd23-93b756391a5d':38679, // Gábor Szabó
 'f41490ce-fe39-435d-86c0-ab5ce098b423':38508, // Simple Minds
 'fe19b809-e86c-4736-882a-53b72e23171b':37591, // Ramsey Lewis
+'b625448e-bf4a-41c3-a421-72ad46cdb831':26028, // John Coltrane
+'f3b8e107-abe8-4743-b6a3-4a4ee995e71f':14756, // Charles Mingus
+'7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7':49410, // The Dave Brubeck Quartet
+'ffcb192d-4dd8-4c92-b387-f1e711a8ffb8':3128734, // haruka nakamura
+'cbcbb22c-3a8d-46af-b4ba-09c98f0d7931':259051, // J Dilla
+'c7b38fda-4013-4275-83ca-88eb1d1a2f2c':1432020, // DJ OKAWARI
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
@@ -85,4 +91,12 @@ window.QALBUM={
 '2fc131ce-5962-32ba-bc5b-51d1c6f770b5':'0603497936083', // Doo-Bop
 '970f689d-1778-4953-b3ed-48d057625724':'cnjjko523sz0b', // Promises
 'b745c43d-3abf-48a3-8caf-81c25d40d100':'cs3avlj7fx50b', // Lahai
+'6c04b929-672e-465d-99eb-791b5be15c8a':'0088807238250', // Spark
+'5a1fb6e2-e71a-434c-b13b-1f7c6296874b':'ubr10sluh97qa', // Luv(sic) Hexalogy
+'2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6':'w13y2b5td69eb', // Giant Steps
+'48ec720b-2fc2-35dd-8130-5b186c4abcbc':'0884977101638', // Mingus Ah Um
+'035a7881-3e2c-39d2-b110-fe26a4de94e5':'0074646512227', // Time Out
+'7561a4ec-6246-4397-85f0-38dbd0e31fd2':'s7qkl5qslns7a', // MELODICA
+'6b78c33a-64c4-3472-99e9-be45a392acb4':'chrfeg52ijqxb', // Donuts
+'ce569c5b-b67b-3e0c-b4c0-04d916d13891':'vz8zgahd1zteb', // Shades of Blue
 };
