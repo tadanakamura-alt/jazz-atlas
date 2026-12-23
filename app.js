@@ -25,7 +25,9 @@ const reg=a=>{R[a.i]??={id:a.i,t:a.t,by:a.by,y:a.y,mb:a.i,people:[],ja:'',live:1
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&Array.isArray(v.path)){st={...st,...v};for(const i in st.al)reg({...st.al[i],i});st.path=st.path.filter(i=>R[i]);st.trail=st.trail.filter(k=>st.nm[k])}}catch{}
 const step=(k,n)=>{st.nm[k]=n;const i=st.trail.indexOf(k);if(i>=0)st.trail.length=i;st.trail.push(k);st.trail=st.trail.slice(-30);for(const x in st.nm)if(!st.trail.includes(x))delete st.nm[x];save()};
 const nameK=k=>k[0]==='p'?st.nm[k]:'『'+st.nm[k]+'』';
-const trail=()=>{const now=location.hash.slice(1),l=st.trail.filter(k=>k!==now).slice(-5);return l.length?`<nav class="trail" aria-label="ここまでに見たページ">${l.map(k=>`<a href="#${k}">${E(nameK(k))}</a>`).join('<i>→</i>')}<i>→</i><b>このページ</b></nav>`:''};
+/* たどってきたアーティストを順に並べ、最後に今のページを置く。メニューのページを開くと空に戻る（go） */
+const trail=()=>{const now=location.hash.slice(1),at=st.trail.lastIndexOf(now),l=(at<0?st.trail:st.trail.slice(0,at)).filter(k=>k!==now&&k[0]==='p');return l.length?`<nav class="trail" aria-label="たどってきたアーティスト">${l.map(k=>`<a href="#${k}">${E(nameK(k))}</a><i>→</i>`).join('')}<b aria-current="page">${at<0?'このページ':E(nameK(now))}</b></nav>`:''};
+const trailEnd=()=>{const t=$('.trail');if(t)t.scrollLeft=t.scrollWidth};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}$('#n').textContent=new Set(st.path).size||''};
 /* ---- 部品 ---- */
 const col=r=>`--f:${r.col?.bg||'#d9d4c7'};--fi:${r.col?.ink||'#14130f'}`;
@@ -215,21 +217,22 @@ function light(n){const b=[...document.querySelectorAll('#chips button')],on=n&&
  if(v){const y=v.map(i=>R[i].y);$('#say').innerHTML=`${E(n)}が参加しているのは${v.length}枚です（${Math.min(...y)}年〜${Math.max(...y)}年）。${pid(n)?`<a href="#p-${pid(n)}">${E(n)}のページを見る</a>`:''}`}else if($('#say'))$('#say').textContent=''}
 let turn=0;const FAIL='<p class="load stop" role="alert">情報を取得できませんでした。MusicBrainzが混み合っているか、通信が切れています。<button data-retry>もう一度試す</button></p>';
 /* 届いた分だけ描き直す。読んでいる位置と開いた一覧は保つ */
-function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let cur,first=1,fresh=1;const paint=()=>{const y=scrollY,dk=x=>x.dataset.k||x.closest('section')?.querySelector('h2')?.textContent+x.className+(x.previousElementSibling?.tagName||''),op=new Set([...app.querySelectorAll('details[open]')].map(dk)),qv=$('#qv')?.value,qf=document.activeElement?.id==='qv';app.innerHTML=draw(id,cur)+FOOT;app.querySelectorAll('details').forEach(x=>x.open=!fresh&&op.has(dk(x)));fresh=0;if(qv&&$('#qv'))$('#qv').value=qv;if(qf)$('#qv')?.focus();scrollTo(0,y)};
+function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let cur,first=1,fresh=1;const paint=()=>{const y=scrollY,dk=x=>x.dataset.k||x.closest('section')?.querySelector('h2')?.textContent+x.className+(x.previousElementSibling?.tagName||''),op=new Set([...app.querySelectorAll('details[open]')].map(dk)),qv=$('#qv')?.value,qf=document.activeElement?.id==='qv';app.innerHTML=draw(id,cur)+FOOT;app.querySelectorAll('details').forEach(x=>x.open=!fresh&&op.has(dk(x)));fresh=0;if(qv&&$('#qv'))$('#qv').value=qv;if(qf)$('#qv')?.focus();trailEnd();scrollTo(0,y)};
  L.drop();sim=null;tapped=false;redraw=paint;again=null;
  if(kind==='person'){again=()=>{sim={};paint();const s=sim;L.similar(id,alive,x=>{if(alive()){s.d=x;paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){s.err=1;if(s.d)s.d={...s.d,g:s.d.g||0};paint()}})};again()}else paint();
  L[kind](id,alive,d=>{if(!alive())return;cur=d;note='';if(first&&(kind!=='person'||nm(id,d.n))){first=0;seen(d)}paint()},()=>{if(alive()&&!note){note='<p class="load" role="status">MusicBrainzが混み合っています。もう少しお待ちください</p>';paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){note=FAIL;paint()}})}
 const FOOT='<footer class="foot">JAZZ ATLAS（仮称）の試作版です。<a href="#about">情報の出どころ</a></footer>';
 const UU=/^[0-9a-f]{8}-[0-9a-f-]{27}$/;
 function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');let id=rest.join('-'),t='JAZZ ATLAS 試作';turn++;redraw=again=wkk=lk=null;L.drop();scrollTo(0,0);
+ if(k!=='p'&&k!=='r'){st.trail=[];st.why={};jump=null;save()}
  if(k==='r'&&recOf[id])id=recOf[id];
  if(k==='r'&&UU.test(id)){curAl=[];wload('album',id);live('album',id,album,d=>{curAl=d.c;const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`;if(wkk&&!wkk.name){wkk.name=by+' '+d.t;wput()}});nav(k,t);return}
- if(k==='p'&&UU.test(id)){lk=null;wload('person',id,nm(id));live('person',id,person,d=>{const n=nm(id,d.n);if(!been(id))st.vis=[...st.vis,id].slice(-300);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
+ if(k==='p'&&UU.test(id)){lk=null;const kn=nm(id,seenN[id]);if(kn)step('p-'+id,kn);wload('person',id,nm(id));live('person',id,person,d=>{const n=nm(id,d.n);if(!been(id))st.vis=[...st.vis,id].slice(-300);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
  if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=rec(id);wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
  else if(k==='find'){app.innerHTML=find()}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
  else if(k==='wall')app.innerHTML=wall();else if(k==='tours')app.innerHTML=tours();else if(k==='cut'){app.innerHTML=cut();plot()}else if(k==='about')app.innerHTML=about();else app.innerHTML=home();
- app.insertAdjacentHTML('beforeend',FOOT);nav(k,t)}
+ app.insertAdjacentHTML('beforeend',FOOT);trailEnd();nav(k,t)}
 function nav(k,t){document.title=t;document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));app.focus({preventScroll:true})}
 /* 打ち終えて0.6秒で問い合わせる */
 let ty;app.addEventListener('input',e=>{if(e.target.id!=='fq')return;const v=e.target.value.trim(),me=++turn,alive=()=>me===turn,put=(o,er)=>{if(alive()&&$('#fr'))$('#fr').innerHTML=hits(v,o,er)};clearTimeout(ty);put();if(v.length>1)ty=setTimeout(()=>L.search(v,alive,put).catch(x=>{if(!(x instanceof L.Gone))put({a:[]},FAIL)}),600)});
