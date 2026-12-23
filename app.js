@@ -19,7 +19,7 @@ for(const id of ids){recOf[R[id].mb]=id;for(const [i,n] of R[id].c||[])nameOf[i]
 const who=(n,i)=>(i&&(seenN[i]??=n),i)&&!L.VA.has(i)?`<a href="#p-${i}">${E(nameOf[i]||n)}</a>`:E(n),seenN={},nm=(i,n)=>nameOf[i]||n||seenN[i]||'';
 const been=i=>st.vis.includes(i);
 /* ---- 保存（この端末のみ） ---- */
-const KEY='jazz-atlas-1',FAV=['Nujabes','Shing02','Bill Evans','Alfa Mist','Robert Glasper','Keith Jarrett','Ashley Henry','Uyama Hiroto'],blank=()=>({path:[],r:{},trail:[],vis:[],nm:{},al:{},qa:{},why:{},skip:[],fav:FAV.map(n=>[pid(n),n])});let st=blank();
+const KEY='jazz-atlas-1',FAV=['Nujabes','Shing02','Bill Evans','Alfa Mist','Robert Glasper','Keith Jarrett','Ashley Henry','Uyama Hiroto'],blank=()=>({path:[],r:{},trail:[],vis:[],va:{},nm:{},al:{},qa:{},why:{},skip:[],fav:FAV.map(n=>[pid(n),n])});let st=blank();
 /* 自分で開いた盤は R に加え、断面にも載せる */
 const reg=a=>{R[a.i]??={id:a.i,t:a.t,by:a.by,y:a.y,mb:a.i,people:[],ja:'',live:1}};
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&Array.isArray(v.path)){st={...st,...v};for(const i in st.al)reg({...st.al[i],i});st.path=st.path.filter(i=>R[i]);st.trail=st.trail.filter(k=>st.nm[k])}}catch{}
@@ -28,7 +28,7 @@ const nameK=k=>k[0]==='p'?st.nm[k]:'『'+st.nm[k]+'』';
 /* たどってきたアーティストを順に並べ、最後に今のページを置く。メニューのページを開くと空に戻る（go） */
 const trail=()=>{const now=location.hash.slice(1),at=st.trail.lastIndexOf(now),l=(at<0?st.trail:st.trail.slice(0,at)).filter(k=>k!==now&&k[0]==='p');return l.length?`<nav class="trail" aria-label="たどってきたアーティスト">${l.map(k=>`<a href="#${k}">${E(nameK(k))}</a><i>→</i>`).join('')}<b aria-current="page">${at<0?'このページ':E(nameK(now))}</b></nav>`:''};
 const trailEnd=()=>{const t=$('.trail');if(t)t.scrollLeft=t.scrollWidth};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}$('#n').textContent=new Set(st.path).size||''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}$('#n').textContent=new Set(st.path).size+st.vis.length||''};
 /* ---- 部品 ---- */
 const col=r=>`--f:${r.col?.bg||'#d9d4c7'};--fi:${r.col?.ink||'#14130f'}`;
 const src=(r,s)=>`https://coverartarchive.org/release-group/${r.mb}/front-${s}`;
@@ -238,11 +238,23 @@ const say=t=>{const m=$('#bm');if(m)m.innerHTML=t};
 const day=t=>new Date(t).toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric'});
 /* 読み込むファイルは中身を信用せず、知っている形のものだけ受け取る */
 function bkRead(t){const j=JSON.parse(t);if(j?.app!=='jazz-atlas'||!Array.isArray(j.data?.path))throw new Error('form');const d=j.data,s=x=>typeof x==='string'?x.slice(0,300):'',id=x=>typeof x==='string'&&/^[\w-]{1,60}$/.test(x),ob=x=>x&&typeof x==='object'&&!Array.isArray(x)?Object.entries(x).filter(([k])=>id(k)&&k!=='__proto__'):[],li=x=>Array.isArray(x)?x:[];
- return{at:Date.parse(j.at)||0,st:{...blank(),path:li(d.path).filter(id),r:Object.fromEntries(ob(d.r).filter(([,v])=>['like','later','no'].includes(v))),vis:li(d.vis).filter(id).slice(-300),al:Object.fromEntries(ob(d.al).filter(([k,v])=>UU.test(k)&&v&&+v.y).map(([k,v])=>[k,{t:s(v.t),by:s(v.by),y:+v.y}])),qa:Object.fromEntries(ob(d.qa).filter(([,v])=>/^[a-z0-9]{1,30}$/i.test(String(v))).map(([k,v])=>[k,String(v)])),skip:li(d.skip).filter(id).slice(-500),fav:li(d.fav).filter(f=>Array.isArray(f)&&UU.test(f[0])&&s(f[1])).map(f=>[f[0],s(f[1])]),...(TABS.some(x=>x[0]===d.tab)?{tab:d.tab}:{})}}}
+ return{at:Date.parse(j.at)||0,st:{...blank(),path:li(d.path).filter(id),r:Object.fromEntries(ob(d.r).filter(([,v])=>['like','later','no'].includes(v))),vis:[...new Set(li(d.vis).filter(id))].slice(-1000),va:Object.fromEntries(ob(d.va).filter(([k,v])=>UU.test(k)&&Array.isArray(v)&&s(v[0])).map(([k,v])=>[k,[s(v[0]),+v[1]>0&&+v[1]<=Date.now()?+v[1]:0]])),al:Object.fromEntries(ob(d.al).filter(([k,v])=>UU.test(k)&&v&&+v.y).map(([k,v])=>[k,{t:s(v.t),by:s(v.by),y:+v.y}])),qa:Object.fromEntries(ob(d.qa).filter(([,v])=>/^[a-z0-9]{1,30}$/i.test(String(v))).map(([k,v])=>[k,String(v)])),skip:li(d.skip).filter(id).slice(-500),fav:li(d.fav).filter(f=>Array.isArray(f)&&UU.test(f[0])&&s(f[1])).map(f=>[f[0],s(f[1])]),...(TABS.some(x=>x[0]===d.tab)?{tab:d.tab}:{})}}}
 const bkSet=n=>{for(const i in st.al)delete R[i];st=n;for(const i in st.al)reg({...st.al[i],i});st.path=st.path.filter(i=>R[i]);save()};
 const bkBox=()=>{let b=0,o=0;try{b=+localStorage.getItem(BK);o=!!localStorage.getItem(OLD)}catch{}let sh=false;try{sh=!!navigator.canShare?.({files:[new File(['x'],'x.txt',{type:'text/plain'})]})}catch{}
  return`<section class="band" id="bk"><div class="in prose"><h2>バックアップ</h2><p>履歴、アルバムの評価、お気に入り、登録したQobuzのリンクは、この端末の中だけに保存されています。ときどきファイルに書き出しておくと、機種変更をしたときや、データが消えたときに戻せます。</p><div class="acts" style="margin-top:18px">${sh?'<button class="btn" data-bk="share">Googleドライブなどに送る</button>':''}<button class="btn ${sh?'alt':''}" data-bk="save">この端末に保存する</button></div><p class="sub">${b?`前回の書き出し：${day(b)}`:'まだ書き出していません。'}</p><h3>ファイルから戻す</h3><p>書き出したファイルを選びます。今の記録は、ファイルの内容に置き換わります。</p><p><label class="btn alt bkf">ファイルを選ぶ<input type="file" id="bf"></label></p><div id="bm" role="status"></div>${o?'<p><button class="btn alt" data-bk="undo">戻す前の記録に戻す</button></p>':''}</div></section>`};
-function cut(){return cut0()+bkBox()}
+/* 履歴。アーティストは最後に開いた日ごと、アルバムは開いた順 */
+const saw=(id,n)=>{st.vis=[...st.vis.filter(i=>i!==id),id].slice(-1000);st.va[id]=[n,Date.now()];if(Object.keys(st.va).length>st.vis.length)for(const i in st.va)if(!been(i))delete st.va[i]};
+let cutTab='p',nameErr=0;
+const dayOf=t=>{if(!t)return'これより前（日付の記録なし）';const d=x=>new Date(x).setHours(0,0,0,0),n=Math.round((d(Date.now())-d(t))/864e5);return n<=0?'今日':n===1?'昨日':day(t)};
+function cutP(){if(!st.vis.length)return`<p class="prose" style="margin:18px 0 24px">開いたアーティストがここに記録されます。まだ記録はありません。</p><a class="btn" style="--fi:#14130f;--f:#fff" href="#find">アーティストを探す</a>`;
+ const fav=new Set(st.fav.map(f=>f[0])),l=st.vis.slice().reverse().sort((a,b)=>(st.va[b]?.[1]||0)-(st.va[a]?.[1]||0)),grp=x=>{let h='',o='';for(const i of x){const n=nm(i,st.va[i]?.[0]),g=dayOf(st.va[i]?.[1]);if(g!==h){if(h)o+='</ul>';h=g;o+=`<h2 class="hd">${g}</h2><ul class="hp">`}if(n)seenN[i]??=n;o+=`<li><a href="#p-${i}"><strong>${E(n||(nameErr?'名前を取得できませんでした':'名前を確認しています'))}</strong>${fav.has(i)?'<em class="vd">お気に入り</em>':''}</a><button data-unsee="${i}" aria-label="${E(n||'この人')}を履歴から消す">消す</button></li>`}return o+'</ul>'};
+ return`<p class="prose" style="margin-top:14px">これまでに${l.length}人のページを開きました。最後に開いた順に並んでいます。履歴から消した人は、もう一度おすすめに出ることがあります。</p>${grp(l.slice(0,50))}${l.length>50?`<details data-k="hp"><summary>残り${l.length-50}人を表示</summary>${grp(l.slice(50))}</details>`:''}`}
+const cutTabs=()=>`<div class="tabs ct" role="group" aria-label="履歴の種類">${[['p','アーティスト',st.vis.length],['r','アルバム',new Set(st.path).size]].map(([k,v,n])=>`<button data-ct="${k}" aria-pressed="${k===cutTab}">${v}（${n}）</button>`).join('')}</div>`;
+function cut(){return(cutTab==='p'?`<section class="band"><div class="in"><h1>履歴</h1>${cutTabs()}${cutP()}${st.vis.length?'<p style="margin-top:28px"><button class="btn alt" id="reset">履歴をすべて消す</button></p>':''}</div></section>`:cut0().replace('<h1>履歴</h1>',()=>'<h1>履歴</h1>'+cutTabs()))+bkBox()}
+const cutPut=()=>{const y=scrollY,o=$('.in details[data-k=hp]')?.open;app.innerHTML=cut()+FOOT;if(o&&$('.in details[data-k=hp]'))$('.in details[data-k=hp]').open=true;plot();scrollTo(0,y)};
+/* 名前を控えていなかった分は、端末に保存済みの情報から補う */
+async function cutFill(){nameErr=0;const me=turn,l=st.vis.filter(i=>!st.va[i]);if(!l.length)return;for(const i of l){const n=nm(i)||(await L.peek('p-'+i))?.n;if(n)st.va[i]??=[n,0]}const show=()=>{save();if(me===turn&&location.hash==='#cut'&&cutTab==='p')cutPut()};show();
+ const r=l.filter(i=>!st.va[i]&&UU.test(i));if(r.length&&me===turn)try{const o=await L.names(r,()=>me===turn);for(const i of r)if(o[i]&&been(i))st.va[i]??=[o[i],0];nameErr=1;show()}catch(e){if(!(e instanceof L.Gone)){nameErr=1;show()}}}
 function cut0(){if(!st.path.length)return`<section class="band"><div class="in prose"><h1>履歴</h1><p style="margin:18px 0 24px">開いたアルバムがここに記録されます。まだ記録はありません。</p><a class="btn" style="--fi:#14130f;--f:#fff" href="#r-${WEEK[0]}">今週の1枚を見る</a></div></section>`;
  const ys=st.path.map(i=>R[i].y);
  return`<section class="band"><div class="in"><h1>履歴</h1><p class="prose" style="margin-top:14px">これまでに${new Set(st.path).size}枚のアルバムを開きました。グラフは、開いた順に発売年を並べたものです（最も古いのは${Math.min(...ys)}年、最も新しいのは${Math.max(...ys)}年）。</p><svg id="plot" role="img" aria-label="開いたアルバムの発売年のグラフ"></svg></div></section>
@@ -269,11 +281,11 @@ function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');le
  if(k!=='p'&&k!=='r'){st.trail=[];st.why={};jump=null;save()}
  if(k==='r'&&recOf[id])id=recOf[id];
  if(k==='r'&&UU.test(id)){curAl=[];wload('album',id);live('album',id,album,d=>{curAl=d.c;for(const [i] of d.c)if(!qid(i)&&!qaOf[i])L.peek('p-'+i).then(p=>{if(p?.qa){qaOf[i]=p.qa;redraw?.()}});const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`;if(wkk&&!wkk.name){wkk.name=by+' '+d.t;wput()}});nav(k,t);return}
- if(k==='p'&&UU.test(id)){lk=null;const kn=nm(id,seenN[id]);if(kn)step('p-'+id,kn);wload('person',id,nm(id));live('person',id,person,d=>{const n=nm(id,d.n);if(!been(id))st.vis=[...st.vis,id].slice(-300);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
+ if(k==='p'&&UU.test(id)){lk=null;const kn=nm(id,seenN[id]);if(kn){saw(id,kn);step('p-'+id,kn)}wload('person',id,nm(id));live('person',id,person,d=>{const n=nm(id,d.n);if(n)saw(id,n);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
  if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=rec(id);wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
  else if(k==='find'){app.innerHTML=find()}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
- else if(k==='wall')app.innerHTML=wall();else if(k==='tours')app.innerHTML=tours();else if(k==='cut'){app.innerHTML=cut();plot()}else if(k==='about')app.innerHTML=about();else{app.innerHTML=home();recLoad()}
+ else if(k==='wall')app.innerHTML=wall();else if(k==='tours')app.innerHTML=tours();else if(k==='cut'){app.innerHTML=cut();plot();cutFill()}else if(k==='about')app.innerHTML=about();else{app.innerHTML=home();recLoad()}
  app.insertAdjacentHTML('beforeend',FOOT);trailEnd();nav(k,t)}
 function nav(k,t){document.title=t;document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));app.focus({preventScroll:true})}
 /* 打ち終えて0.6秒で問い合わせる */
@@ -292,8 +304,10 @@ app.addEventListener('click',e=>{const tb=e.target.closest('[data-tr]');if(tb&&w
  else if(b.dataset.qs){const al=b.dataset.kind==='album',q=(al?qalb:qnum)($('#qv').value);if(q){st.qa[b.dataset.qs]=q;save();go()}else $('#qm').textContent=`${al?'アルバム':'アーティスト'}のリンクではないようです。Qobuzの${al?'アルバム':'アーティスト'}ページのリンクを貼り付けてください。`}
  else if(b.dataset.qx){delete st.qa[b.dataset.qx];save();go()}
  else if(b.dataset.n)light(b.dataset.n);
- else if(b.dataset.k){const d=b.parentElement.dataset.r;st.r[d]===b.dataset.k?delete st.r[d]:st.r[d]=b.dataset.k;save();b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',st.r[d]===x.dataset.k));if(location.hash==='#cut'){const y=scrollY;app.innerHTML=cut();plot();scrollTo(0,y)}}
- else if(b.id==='keep'){const t=C.tours.find(x=>'#t-'+x.id===location.hash);for(const [i] of t.s)if(st.path.at(-1)!==i)st.path.push(i);save();location.hash='cut'}
+ else if(b.dataset.k){const d=b.parentElement.dataset.r;st.r[d]===b.dataset.k?delete st.r[d]:st.r[d]=b.dataset.k;save();b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',st.r[d]===x.dataset.k));if(location.hash==='#cut')cutPut()}
+ else if(b.id==='keep'){const t=C.tours.find(x=>'#t-'+x.id===location.hash);for(const [i] of t.s)if(st.path.at(-1)!==i)st.path.push(i);save();cutTab='r';location.hash='cut'}
+ else if(b.dataset.ct){cutTab=b.dataset.ct;cutPut()}
+ else if(b.dataset.unsee){const i=b.dataset.unsee;st.vis=st.vis.filter(x=>x!==i);delete st.va[i];save();cutPut()}
  else if(b.dataset.skip){st.skip=[...st.skip.filter(i=>i!==b.dataset.skip),b.dataset.skip].slice(-500);save();recPut()}
  else if('unskip'in b.dataset){st.skip=[];save();recPut()}
  else if('rec'in b.dataset)recLoad();
@@ -303,8 +317,8 @@ app.addEventListener('click',e=>{const tb=e.target.closest('[data-tr]');if(tb&&w
   else if(k==='do'&&pend){try{localStorage.setItem(OLD,JSON.stringify(st))}catch{}bkSet(pend.st);pend=null;go();$('#bk')?.scrollIntoView();say('<p>記録を戻しました。</p>')}
   else if(k==='no'){pend=null;say('')}
   else if(k==='undo'){try{const o=JSON.parse(localStorage.getItem(OLD));if(o){bkSet({...blank(),...o});localStorage.removeItem(OLD)}}catch{}go();$('#bk')?.scrollIntoView();say('<p>戻す前の記録に戻しました。</p>')}}
- else if(b.id==='reset'){for(const i in st.al)delete R[i];st={...blank(),fav:st.fav,qa:st.qa};save();go()}});
-app.addEventListener('change',e=>{if(e.target.id!=='bf')return;const f=e.target.files[0];e.target.value='';if(!f)return;(f.size>5e6?Promise.reject(new Error('size')):f.text()).then(t=>{pend=bkRead(t);const n=pend.st;say(`<p><b>${pend.at?day(pend.at)+'に書き出した記録です。':'書き出した日がわからない記録です。'}</b><br>開いたアルバム${new Set(n.path).size}枚、お気に入り${n.fav.length}人、登録したQobuzのリンク${Object.keys(n.qa).length}件が入っています。</p><div class="acts"><button class="btn" data-bk="do">この内容に置き換える</button><button class="btn alt" data-bk="no">やめる</button></div>`)}).catch(()=>{pend=null;say('<p>このファイルは読み込めませんでした。JAZZ ATLASで書き出したファイルを選んでください。</p>')})});
+ else if(b.id==='reset'){if(!confirm('アーティストとアルバムの履歴、アルバムの評価をすべて消します。元に戻せません。よろしいですか？'))return;for(const i in st.al)delete R[i];st={...blank(),fav:st.fav,qa:st.qa,skip:st.skip};save();go()}});
+app.addEventListener('change',e=>{if(e.target.id!=='bf')return;const f=e.target.files[0];e.target.value='';if(!f)return;(f.size>5e6?Promise.reject(new Error('size')):f.text()).then(t=>{pend=bkRead(t);const n=pend.st;say(`<p><b>${pend.at?day(pend.at)+'に書き出した記録です。':'書き出した日がわからない記録です。'}</b><br>開いたアーティスト${n.vis.length}人、アルバム${new Set(n.path).size}枚、お気に入り${n.fav.length}人、登録したQobuzのリンク${Object.keys(n.qa).length}件が入っています。</p><div class="acts"><button class="btn" data-bk="do">この内容に置き換える</button><button class="btn alt" data-bk="no">やめる</button></div>`)}).catch(()=>{pend=null;say('<p>このファイルは読み込めませんでした。JAZZ ATLASで書き出したファイルを選んでください。</p>')})});
 /* オフライン */
 const net=()=>{let x=$('#off');if(navigator.onLine===false){if(!x){x=document.createElement('p');x.id='off';x.setAttribute('role','status');x.textContent='オフラインです。前に見た内容を表示しています。';document.querySelector('#top').after(x)}}else x?.remove()};
 addEventListener('offline',net);addEventListener('online',()=>{net();if($('[data-retry]'))go()});net();

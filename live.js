@@ -110,4 +110,6 @@ const mint=async(x,alive)=>{for(let n=0;;n++)try{const r=await jpost('https://tr
 async function trans(id,part,alive,again){if(again)mmOut=false;const k='w-'+id,d=await load(k),has=d?.ja?.[part];if(has&&!again&&(!has.m||Date.now()-has.at<36e5))return has;let m=0;const src=part==='l'?d.lead[0]:d.secs[part][1],one=async x=>{for(let n=0;n<2&&!mmOut;n++)try{return await mm(x,alive)}catch(e){if(e instanceof Gone)throw e;if(e.message==='long')break;if(!mmOut)await wait(700)}m=1;return mint(x,alive)};
  const out=[d.secs[part]?await one(d.secs[part][0]).catch(()=>''):''];for(const x of src.split('\n').filter(Boolean))out.push(x[0]==='■'?'■'+await one(x.slice(1)):await one(x));
  const v={h:out[0].replace(/[。．.]$/,''),x:out.slice(1).join('\n'),m,at:Date.now()},n=await load(k)||d;n.ja={...n.ja,[part]:v};await keep(k,n);return v}
-return{drop,similar,wiki,trans,link,peek:load,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
+/* 名前だけをまとめて引く（100人で1回） */
+const names=async(l,alive)=>{const o={};for(let i=0;i<l.length;i+=100)for(const a of(await get(`artist?limit=100&query=${encodeURIComponent('arid:('+l.slice(i,i+100).join(' OR ')+')')}`,alive)).artists)o[a.id]=a.name;return o};
+return{drop,names,similar,wiki,trans,link,peek:load,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
