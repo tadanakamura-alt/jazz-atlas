@@ -19,13 +19,16 @@ const kind=g=>{const s=g['secondary-types']||[];return s.some(x=>/Compilation|DJ
 const talk=g=>(g['secondary-types']||[]).some(x=>/Interview|Audio|Spoken/.test(x));
 const rg=(g,c)=>({i:g.id,t:g.title,y:+(g['first-release-date']||'').slice(0,4)||0,k:kind(g),c,...(g.rating?.['votes-count']?{v:g.rating['votes-count'],s:g.rating.value}:{})});
 const sort=l=>{const s=new Set();return l.filter(g=>{const k=g.t.toLowerCase()+'|'+g.k+'|'+(g.c[0]||[])[0];return s.has(k)?0:s.add(k)}).sort((a,b)=>b.y-a.y)};
+/* Amazon Music（日本）とYouTube Musicの直接のリンク。k: artist / album */
+const OA={artist:{am:/^https:\/\/music\.amazon\.co\.jp\/artists\/\w+/,ym:/^https:\/\/music\.youtube\.com\/(channel|browse)\/[\w-]+/},album:{am:/^https:\/\/music\.amazon\.co\.jp\/albums\/\w+/,ym:/^https:\/\/music\.youtube\.com\/(playlist\?list=|browse\/)[\w-]+/}};
+const oa=(k,l)=>{const u=l.flatMap(r=>r.relations||[]).map(y=>y.url?.resource||''),f=x=>u.map(v=>x.exec(v)?.[0]).find(Boolean)||'';return{am:f(OA[k].am),ym:f(OA[k].ym)}};
 /* 人：届いたところから順に渡す */
 async function person(id,alive,show,busy){const k='p-'+id;let d=await load(k);if(d?.full){show(d);if(Date.now()-d.at<KEEP&&d.qa!=null&&d.rv||navigator.onLine===false)return}
  d={id,rv:1,n:d?.n||'',got:d?.got||d?.full,own:d?.own||[],feat:d?.feat||[],rel:d?.rel||[],at:Date.now()};
  const q=`release-group?artist=${id}&limit=100&inc=artist-credits+ratings&release-group-status=website-default`;let o=await get(q,alive,busy),l=o['release-groups'],n=o['release-group-count'];
  if(n>100){const al=await get(q+'&type=album',alive,busy);const s=new Set(l.map(g=>g.id));l=l.concat(al['release-groups'].filter(g=>!s.has(g.id)))}
  d.own=sort(l.filter(g=>!talk(g)).map(g=>rg(g,cr(g))).filter(g=>!g.c.some(c=>VA.has(c[0]))));d.more=Math.max(0,n-l.length);d.got=1;d.n||=l.flatMap(cr).find(c=>c[0]===id)?.[1]||'';show(d);
- const a=await get(`artist/${id}?inc=artist-rels+url-rels`,alive,busy);Object.assign(d,{n:a.name,cc:a.country||'',b0:(a['life-span']?.begin||'').slice(0,4),b1:(a['life-span']?.end||'').slice(0,4),gr:a.type==='Group',dis:a.disambiguation||'',qa:(a.relations||[]).map(r=>/qobuz\.com\/(?:.*\/)?(?:interpreter\/[^\/]+|artist)\/(\d+)/.exec(r.url?.resource||'')?.[1]).find(Boolean)||'',rel:(a.relations||[]).filter(r=>r.artist).map(r=>[r.type,r.direction==='forward'?1:0,r.artist.id,r.artist.name])});show(d);
+ const a=await get(`artist/${id}?inc=artist-rels+url-rels`,alive,busy);Object.assign(d,{n:a.name,cc:a.country||'',b0:(a['life-span']?.begin||'').slice(0,4),b1:(a['life-span']?.end||'').slice(0,4),gr:a.type==='Group',dis:a.disambiguation||'',qa:(a.relations||[]).map(r=>/qobuz\.com\/(?:.*\/)?(?:interpreter\/[^\/]+|artist)\/(\d+)/.exec(r.url?.resource||'')?.[1]).find(Boolean)||'',...oa('artist',[a]),rel:(a.relations||[]).filter(r=>r.artist).map(r=>[r.type,r.direction==='forward'?1:0,r.artist.id,r.artist.name])});show(d);
  const t=await get(`release?track_artist=${id}&status=official&limit=100&inc=release-groups+artist-credits`,alive,busy),m={};
  for(const r of t.releases){const g=r['release-group'],c=cr(r);if(g&&!talk(g)&&!c.some(x=>VA.has(x[0])||x[0]===id)&&!m[g.id])m[g.id]=rg(g,c)}
  d.feat=sort(Object.values(m));d.featMore=Math.max(0,t['release-count']-t.releases.length);d.full=1;await keep(k,d);show(d)}
@@ -40,7 +43,7 @@ async function album(id,alive,show,busy){const k='a-'+id;let d=await load(k);if(
   d.label=(r['label-info']||[]).map(l=>l.label?.name).find(n=>n&&n!=='[no label]')||'';d.tr=(r.media||[]).flatMap(m=>(m.tracks||[]).map(t=>[t.title,cr(t)])).slice(0,60)}
  d.p=Object.values(p).map(e=>({...e,r:[...e.r]})).sort((a,b)=>b.c-a.c);
  const qz=l=>l.flatMap(r=>r.relations||[]).map(y=>y.url?.resource).find(u=>/^https:\/\/(www|open|play)\.qobuz\.com\/(.*\/)?album\//.test(u||''))||'';
- d.q=qz([...x.releases,g]);d.full=1;show(d);
+ d.q=qz([...x.releases,g]);Object.assign(d,oa('album',[...x.releases,g]));d.full=1;show(d);
  /* 先の6版にQobuzのリンクが無ければ、ほかの版も見る */
  if(!d.q){const y=await get(`release?release-group=${id}&limit=100&inc=url-rels`,alive,busy).catch(e=>{if(e instanceof Gone)throw e});if(y)d.q=qz(y.releases);d.qx=y?1:0}
  await keep(k,d);show(d)}
