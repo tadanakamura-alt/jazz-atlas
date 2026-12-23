@@ -11,7 +11,7 @@ let line=Promise.resolve(),last=0;const stats={req:0,busy:0};
 class Gone extends Error{}
 let now=null;const drop=()=>{if(now&&!now.alive())now.c.abort()};
 const get=(path,alive,onBusy)=>{const job=line.then(async()=>{for(let n=0;n<14;n++){if(!alive())throw new Gone();await wait(Math.max(0,GAP-(Date.now()-last)));if(!alive())throw new Gone();last=Date.now();stats.req++;
-  const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);now={c,alive};
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),path.includes('recording-rels+work-rels')?50000:20000);now={c,alive};
   try{const r=await fetch(B+path+(path.includes('?')?'&':'?')+'fmt=json',{signal:c.signal});if(r.ok)return await r.json();if(r.status!==503&&r.status<500)throw Object.assign(new Error('HTTP '+r.status),{fatal:1})}catch(e){if(e.fatal)throw e}finally{clearTimeout(t);now=null}
   if(!alive())throw new Gone();stats.busy++;if(n>1)onBusy?.(n);await wait(Math.min(4000,300*n))}throw new Error('busy')});line=job.catch(()=>{});return job};
 const cr=x=>(x['artist-credit']||[]).map(a=>[a.artist.id,a.name||a.artist.name,a.joinphrase||'']);
@@ -74,7 +74,29 @@ async function wiki(kind,id,alive){const k='w-'+id;let d=await load(k);if(d&&Dat
    b=b.trim();if(b.length<60||(b.match(ja?/。/g:/\. |\.$/g)||[]).length<2)continue;secs.push([h,...cutAt(b,ja?1200:2000,ja)])}
   if(lead[0])Object.assign(d,{t,lang,u:`https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,'_'))}`,lead,secs:secs.map((v,i)=>[v,i]).sort((a,b)=>FIRST.test(b[0][0])-FIRST.test(a[0][0])||a[1]-b[1]).map(v=>v[0]).slice(0,6)})}
  await keep(k,d);return d}
+/* 二人をつなぐ曲。それぞれの曲ごとの担当（関係情報）を突き合わせ、連名の曲も足し、収録アルバムまで引く */
+const nt=t=>t.normalize('NFKC').toLowerCase().replace(/[(\[（].*$/,'').replace(/ - .*$/,'').replace(/[\s.,'’!?・-]/g,'')||t.toLowerCase();
+async function credits(id,alive){const k='k-'+id;let d=await load(k);if(d&&Date.now()-d.at<KEEP)return d;
+ const a=await get(`artist/${id}?inc=recording-rels+work-rels+artist-credits`,alive),r={},w={};
+ for(const x of a.relations||[]){const t=x.recording||x.work;if(!t)continue;const e=(x.recording?r:w)[t.id]??=[t.title,[],x.recording?cr(t).map(c=>[c[0],c[1]]):[]];const at=(x.attributes||[]).filter(z=>!/^(guest|additional|solo|minor|co|executive|associate|assistant)$/.test(z));for(const z of at.length?at:[x.type])if(!e[1].includes(z))e[1].push(z)}
+ d={at:Date.now(),r,w};await keep(k,d);return d}
+async function link(a,b,alive,show){const k=`l-${a}-${b}`;let d=await load(k);if(d&&Date.now()-d.at<KEEP)return show(d);
+ const S={},add=(rid,t,ra,rb,wid)=>{const e=S[nt(t)]??={t,a:new Set(),b:new Set(),r:new Set(),w:wid||''};if(t.length<e.t.length)e.t=t;ra.forEach(x=>e.a.add(x));rb.forEach(x=>e.b.add(x));if(rid)e.r.add(rid);if(wid)e.w=wid},G={};
+ const eat=l=>{for(const x of l){const s=S[nt(x.title)];if(!s)continue;for(const y of x.releases||[]){const g=y['release-group'];if(!g||(y.status&&!/Official/.test(y.status)))continue;const e=G[g.id]??={i:g.id,t:g.title,y:0,k:kind(g),s:new Set(),c:cr(y).length?cr(y):cr(x)};const yr=+(y.date||'').slice(0,4);if(yr&&(!e.y||yr<e.y))e.y=yr;e.s.add(s.t)}}};
+ const out=async end=>{d={at:Date.now(),a,b,s:Object.values(S).map(e=>({t:e.t,a:[...e.a],b:[...e.b],n:e.r.size})),al:Object.values(G).map(g=>({...g,s:[...g.s]})),full:end};if(end)await keep(k,d);if(alive())show(d)};
+ const j=await get(`recording?limit=100&query=${encodeURIComponent(`arid:${a} AND arid:${b}`)}`,alive);
+ for(const x of j.recordings)add('',x.title,['main'],['main']);eat(j.recordings);if(j.recordings.length)await out();
+ const A=await credits(a,alive),B=await credits(b,alive),main=(e,i)=>e?.[2].some(c=>c[0]===i)?['main']:[];
+ for(const i of new Set([...Object.keys(A.r),...Object.keys(B.r)])){const x=A.r[i],y=B.r[i],ra=[...(x?.[1]||[]),...main(x||y,a)],rb=[...(y?.[1]||[]),...main(x||y,b)];if(ra.length&&rb.length)add(i,(x||y)[0],ra,rb)}
+ const W=Object.keys(A.w).filter(i=>B.w[i]);for(const i of W)add('',A.w[i][0],A.w[i][1],B.w[i][1],i);
+ if(Object.keys(S).length)await out();
+ /* 共作の曲は、どちらかの名義の録音を探す */
+ for(const i of W.slice(0,3)){const x=await get(`recording?work=${i}&limit=100&inc=artist-credits`,alive);for(const t of x.recordings){const c=cr(t),ma=c.some(z=>z[0]===a),mb=c.some(z=>z[0]===b);if(ma||mb){const e=S[nt(A.w[i][0])];e.r.add(t.id);e.al=nt(t.title);S[e.al]??=e;if(ma)e.a.add('main');if(mb)e.b.add('main')}}}
+ const u=[...new Set(Object.values(S))].sort((x,y)=>y.r.size-x.r.size),q=[];for(let n=0;q.length<40&&n<12;n++)for(const e of u){const r=[...e.r][n];if(r&&q.length<40)q.push(r)}
+ if(q.length)eat((await get(`recording?limit=100&query=${encodeURIComponent('rid:('+q.join(' OR ')+')')}`,alive)).recordings);
+ for(const x in S)if(S[x].al&&x!==nt(S[x].t))delete S[x];
+ await out(1)}
 const search=async(v,alive,show,busy)=>{const q=encodeURIComponent(v),k='s-'+v.toLowerCase();const c=mem.get(k);if(c)return show(c);
  const a=await get(`artist?query=${q}&dismax=true&limit=12`,alive,busy),o={a:a.artists.filter(x=>x.score>45&&!VA.has(x.id)).map(x=>({i:x.id,n:x.name,d:x.disambiguation||'',cc:x.country||'',s:x.score,al:(x.aliases||[]).map(z=>z.name)}))};show(o);
  const g=await get(`release-group?query=${q}&dismax=true&limit=12`,alive,busy);o.g=g['release-groups'].filter(x=>x.score>45).map(x=>rg(x,cr(x)));mem.set(k,o);show(o)};
-return{drop,similar,wiki,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
+return{drop,similar,wiki,link,peek:load,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();

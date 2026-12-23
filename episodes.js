@@ -1,6 +1,7 @@
 // 手書きの紹介とエピソード。w の資料（英語版Wikipediaの記事）で確認できた内容だけを書く。資料にない推測は足さない。
 // d: 日本語の紹介（日本語版の記事がない人向け） / t: 見出し / x: 本文 / w: 記事名
-window.EPI=(()=>{const W=(t,x,w)=>[t,x,`Wikipedia「${w.replace(/_/g,' ')}」（英語版）`,'https://en.wikipedia.org/wiki/'+encodeURIComponent(w)];const X={
+window.EPI=(()=>{const W=(t,x,w)=>[t,x,`Wikipedia「${w.replace(/_/g,' ')}」（英語版）`,'https://en.wikipedia.org/wiki/'+encodeURIComponent(w)];const J=(t,x,w)=>[t,x,`Wikipedia「${w}」`,'https://ja.wikipedia.org/wiki/'+encodeURIComponent(w)];
+const X={
 '1595addf-f76b-450a-a097-af852ff35f27':{e:[W('表に出たがらなかった人','人前に出ることを好まず、自分ではなく音楽に注目してほしいと考えていたそうです。2004年にはアニメ『サムライチャンプルー』の音楽に参加しました。2010年に36歳で亡くなったあとに評価がさらに高まり、「ローファイ・ヒップホップのゴッドファーザー」とも呼ばれています。','Nujabes')]},
 '2968722f-03d8-4e2f-88bc-f9975f147503':{e:[W('「ジャズ」と呼ばれるのが好きではなかった','「ジャズ」や「ジャズ・ミュージシャン」という呼び方を好まず、「autophysiopsychic」という言葉を代わりに使っていました。オーボエやファゴットのほか、中国の土笛やインドの管楽器なども演奏しています。1987年のアルバムは、グラミー賞のニューエイジ部門で受賞しました。','Yusef_Lateef')]},
 '8247a3f2-3a8e-4256-b322-6c57b03a4e36':{e:[W('大学にはフルートの奨学生として入った','ピアノのほかに、子どものころからヴァイオリンやフルート、ピッコロを習っていました。1946年に大学へ進んだときも、フルートの奨学金を受けています。その後、陸軍の楽団でもフルートとピッコロ、ピアノを演奏しました。','Bill_Evans')]},
@@ -37,8 +38,33 @@ window.EPI=(()=>{const W=(t,x,w)=>[t,x,`Wikipedia「${w.replace(/_/g,' ')}」（
 '52173902-3bd0-4ed2-9eeb-899127789ffc':{e:[W('ピアノを始めたのは22歳','18歳でアコーディオンを始め、22歳から独学でピアノを弾き始めました。なかなか上達しないと落ち込むことも多かったそうですが、6年後の1976年に『SCENERY』を発表します。のちに札幌でジャズクラブ「スローボート」を開きました。亡くなったあとに人気が高まり、アルバムが何度も再発売されています。','Ryo_Fukui'),W('Barry Harrisとの友情','1992年にアメリカを訪れたとき、ピアニストのBarry Harrisと出会いました。2人は親しい友人になり、Harrisはビバップの奏法を教える先生のような存在にもなりました。','Ryo_Fukui')]},
 'd24fc285-7b2f-47da-8ac5-4070b08570b1':{e:[W('夫の死後に届いたハープ','夫のJohn Coltraneが亡くなったあと、4人の幼い子どもを育てていたAliceのもとに、大きなハープが届きました。Johnの生前に注文されていたものです。もともとはピアニストでしたが、やがてジャズでは珍しいハープ奏者としても知られるようになります。','Alice_Coltrane')]},
 'b3a0912a-a62a-4388-9368-7cb21ed5caf9':{e:[W('「Pharoah」という名前の由来','1962年にニューヨークへ出たころは、住む場所がないことも多かったそうです。Sun Raの伝記によると、Sun Raが住まいと服を与え、「Pharoah」と名乗るよう勧めました。一方で本人は、祖母が聖書のファラオにちなんだ名前をつけたがっていた、と話しています。','Pharoah_Sanders')]},
-'b328de0e-ee48-4d74-9d36-7c7ee16ffc69':{e:[W('クラブ音楽を、生の楽器で演奏する','ピアノ、ベース、ドラムの3人組ですが、比べられるのはジャズのピアノトリオだけではありません。Aphex TwinやSquarepusher、Massive Attackといった電子音楽や、作曲家のPhilip Glassの名前も挙がります。2015年にBlue Noteと契約しました。','GoGo_Penguin')]}
+'b328de0e-ee48-4d74-9d36-7c7ee16ffc69':{e:[W('クラブ音楽を、生の楽器で演奏する','ピアノ、ベース、ドラムの3人組ですが、比べられるのはジャズのピアノトリオだけではありません。Aphex TwinやSquarepusher、Massive Attackといった電子音楽や、作曲家のPhilip Glassの名前も挙がります。2015年にBlue Noteと契約しました。','GoGo_Penguin')]},
+'8472f0ce-c57d-46f2-93db-d4a6f6e6473a':{e:[J('16歳で、チック・コリアと即興で共演','16歳のとき、東京のヤマハで、リハーサル中のChick Coreaに偶然出会いました。うながされてピアノを弾くと、Coreaも加わって即興の共演になります。そのままコンサートの最終日にも招かれ、観客の前で共演しました。二人は2008年に『デュエット』を発表しています。','上原ひろみ'),J('ピアノのためではなく、作曲のための留学','20歳で大学の法学部を中退し、バークリー音楽大学へ留学しました。目的はピアノの修行ではなく、作曲と編曲の技術を学ぶことだったそうです。在学中にアメリカのレーベルと契約し、卒業する前にデビュー作『Another Mind』を発表しました。制作にはAhmad Jamalも加わっています。','上原ひろみ'),J('小学校で「おどるポンポコリン」を編曲','8歳のとき、ピアノの先生の家で見つけたレコードからジャズに夢中になりました。小学校の音楽会では「おどるポンポコリン」を編曲し、楽器ごとの楽譜もすべて一人で書いたそうです。影響を受けた音楽家には、Oscar Petersonのほか、Frank ZappaやKing Crimsonも挙げています。','上原ひろみ'),W('映画『BLUE GIANT』のピアノ','2023年公開のアニメ映画『BLUE GIANT』では、音楽を担当し、作中のピアノも演奏しています。2021年には、東京オリンピックの開会式でも演奏しました。','Hiromi_Uehara')]}
 };
 /* グループ名義のページには、中心メンバーの話を出す */
 for(const [g,l,n,d] of [['d0630a08-3b40-4cb4-9f48-7d525262c1f6','8247a3f2-3a8e-4256-b322-6c57b03a4e36','Bill Evans','Bill Evansが率いたピアノトリオです。'],['9e7ca87b-4e3d-4d14-90f1-a74acb645fe2','cf816800-4e0e-4d80-9cca-50a725e93787','Ahmad Jamal','Ahmad Jamalが率いたトリオです。'],['7ef355a4-d2a4-43a0-9fcd-e4ce8b82501f','061c4920-3ea6-4835-98f6-02f3b82f5e3a','Keith Jarrett','Keith Jarrett（ピアノ）、Gary Peacock（ベース）、Jack DeJohnette（ドラム）のトリオです。'],['46787d8d-ad19-4586-8b4e-d0d6b11b2299','5216d6d4-144f-481b-a38a-364d7e72e4e5','菊地雅章','菊地雅章が率いたトリオです。'],['0ec3c9dc-45e7-4bc1-9813-a866acaae772','6e8f82ea-9e6d-4fdd-9b32-32feef13186b','Robert Glasper','Robert Glasperが率いるバンドです。'],['a31d689f-bb04-45e4-aec0-b06022186e52','90c07789-6d90-4b86-9780-0a954cc4469c','Moses Boyd','Moses Boydが率いるバンドです。'],['fe73ad5d-7593-4f28-a7a2-d5c0b124cafd','4894f8eb-be75-4bd5-a3a3-7c20894439f9','Jeff Parker','Jeff Parkerを中心としたバンドです。']])X[g]={d:`${d}以下は${n}のエピソードです。`,e:X[l].e};
 return X})();
+
+/* 二人の関係の説明。[人, 人, 文, 資料名, URL] 資料で確認できた内容だけを書く */
+window.PAIR=(()=>{const en=w=>[`Wikipedia「${w.replace(/_/g,' ')}」（英語版）`,'https://en.wikipedia.org/wiki/'+encodeURIComponent(w)],ja=w=>[`Wikipedia「${w}」`,'https://ja.wikipedia.org/wiki/'+encodeURIComponent(w)];
+const nuj='1595addf-f76b-450a-a097-af852ff35f27',evans='8247a3f2-3a8e-4256-b322-6c57b03a4e36',miles='561d854a-6a28-4aa7-8c99-323e6ce46c2a',jar='061c4920-3ea6-4835-98f6-02f3b82f5e3a',haden='1f0cdc02-c8d5-4228-8227-37ec0c289b48',hir='8472f0ce-c57d-46f2-93db-d4a6f6e6473a',herb='27613b78-1b9d-4ec3-9db5-fa0743465fdd',gla='6e8f82ea-9e6d-4fdd-9b32-32feef13186b';return[
+[nuj,'0a2d8d95-9cb1-48da-927c-613b4e12ae72','2004年のアニメ『サムライチャンプルー』が、二人をつないでいます。エンディングテーマの「四季ノ唄」は、MINMIが作詞をして歌い、作曲には二人の名前が並んでいます。Nujabesは、このアニメの音楽を手がけた一人でした。',...en('Minmi')],
+[nuj,'e3a263df-90e5-48e2-bcdf-23ae5fecbd5f','二人は2000年に東京で出会い、翌年に「Luv(sic)」を発表しました。もとは別のラッパーPase Rockのために作られたビートを、Shing02が気に入り、許可をもらって使った曲です。「Luv(sic)」は全6部の連作になり、Nujabesが亡くなったあとに完成しました。',...en('Nujabes')],
+[nuj,'38cdd71c-344b-4c54-bac2-19709da7140d','Nujabesは1999年に、自分のレコード店の店員を通じてSubstantialを知りました。翌年に日本へ招き、1か月かけて一緒に制作したのが、Substantialのデビューアルバム『To This Union a Sun Was Born』です。その後も長く共作を続けました。',...en('Nujabes')],
+[nuj,'f9288855-58f9-42ed-8001-6edc34d2f00a','アニメ『サムライチャンプルー』の音楽を、二人とも担当しています。ここで知り合って友人になり、Fat Jonはその後のNujabesの音楽に強い影響を与えたとされています。',...en('Nujabes')],
+[nuj,'ff139930-ec21-4c01-8737-4e4c05bdd472','Uyama Hirotoは、Nujabesの作品に何度も参加した音楽家です。2008年のデビューアルバム『A Son of the Sun』は、Nujabesのレーベルから発売されました。Nujabesの死後に完成した『Spiritual State』にも参加しています。',...en('Nujabes')],
+[nuj,'55210efc-9dee-4e81-8741-7af235084e7b','Pase Rockは、Nujabesの作品に何度も参加したラッパーです。「Luv(sic)」のビートも、もとはPase Rockのために作られたものでした。',...en('Nujabes')],
+[evans,'97cc902a-2850-4db8-8218-186f3b5a1ea5','LaFaroは、1959年からBill Evansのトリオでベースを弾きました。ピアノ、ベース、ドラムの3人が対等に音楽を作る、という考え方で知られるトリオです。1961年のヴィレッジ・ヴァンガードでの公演の10日後に、LaFaroは交通事故で亡くなりました。',...en('Bill_Evans')],
+[evans,miles,'Evansは1958年にMiles Davisのバンドに入り、翌年の『Kind of Blue』でピアノを弾きました。Davisから2つの和音を書いた紙を渡され、「これで何ができる？」と聞かれて、一晩で書いたのが「Blue in Green」だとされています。',...en('Bill_Evans')],
+[miles,herb,'Hancockは1963年5月、23歳でMiles Davisのバンドに加わりました。17歳のドラマーTony Williamsと一緒の加入で、Davisは「また夢中になれた」と話しています。',...en('Miles_Davis')],
+[miles,jar,'Davisはニューヨークのクラブで演奏を聴き、Jarrettをバンドに誘いました。1970年の録音には、二人の共演がいくつも残っています。',...en('Keith_Jarrett')],
+[jar,haden,'Jarrettが自分の名義で録音を始めたころのトリオで、ベースを弾いていたのがHadenです。ドラムはPaul Motianでした。',...en('Keith_Jarrett')],
+[jar,'ea7aba28-8853-4e30-83b7-7deeb3da36cd','ECMのプロデューサーManfred Eicherの提案をきっかけに、共演するようになりました。GarbarekはJarrettの「ヨーロピアン・カルテット」に参加し、『Belonging』や『My Song』を録音しています。',...en('Jan_Garbarek')],
+['ea7aba28-8853-4e30-83b7-7deeb3da36cd','c8db3d2b-19d8-4dc7-b2cb-deea37aa274a','1994年の『Officium』で、古い聖歌とサックスを組み合わせました。ECMで特によく売れたアルバムの一つになり、その後も2作の続編を一緒に作っています。',...en('Hilliard_Ensemble')],
+[haden,'169c0d1b-fcb8-4a43-9097-829aa7b39205','二人はロサンゼルスで出会い、HadenはColemanのカルテットでベースを弾きました。1971年のポルトガル公演でHadenが拘束されたときには、Colemanたちがアメリカの外交官に訴え、釈放につながりました。',...en('Charlie_Haden')],
+[gla,'381086ea-f511-4aba-bdf9-71c753dc5077','2015年の『To Pimp a Butterfly』で、Glasperがキーボードを弾いています。',...en('Robert_Glasper')],
+[gla,'260097c7-d628-4a3f-966f-956ea430c0d8','二人はニューヨークの大学ニュースクールで出会い、友人になりました。',...en('Robert_Glasper')],
+[hir,'8446fcca-109e-4c6d-a2ff-5a269b32b4c2','上原ひろみが16歳のとき、東京のヤマハで偶然出会いました。Coreaがその場でピアノを弾くよううながし、即興の共演になったそうです。2008年には二人のアルバム『デュエット』を発表しました。',...ja('上原ひろみ')],
+[hir,'cf816800-4e0e-4d80-9cca-50a725e93787','Ahmad Jamalは、上原ひろみのデビュー作『Another Mind』の制作に加わりました。上原は、影響を受けた音楽家の一人にもJamalを挙げています。',...ja('上原ひろみ')],
+['fdbffd97-c991-433c-9137-cafee3ded97a','fe5e321e-cbea-4b2d-8bfa-9c9074bed66d','二人はYussef Kamaalという名前で、2016年に『Black Focus』を発表しました。翌年に解散したため、二人のスタジオアルバムはこの1枚だけです。',...en('Black_Focus')]
+]})();
