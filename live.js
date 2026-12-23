@@ -99,4 +99,15 @@ async function link(a,b,alive,show){const k=`l-${a}-${b}`;let d=await load(k);if
 const search=async(v,alive,show,busy)=>{const q=encodeURIComponent(v),k='s-'+v.toLowerCase();const c=mem.get(k);if(c)return show(c);
  const a=await get(`artist?query=${q}&dismax=true&limit=12`,alive,busy),o={a:a.artists.filter(x=>x.score>45&&!VA.has(x.id)).map(x=>({i:x.id,n:x.name,d:x.disambiguation||'',cc:x.country||'',s:x.score,al:(x.aliases||[]).map(z=>z.name)}))};show(o);
  const g=await get(`release-group?query=${q}&dismax=true&limit=12`,alive,busy);o.g=g['release-groups'].filter(x=>x.score>45).map(x=>rg(x,cr(x)));mem.set(k,o);show(o)};
-return{drop,similar,wiki,link,peek:load,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();
+/* 英語の説明を日本語へ。MyMemory（自然だが1日の量に上限）→ だめならWikimediaのMinT。結果は説明文と一緒に控える */
+const jpost=async(u,o,alive)=>{if(!alive())throw new Gone();const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);try{const r=await fetch(u,{...o,signal:c.signal});if(!r.ok)throw new Error('tr');return await r.json()}finally{clearTimeout(t)}};
+let mmOut=false;
+const mm=async(x,alive)=>{const parts=[];for(const s of x.match(/[^.!?]+(?:[.!?]+["')\]]*(?=\s|$)|[.!?]+(?=\S)|$)\s*/g)||[x]){const l=parts.at(-1);if(l!==undefined&&new Blob([l+s]).size<=480&&!/[.!?]["')\]]*\s+$/.test(l)||l!==undefined&&new Blob([l+s]).size<=480)parts[parts.length-1]=l+s;else parts.push(s)}
+ if(parts.some(p=>new Blob([p]).size>495))throw new Error('long');
+ return(await Promise.all(parts.map(async p=>{const r=await jpost('https://api.mymemory.translated.net/get?langpair=en%7Cja&q='+encodeURIComponent(p.trim()),{},alive),t=r.responseData?.translatedText||'';if(+r.responseStatus!==200||r.quotaFinished||!t||/MYMEMORY WARNING/i.test(t)){mmOut=true;throw new Error('quota')}return t}))).join('')};
+const mint=async(x,alive)=>{for(let n=0;;n++)try{const r=await jpost('https://translate.wmcloud.org/api/translate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source_language:'en',target_language:'ja',format:'text',content:x})},alive);if(!r.translation)throw new Error('tr');return r.translation}catch(e){if(e instanceof Gone||n>1)throw e;await wait(1500)}};
+/* part は 'l'（冒頭）か、項目の番号 */
+async function trans(id,part,alive){const k='w-'+id,d=await load(k),has=d?.ja?.[part];if(has&&(!has.m||Date.now()-has.at<864e5))return has;let m=0;const src=part==='l'?d.lead[0]:d.secs[part][1],one=async x=>{if(!mmOut)try{return await mm(x,alive)}catch(e){if(e instanceof Gone)throw e}m=1;return mint(x,alive)};
+ const out=[d.secs[part]?await one(d.secs[part][0]).catch(()=>''):''];for(const x of src.split('\n').filter(Boolean))out.push(x[0]==='■'?'■'+await one(x.slice(1)):await one(x));
+ const v={h:out[0].replace(/[。．.]$/,''),x:out.slice(1).join('\n'),m,at:Date.now()},n=await load(k)||d;n.ja={...n.ja,[part]:v};await keep(k,n);return v}
+return{drop,similar,wiki,trans,link,peek:load,person,album,search,Gone,stats,VA,clear:()=>{mem.clear();return db().then(d=>d?.transaction('c','readwrite').objectStore('c').clear())}}})();

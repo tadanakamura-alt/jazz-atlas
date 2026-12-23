@@ -47,4 +47,16 @@ window.QOBUZ={
 'fee950a2-e68c-4e76-b1ae-ff6efdf68b11':1243335, // Sons of Kemet
 '9689aa5a-4471-4fb4-9721-07cecda0fa9f':139708, // A Tribe Called Quest
 '8472f0ce-c57d-46f2-93db-d4a6f6e6473a':694605, // 上原ひろみ
+'fbc87e6f-e9ee-47b6-ae59-abea98a40680':4786658, // 454
+};
+/* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
+window.QALBUM={
+'bd1a0ce3-8efb-431c-bf47-bc009b850a9a':'emfz3byntmzob', // 454 CASTS OF A DREAMER
+'891cd0f7-6b49-452e-9488-2231d7446baf':'gfj61un4zm427', // 454 4 REAL
+'ebe1d14a-68ed-4b9e-92e9-8c88bd65373c':'st97833s9qlnc', // 454 FAST TRAX 3
+'015715c8-3467-4d7e-bfd9-5f7278b7366b':'fjjy1jv7qm6rf', // SURF GANG, 454 FAST 5
+'ac549557-ff65-4ad4-b8b5-666afd6fe86c':'p2s8l84xfs3eb', // 454 BERETTA
+'29cfeda7-a273-4b91-b542-cde3f3bfaaec':'u9kw20ui1s71n', // 454 GANGSTER PARTY
+'e8dbb926-8f01-49a2-80e7-7413761fbea4':'aeva6pnyhb0ob', // 454 ONE IN A MILLION
+'ca211013-594b-4c8e-9233-7f25aa3d16f0':'sjiyqujzs8lla', // 454 THANKFUL
 };
