@@ -40,20 +40,22 @@ const qAlbum=u=>{const id=u.split(/[?#]/)[0].replace(/\/$/,'').split('/').pop();
 /* アプリは検索語つきのリンクを受け取らず「見つける」を開く。空の検索画面は開けるので、語は押した瞬間にコピーして渡す */
 const qword=(...x)=>x.join(' ').replace(/\s+/g,' ').trim();
 const qFind=(...x)=>qlink('search','https://www.qobuz.com/jp-ja/search/albums/'+qurl(...x))+(DROID?` data-copy="${E(qword(...x))}"`:'');
-const qhint=(...x)=>DROID?`「${E(qword(...x))}」をコピーして、Qobuzの検索画面を開きます。検索欄に貼り付けてください。`:'Qobuzの検索結果を開きます。';
+const qhint=(...x)=>DROID?`「${E(qword(...x))}」をコピーして、Qobuzの検索画面を開きます。前に検索した言葉が残っていたら、消してから貼り付けてください。`:'Qobuzの検索結果を開きます。';
 /* 人は番号がわかればアプリのアーティストページへ直行。順に：自分で貼った番号、確認済みの表、MusicBrainzの登録 */
 const qnum=u=>(/qobuz\.com\/(?:[^\s?#]*\/)?(?:interpreter\/[^\/\s?#]+|artist)\/(\d+)/.exec(u)||[])[1]||'';
 const qalb=u=>(/qobuz\.com\/(?:[^\s?#]*\/)?album\/(?:[^\/\s?#]+\/)?([a-z0-9]+)(?=$|[\s?#\/])/.exec(u)||[])[1]||'';
 const qid=(i,d)=>st.qa[i]||window.QOBUZ[i]||d?.qa||'';
 const qslug=n=>n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const qweb=n=>/^[\x00-\u024f\u2010-\u2019]+$/.test(n)&&qslug(n)?`https://www.qobuz.com/jp-ja/interpreter/${qslug(n)}/download-streaming-albums`:`https://www.qobuz.com/jp-ja/search/artists/${qurl(n)}`;
-const qwho=(i,n,d)=>{const q=qid(i,d);return q?`<a class="btn" ${qlink('artist/'+q,'https://www.qobuz.com/jp-ja/interpreter/-/'+q)}>Qobuzで開く</a>`:`<a class="btn" ${qFind(n)}>Qobuzで探す</a>`};
-const qpaste=(i,k)=>`<div class="qf"><input id="qv" type="text" inputmode="url" autocomplete="off" placeholder="https://open.qobuz.com/${k}/…" aria-label="Qobuzのリンク"><button class="btn" data-qs="${i}" data-kind="${k}">保存する</button>${st.qa[i]?`<button class="btn alt" data-qx="${i}">登録を消す</button>`:''}</div><p class="sub" id="qm" role="status"></p>`;
+/* Webなら検索語つきで結果まで届く */
+const qsee=u=>DROID?`<a class="btn alt" href="${E(u)}" target="_blank" rel="noopener">Webで結果を見る</a>`:'';
+const qwho=(i,n,d)=>{const q=qid(i,d);return q?`<a class="btn" ${qlink('artist/'+q,'https://www.qobuz.com/jp-ja/interpreter/-/'+q)}>Qobuzで開く</a>`:`<a class="btn" ${qFind(n)}>Qobuzで探す</a>${qsee(qweb(n))}`};
+const qpaste=(i,k)=>`<div class="qf"><button class="btn" data-qp>コピーしたリンクで登録する</button></div><p class="sub" style="margin:10px 0 4px">うまくいかないときは、ここに貼り付けてください。</p><div class="qf"><input id="qv" type="text" inputmode="url" autocomplete="off" placeholder="https://open.qobuz.com/${k}/…" aria-label="Qobuzのリンク"><button class="btn alt" data-qs="${i}" data-kind="${k}">保存する</button>${st.qa[i]?`<button class="btn alt" data-qx="${i}">登録を消す</button>`:''}</div><p class="sub" id="qm" role="status"></p>`;
 /* 盤のボタン一式。自分で登録した番号を優先 */
 const aq=(i,q)=>st.qa[i]?'https://open.qobuz.com/album/'+st.qa[i]:q||'';
-const abtn=(i,by,t,q0,alt='')=>{const q=aq(i,q0);return`<a class="btn ${alt}" ${q?qAlbum(q):qFind(by,t)}>${q?'Qobuzで聴く':'Qobuzで探す'}</a>`};
-const anote=(i,by,t,q0)=>`<p class="sub">${aq(i,q0)?'Qobuzのアルバムページを開きます。日本で配信されていない場合は表示されません。':qhint(by,t)}</p><details class="qs"><summary>${aq(i,q0)?'Qobuzで違うアルバムが開いたとき':'Qobuzのアルバムページを登録する'}</summary><ol><li>Qobuzでこのアルバムを開き、「シェア」からリンクをコピーします</li><li>下の欄に貼り付けて保存すると、次から直接開けます</li></ol>${qpaste(i,'album')}</details>`;
-const qset=(i,n,d)=>`${qid(i,d)?'':`<p class="sub" style="margin-top:10px">${qhint(n)}</p>`}<details class="qs"><summary>${qid(i,d)?'Qobuzで別の人が開いたとき':'Qobuzのアーティストページを登録する'}</summary><ol><li><a href="${E(qweb(n))}" target="_blank" rel="noopener">QobuzのWebページ</a>か、アプリの「シェア」から、この人のページのリンクをコピーします</li><li>下の欄に貼り付けて保存すると、次から直接開けます</li></ol>${qpaste(i,'artist')}</details>`;
+const abtn=(i,by,t,q0,alt='')=>{const q=aq(i,q0);return`<a class="btn ${alt}" ${q?qAlbum(q):qFind(by,t)}>${q?'Qobuzで聴く':'Qobuzで探す'}</a>${q?'':qsee('https://www.qobuz.com/jp-ja/search/albums/'+qurl(by,t)).replace('btn alt','btn alt '+alt)}`};
+const anote=(i,by,t,q0)=>`<p class="sub">${aq(i,q0)?'Qobuzのアルバムページを開きます。日本で配信されていない場合は表示されません。':qhint(by,t)}</p><details class="qs"><summary>${aq(i,q0)?'Qobuzで違うアルバムが開いたとき':'Qobuzのアルバムページを登録する'}</summary><ol><li>Qobuzのアプリか「Webで結果を見る」でこのアルバムを開き、リンクをコピーします</li><li>この画面に戻って、下のボタンを押します。次から直接開けます</li></ol>${qpaste(i,'album')}</details>`;
+const qset=(i,n,d)=>`${qid(i,d)?'':`<p class="sub" style="margin-top:10px">${qhint(n)}</p>`}<details class="qs"><summary>${qid(i,d)?'Qobuzで別の人が開いたとき':'Qobuzのアーティストページを登録する'}</summary><ol><li><a href="${E(qweb(n))}" target="_blank" rel="noopener">QobuzのWebページ</a>か、アプリの「シェア」から、この人のページのリンクをコピーします</li><li>この画面に戻って、下のボタンを押します。次から直接開けます</li></ol>${qpaste(i,'artist')}</details>`;
 const qb=(r,alt='')=>abtn(r.id,r.by,r.t,r.q,alt);
 const react=id=>`<div class="react" data-r="${id}">${[['like','また聴く'],['later','あとで聴く'],['no','好みではない']].map(([k,l])=>`<button aria-pressed="${st.r[id]===k}" data-k="${k}">${l}</button>`).join('')}</div>`;
 const lead=(r,h,extra)=>`<section class="band field" style="${col(r)}"><div class="in lead">${cov(r,500,1)}<div><span class="by">${r.c?r.c.map(([i,n,j])=>who(n,i)+E(j)).join(''):E(r.by)}</span><${h}>${E(r.t)}</${h}><p class="sub">${E(r.ja)}　${r.y}年${r.label?`　${E(r.label)}`:''}</p>${extra}</div></div></section>`;
@@ -91,6 +93,17 @@ function near(d){const m={},me=nm(d.id,d.n),at=(i,n)=>i===d.id||L.VA.has(i)?null
  return Object.values(m).map(e=>{const t=[];if(e.rel)t.push(e.rel);if(e.w.length)t.push(`${Y(e.w[0])}${e.w.length>1?`など${e.w.length}作`:''}を一緒に発表しています。`);if(e.on.length&&t.length<2)t.push(`この人の${Y(e.on[0])}${e.on.length>1?`など${e.on.length}作`:''}に、${me}が参加しています。`);if(e.room.length&&t.length<2&&!t.join('').includes(R[e.room[0]].t))t.push(`『${R[e.room[0]].t}』に二人とも参加しています。`);
   return{...e,t:t.join(''),s:Math.min(5,e.w.length*1.5+e.on.length)+(e.rel?2:0)+Math.min(3,e.room.length*1.5)-(been(e.i)?99:0)}}).sort((a,b)=>b.s-a.s)}
 let note='';const load=`<p class="load" role="status">読み込んでいます</p>`,status=d=>d?.full?'':note||load;
+/* 次に掘る人：音楽が近い／よく一緒に聴かれている／共演した人。前の二つからは共演者と本人名義のグループを除く */
+let sim=null,redraw=null,again=null,tapped=false;const TABS=[['mus','音楽が近い'],['lis','よく一緒に聴かれている'],['co','共演した人']];
+function nextBox(id,N,n,d,nx,end){const co=new Set(nx.map(e=>e.i)),z=nz(n||'-'),s=sim?.d,ok=x=>!co.has(x.i)&&!nz(x.n).startsWith(z),last=(a,b)=>been(a.i)-been(b.i);
+ const lis=s&&end?s.l.filter(ok).sort((a,b)=>last(a,b)||b.s-a.s).slice(0,40):[],mus=s?.g&&end?s.l.filter(x=>ok(x)&&x.m>.12).sort((a,b)=>last(a,b)||b.m-a.m).slice(0,30):[];
+ const wait2=sim&&!sim.err&&!s?.g,L3={mus,lis,co:nx};let t=TABS.some(x=>x[0]===st.tab)?st.tab:'mus';if(end&&!wait2&&!tapped&&!sim?.err&&!L3[t].length)t=['mus','lis','co'].find(k=>L3[k].length)||t;
+ const say={mus:`${N}とジャンルの傾向が近いアーティストです。`,lis:`${N}を聴いた人が、続けてよく聴いているアーティストです。`,co:`${N}と共演した人や、同じグループの人です。`}[t];
+ const line=e=>t==='co'?e.t:t==='mus'?`共通のジャンル：${e.c.slice(0,3).join('、')}`:e.g.slice(0,3).join('、');
+ const l=L3[t],loading=!end||(t==='mus'&&wait2)||(t==='lis'&&!s&&!sim?.err);
+ const body=l.length?`<div class="pc">${l.slice(0,8).map(e=>pcard(e.i,e.n,line(e))).join('')}</div>${l.length>8?`<details><summary>ほかの${Math.min(52,l.length-8)}人を表示</summary><div class="pc">${l.slice(8,60).map(e=>pcard(e.i,e.n,line(e))).join('')}</div></details>`:''}`
+  :loading?busy(t==='co'?'共演した人を調べています':'近いアーティストを調べています'):sim?.err&&t!=='co'?'<p class="load stop" role="alert">近いアーティストの情報を取得できませんでした。<button data-again>もう一度試す</button></p>':'<p class="prose" style="margin-top:14px">見つかりませんでした。</p>';
+ return`<section class="band go"><div class="in"><h2>次に掘る人</h2><div class="tabs" role="group" aria-label="探し方">${TABS.map(([k,v])=>`<button data-tab="${k}" aria-pressed="${k===t}">${v}</button>`).join('')}</div><p class="sub" style="color:inherit;margin-top:12px">${say}</p>${body}</div></section>`}
 const busy=t=>note===FAIL?'':`<p class="load" role="status">${t}</p>`;
 /* 上から：本人のアルバム → 次に掘る人 → そのほかの作品 → 参加作品 → 解説。前の人と見分けがつくよう、見出しに名前を入れ、固有の作品を先に出す */
 function person(id,d){const n=nm(id,d?.n),N=E(n||'この人'),here=ids.filter(i=>R[i].people.some(p=>pid(p.n)===id)||(R[i].c||[]).some(c=>c[0]===id));
@@ -100,7 +113,7 @@ function person(id,d){const n=nm(id,d?.n),N=E(n||'この人'),here=ids.filter(i=
  const role=i=>R[i].people.find(p=>pid(p.n)===id)?.role||'';
  return trail()+`<section class="band ph"><div class="in"><h1>${E(n||'　')}</h1><p class="sub">${E([land,life].filter(Boolean).join('　'))}</p><div class="acts" style="margin-top:18px">${n||qid(id,d)?qwho(id,n,d):''}${n?star(id,n):''}</div>${n?qset(id,n,d):''}${note||''}</div></section>`
  +`<section class="band pt"><div class="in"><h2>${N}の${al.length||!d.got?'アルバム':'作品'}</h2>${top.length?`<div class="row big6">${top.map(g=>`<a href="#r-${recOf[g.i]||g.i}">${cov({mb:g.i,by:g.c.map(c=>c[1]+c[2]).join(''),t:g.t})}<span class="cap">${E(g.t)}<br>${g.y||''}</span></a>`).join('')}</div>`:d.got?'<p class="prose">この人の名義で登録されている作品はありません。</p>':busy('作品を読み込んでいます')}</div></section>`
- +(nx.length||!end?`<section class="band go"><div class="in"><h2>次に掘る人</h2>${end?`<p class="sub" style="color:inherit;margin-top:6px">${N}と共演した人や、同じグループの人です。</p><div class="pc">${nx.slice(0,6).map(e=>pcard(e.i,e.n,e.t)).join('')}</div>${nx.length>6?`<details><summary>ほかの${Math.min(54,nx.length-6)}人を表示</summary><div class="pc">${nx.slice(6,60).map(e=>pcard(e.i,e.n,e.t)).join('')}</div></details>`:''}`:busy('共演した人を調べています')}</div></section>`:'')
+ +nextBox(id,N,n,d,nx,end)
  +(rest.length||d.feat.length?`<section class="band"><div class="in two even">${rest.length?`<div><h2>${N}のそのほかの作品</h2>${list(rest)}${d.more?`<p class="sub">ほかに${d.more}作が登録されています。</p>`:''}</div>`:''}${d.feat.length?`<div><h2>${N}が参加した、ほかの人の作品</h2>${list(d.feat)}</div>`:''}</div></section>`:'')
  +(here.length&&(d.got||end)?`<section class="band"${rest.length||d.feat.length?' style="padding-top:0"':''}><div class="in"><h2>解説のあるアルバム</h2><p class="sub" style="margin-top:6px">${N}が参加していて、解説を読めるものです。</p><div class="row" style="margin-top:18px">${here.map(i=>`<a href="#r-${i}">${cov(R[i])}<span class="cap">${E(R[i].t)}<br>${R[i].y}${role(i)?`<br><small>${E(role(i))}</small>`:''}</span></a>`).join('')}</div></div></section>`:'')
  +(d.full?`<section class="band" style="padding-top:0"><p class="sub in">MusicBrainzに登録されている情報です。抜けや誤りがあるかもしれません。<a href="https://musicbrainz.org/artist/${id}" target="_blank" rel="noopener">MusicBrainzで見る</a></p></section>`:'')}
@@ -139,7 +152,7 @@ function plot(){const s=$('#plot');if(!s)return;const w=s.clientWidth,sm=w<600,h
  s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.style.height=h+'px';let o='';for(let d=Math.ceil(a/10)*10;d<=b;d+=10)o+=`<line x1="${L}" x2="${w}" y1="${y(d)}" y2="${y(d)}" stroke="#14130f" stroke-opacity=".18"/><text x="0" y="${y(d)+4}">${d}</text>`;
  for(let k=1;k<p.length;k++){const e=both(p[k-1],p[k])[0];o+=`<line x1="${x(k-1)}" y1="${y(ys[k-1])}" x2="${x(k)}" y2="${y(ys[k])}" stroke="#14130f" stroke-width="3" ${!e||e.k==='耳'?'stroke-dasharray="3 7"':''}/>`}
  p.forEach((i,k)=>{const r=R[i];o+=`<a href="#r-${i}"><title>${E(r.by)}『${E(r.t)}』${r.y}</title><rect x="${x(k)-z/2}" y="${y(r.y)-z/2}" width="${z}" height="${z}" fill="${r.col?.bg||'#d9d4c7'}"/>${src(r,250)?`<image href="${src(r,250)}" x="${x(k)-z/2}" y="${y(r.y)-z/2}" width="${z}" height="${z}"/>`:''}</a>`});s.innerHTML=o}
-const about=()=>`<section class="band"><div class="in"><h1>情報の出どころ</h1><div class="facts"><p><b class="big">${ids.length}</b>解説のあるアルバム</p><p><b class="big">${S.credits}</b>参加ミュージシャンの記録</p><p><b class="big">${Math.round(S.confirmedByTwo/S.credits*100)}%</b>2つの資料で一致</p><p><b class="big">${S.qobuzDirect}</b>Qobuzの商品ページを確認</p></div><div class="prose"><h3>事実と推測の区別</h3><p>「共通の参加者」「サンプリング」「曲のつながり」「発言・記録」「時代・場所」は、資料で確認したつながりです。「推測」は、AIを使って考えた見立てで、影響関係を示す証拠はありません。「聴きどころ」もAIを使って書いた解釈です。</p><h3>アーティストのページと、解説のないアルバム</h3><p>開いたときにMusicBrainzから情報を取得し、この端末に30日間保存します。内容は一件ずつ確認していません。</p><h3>参加ミュージシャンの確認</h3><p>解説のあるアルバムは、主な参加ミュージシャンをMusicBrainzと英語版Wikipediaの両方で確認しました。片方でしか確認できなかった人には、その旨を書いています。レコードやCDのクレジットとは照合していません。</p><h3>ジャケット画像</h3><p>Cover Art Archive（Internet Archive）の画像を直接表示しています。著作権は各権利者にあります。このサイトには画像を保存していません。</p><h3>Qobuz</h3><p>商品ページのリンクは、MusicBrainzの登録情報と検索結果で確認しました。配信の有無や音質は国によって違います。リンクがわからないアルバムは、Qobuzの検索を開きます。このサイトはQobuzとは関係ありません。</p><h3>基本データ</h3><p>アルバム、演奏者、発売年の情報はMusicBrainz（CC0）のものです。解説のあるアルバムのデータは${E(window.FACTS.date)}に取得しました。</p></div></div></section>`;
+const about=()=>`<section class="band"><div class="in"><h1>情報の出どころ</h1><div class="facts"><p><b class="big">${ids.length}</b>解説のあるアルバム</p><p><b class="big">${S.credits}</b>参加ミュージシャンの記録</p><p><b class="big">${Math.round(S.confirmedByTwo/S.credits*100)}%</b>2つの資料で一致</p><p><b class="big">${S.qobuzDirect}</b>Qobuzの商品ページを確認</p></div><div class="prose"><h3>事実と推測の区別</h3><p>「共通の参加者」「サンプリング」「曲のつながり」「発言・記録」「時代・場所」は、資料で確認したつながりです。「推測」は、AIを使って考えた見立てで、影響関係を示す証拠はありません。「聴きどころ」もAIを使って書いた解釈です。</p><h3>アーティストのページと、解説のないアルバム</h3><p>開いたときにMusicBrainzから情報を取得し、この端末に30日間保存します。内容は一件ずつ確認していません。</p><h3>近いアーティスト</h3><p>「よく一緒に聴かれている」は、ListenBrainzが公開している聴取履歴の集計です。「音楽が近い」は、その中からMusicBrainzのジャンル情報が似ている人を選んでいます。どちらも傾向を示すもので、影響関係や交流があったことを示すものではありません。</p><h3>参加ミュージシャンの確認</h3><p>解説のあるアルバムは、主な参加ミュージシャンをMusicBrainzと英語版Wikipediaの両方で確認しました。片方でしか確認できなかった人には、その旨を書いています。レコードやCDのクレジットとは照合していません。</p><h3>ジャケット画像</h3><p>Cover Art Archive（Internet Archive）の画像を直接表示しています。著作権は各権利者にあります。このサイトには画像を保存していません。</p><h3>Qobuz</h3><p>商品ページのリンクは、MusicBrainzの登録情報と検索結果で確認しました。配信の有無や音質は国によって違います。リンクがわからないアルバムは、Qobuzの検索を開きます。このサイトはQobuzとは関係ありません。</p><h3>基本データ</h3><p>アルバム、演奏者、発売年の情報はMusicBrainz（CC0）のものです。解説のあるアルバムのデータは${E(window.FACTS.date)}に取得しました。</p></div></div></section>`;
 /* ---- 動き ---- */
 function light(n){const b=[...document.querySelectorAll('#chips button')],on=n&&b.find(x=>x.dataset.n===n&&x.getAttribute('aria-pressed')!=='true');b.forEach(x=>x.setAttribute('aria-pressed',x===on));
  const v=on?pl[n]:null;document.querySelectorAll('.row a').forEach(a=>a.classList.toggle('off',!!v&&!v.includes(a.dataset.id)));
@@ -147,10 +160,12 @@ function light(n){const b=[...document.querySelectorAll('#chips button')],on=n&&
 let turn=0;const FAIL='<p class="load stop" role="alert">情報を取得できませんでした。MusicBrainzが混み合っているか、通信が切れています。<button data-retry>もう一度試す</button></p>';
 /* 届いた分だけ描き直す。読んでいる位置と開いた一覧は保つ */
 function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let cur,first=1,fresh=1;const paint=()=>{const y=scrollY,op=[...app.querySelectorAll('details')].map(x=>x.open),qv=$('#qv')?.value,qf=document.activeElement?.id==='qv';app.innerHTML=draw(id,cur)+FOOT;app.querySelectorAll('details').forEach((x,i)=>x.open=!fresh&&!!op[i]);fresh=0;if(qv&&$('#qv'))$('#qv').value=qv;if(qf)$('#qv')?.focus();scrollTo(0,y)};
- L.drop();paint();L[kind](id,alive,d=>{if(!alive())return;cur=d;note='';if(first&&(kind!=='person'||nm(id,d.n))){first=0;seen(d)}paint()},()=>{if(alive()&&!note){note='<p class="load" role="status">MusicBrainzが混み合っています。もう少しお待ちください</p>';paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){note=FAIL;paint()}})}
+ L.drop();sim=null;tapped=false;redraw=paint;again=null;
+ if(kind==='person'){again=()=>{sim={};paint();const s=sim;L.similar(id,alive,x=>{if(alive()){s.d=x;paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){s.err=1;if(s.d)s.d={...s.d,g:s.d.g||0};paint()}})};again()}else paint();
+ L[kind](id,alive,d=>{if(!alive())return;cur=d;note='';if(first&&(kind!=='person'||nm(id,d.n))){first=0;seen(d)}paint()},()=>{if(alive()&&!note){note='<p class="load" role="status">MusicBrainzが混み合っています。もう少しお待ちください</p>';paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){note=FAIL;paint()}})}
 const FOOT='<footer class="foot">JAZZ ATLAS（仮称）の試作版です。<a href="#about">情報の出どころ</a></footer>';
 const UU=/^[0-9a-f]{8}-[0-9a-f-]{27}$/;
-function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');let id=rest.join('-'),t='JAZZ ATLAS 試作';turn++;L.drop();scrollTo(0,0);
+function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');let id=rest.join('-'),t='JAZZ ATLAS 試作';turn++;redraw=again=null;L.drop();scrollTo(0,0);
  if(k==='r'&&recOf[id])id=recOf[id];
  if(k==='r'&&UU.test(id)){live('album',id,album,d=>{const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`});nav(k,t);return}
  if(k==='p'&&UU.test(id)){live('person',id,person,d=>{const n=nm(id,d.n);if(!been(id))st.vis=[...st.vis,id].slice(-300);step('p-'+id,n);document.title=n});nav(k,nm(id)||t);return}
@@ -168,6 +183,9 @@ app.addEventListener('click',e=>{const l=e.target.closest('a[data-copy]');if(l)c
  if(b.id==='open'){const a=$('#ans'),o=a.hidden;a.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'答えを閉じる':'答えを見る'}
  else if('retry' in b.dataset){const f=$('#fq');f?f.dispatchEvent(new Event('input',{bubbles:true})):go()}
  else if(b.dataset.fav){const i=b.dataset.fav,on=st.fav.some(f=>f[0]===i);st.fav=on?st.fav.filter(f=>f[0]!==i):[[i,b.dataset.name],...st.fav];save();b.outerHTML=star(i,b.dataset.name)}
+ else if('qp' in b.dataset){const go2=t=>{$('#qv').value=t;document.querySelector('[data-qs]').click()},no=()=>{$('#qm').textContent='コピーした内容を読み取れませんでした。下の欄に貼り付けてください。'};navigator.clipboard?.readText?navigator.clipboard.readText().then(go2,no):no()}
+ else if(b.dataset.tab){st.tab=b.dataset.tab;tapped=true;save();redraw?.()}
+ else if('again' in b.dataset)again?.()
  else if(b.dataset.qs){const al=b.dataset.kind==='album',q=(al?qalb:qnum)($('#qv').value);if(q){st.qa[b.dataset.qs]=q;save();go()}else $('#qm').textContent=`${al?'アルバム':'アーティスト'}のリンクではないようです。Qobuzの${al?'アルバム':'アーティスト'}ページのリンクを貼り付けてください。`}
  else if(b.dataset.qx){delete st.qa[b.dataset.qx];save();go()}
  else if(b.dataset.n)light(b.dataset.n);
