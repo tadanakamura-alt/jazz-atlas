@@ -103,7 +103,7 @@ let sim=null,redraw=null,again=null,tapped=false;const TABS=[['mus','音楽が�
 /* 意外なつながり：ジャンルは重ならないのに縁がある人。先に調べた曲の一覧（SONGS）、読み込み済みの共演、聴取の順。通信は増やさない */
 const FAM=[/ジャズ|バップ|スウィング|フュージョン|サード|ECM|ビッグバンド|ボサノヴァ/,/ヒップホップ|ラップ|ブーンバップ/,/ソウル|R&B|ファンク|ゴスペル/,/アンビエント|エレクトロニカ|電子|ハウス|ブロークン|ドラムン|ダウンテンポ|トリップ/,/クラシック|現代音楽|古楽/,/ロック|サイケ/],fam=l=>FAM.map((r,i)=>l.some(g=>r.test(g))?i:-1).filter(i=>i>=0);
 function oddOf(id,N,d,nx,s,ok){const o=new Map(),T=window.SONGS||{},gt=l=>l.slice(0,3).join('、');
- const put=(i,n,g,t,a,b,k)=>{if(i!==id&&!o.has(i))o.set(i,{i,n,x:`「${t}」に、${N}が${a}、${nm(i,n)}が${b}で関わっています。${g.length?`${nm(i,n)}のジャンルは${gt(g)}です。`:''}`,k})};
+ const put=(i,n,g,t,a,b,k)=>{if(i!==id&&!o.has(i))o.set(i,{i,n,x:`${b==='アーティスト'?`${nm(i,n)}の「${t}」に、${N}が${a}で参加しています。`:a==='アーティスト'?`${N}の「${t}」に、${nm(i,n)}が${b}で参加しています。`:`「${t}」に、${N}が${a}、${nm(i,n)}が${b}で関わっています。`}${g.length?`${nm(i,n)}のジャンルは${gt(g)}です。`:''}`,k})};
  for(const [i,n,g,t,a,b] of T[id]?.l||[])put(i,n,g,t,a,b,3);
  for(const a in T)if(a!==id)for(const [i,,,t,ra,rb] of T[a].l)if(i===id)put(a,T[a].n,T[a].g,t,rb,ra,3);
  if(s?.g&&s.me?.length){const mf=fam(s.me),far=s.l.filter(x=>x.g.length&&!x.c.length&&!fam(x.g).some(f=>mf.includes(f))),co=new Map(nx.map(e=>[e.i,e]));
