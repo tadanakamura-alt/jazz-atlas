@@ -31,7 +31,7 @@ async function person(id,alive,show,busy){const k='p-'+id;let d=await load(k);if
  d.feat=sort(Object.values(m));d.featMore=Math.max(0,t['release-count']-t.releases.length);d.full=1;await keep(k,d);show(d)}
 /* 盤：参加者がいちばん詳しい版を選ぶ */
 const PERF=/^(instrument|vocal|performer|performing orchestra|conductor|producer|programming)$/;
-async function album(id,alive,show,busy){const k='a-'+id;let d=await load(k);if(d){show(d);if(Date.now()-d.at<KEEP)return}
+async function album(id,alive,show,busy){const k='a-'+id;let d=await load(k);if(d){show(d);if(Date.now()-d.at<KEEP&&(d.q||d.qx))return}
  const g=await get(`release-group/${id}?inc=artist-credits+url-rels`,alive,busy);d={id,...rg(g,cr(g)),at:Date.now()};show(d);
  const x=await get(`release?release-group=${id}&status=official&limit=6&inc=recordings+artist-credits+artist-rels+recording-level-rels+recording-rels+labels+url-rels`,alive,busy);
  const rels=r=>[...(r.relations||[]).map(y=>[y,0]),...(r.media||[]).flatMap(m=>(m.tracks||[]).flatMap(t=>(t.recording?.relations||[]).map(y=>[y,t.position]))) ].filter(([y])=>y.artist&&PERF.test(y.type)),R=x.releases.map(r=>[r,rels(r)]).sort((a,b)=>b[1].length-a[1].length);
@@ -39,7 +39,11 @@ async function album(id,alive,show,busy){const k='a-'+id;let d=await load(k);if(
   const main=new Set(d.c.map(c=>c[0]));for(const m of r.media||[])for(const t of m.tracks||[])for(const [i,n] of cr(t))if(!main.has(i)&&!VA.has(i)){const e=p[i]??={i,n,r:new Set(),c:0};e.c++;if(!e.r.size)e.r.add('featured')}
   d.label=(r['label-info']||[]).map(l=>l.label?.name).find(n=>n&&n!=='[no label]')||'';d.tr=(r.media||[]).flatMap(m=>(m.tracks||[]).map(t=>[t.title,cr(t)])).slice(0,60)}
  d.p=Object.values(p).map(e=>({...e,r:[...e.r]})).sort((a,b)=>b.c-a.c);
- d.q=[...x.releases,g].flatMap(r=>r.relations||[]).map(y=>y.url?.resource).find(u=>/^https:\/\/(www|open|play)\.qobuz\.com\/(.*\/)?album\//.test(u||''))||'';d.full=1;await keep(k,d);show(d)}
+ const qz=l=>l.flatMap(r=>r.relations||[]).map(y=>y.url?.resource).find(u=>/^https:\/\/(www|open|play)\.qobuz\.com\/(.*\/)?album\//.test(u||''))||'';
+ d.q=qz([...x.releases,g]);d.full=1;show(d);
+ /* 先の6版にQobuzのリンクが無ければ、ほかの版も見る */
+ if(!d.q){const y=await get(`release?release-group=${id}&limit=100&inc=url-rels`,alive,busy).catch(e=>{if(e instanceof Gone)throw e});if(y)d.q=qz(y.releases);d.qx=y?1:0}
+ await keep(k,d);show(d)}
 const search=async(v,alive,show,busy)=>{const q=encodeURIComponent(v),k='s-'+v.toLowerCase();const c=mem.get(k);if(c)return show(c);
  const a=await get(`artist?query=${q}&dismax=true&limit=12`,alive,busy),o={a:a.artists.filter(x=>x.score>45&&!VA.has(x.id)).map(x=>({i:x.id,n:x.name,d:x.disambiguation||'',cc:x.country||'',s:x.score,al:(x.aliases||[]).map(z=>z.name)}))};show(o);
  const g=await get(`release-group?query=${q}&dismax=true&limit=12`,alive,busy);o.g=g['release-groups'].filter(x=>x.score>45).map(x=>rg(x,cr(x)));mem.set(k,o);show(o)};

@@ -53,6 +53,7 @@ records:{
  qob:"https://www.qobuz.com/us-en/album/sunday-at-the-village-vanguard-bill-evans-trio/qlrsn75jfkoua",
  src:[]},
 "undercurrent":{
+ qob:"https://www.qobuz.com/us-en/album/undercurrent-bill-evans-jim-hall/0724353822859",
  ja:"アンダーカレント",
  by:"Bill Evans & Jim Hall",
  people:"Bill Evans|ピアノ; Jim Hall|ギター",
@@ -178,6 +179,7 @@ records:{
  ear:[["God Bless the Child","15分にわたって、ゴスペル風のリズムが続きます。"],["All the Things You Are","長いピアノの前奏から始まります。有名な曲ですが、最初は何の曲かわからないかもしれません。"]],
  src:[]},
 "magico":{
+ qob:"https://www.qobuz.com/us-en/album/magico-charlie-haden-egberto-gismonti-jan-garbarek/0004228234742",
  ja:"マジコ",
  by:"Haden / Garbarek / Gismonti",
  people:"Charlie Haden|ベース; Jan Garbarek|サックス; Egberto Gismonti|ギター、ピアノ",
@@ -207,6 +209,7 @@ records:{
  qob:"https://www.qobuz.com/us-en/album/sunrise-masabumi-kikuchi-trio/0060252789555",
  src:[["ECM Records","https://ecmrecords.com/product/sunrise-masabumi-kikuchi-trio/"],["NPR","https://www.npr.org/2012/05/29/153919746/anti-virtuoso-piano-delicate-and-despoiled"]]},
 "liberation":{
+ qob:"https://www.qobuz.com/ch-de/album/liberation-music-orchestra-charlie-haden/0001110511882",
  ja:"リベレーション・ミュージック・オーケストラ",
  by:"Charlie Haden",
  people:"Charlie Haden|ベース; Carla Bley|ピアノ、編曲; Don Cherry|コルネット、フルート; Dewey Redman|サックス; Gato Barbieri|テナーサックス; Roswell Rudd|トロンボーン; Howard Johnson|チューバ; Paul Motian|ドラム; Andrew Cyrille|ドラム",
@@ -216,6 +219,7 @@ records:{
  ear:[["Song for Ché","Hadenの長いベースソロが聴けます。"],["We Shall Overcome","公民権運動で歌われた有名な曲を、アルバムの最後に短く演奏しています。"]],
  src:[]},
 "shapeofjazz":{
+ qob:"https://www.qobuz.com/us-en/album/the-shape-of-jazz-to-come-ornette-coleman/0603497920310",
  ja:"ジャズ来るべきもの",
  by:"Ornette Coleman",
  people:"Ornette Coleman|アルトサックス; Don Cherry|コルネット; Charlie Haden|ベース; Billy Higgins|ドラム",
@@ -360,6 +364,7 @@ records:{
  ear:[["Cha Cha","ラテン音楽のリズムに、エチオピア風のメロディーが乗っています。"],["Masenqo","題名は、弦が1本だけのエチオピアの楽器の名前です。ざらっとした音色に注目してください。"]],
  src:[["PointCulture（参加者）","https://www.pointculture.be/mediatheque/musiques-du-monde/inspiration-information-vol3-mk9871"],["NPR","https://www.npr.org/2009/07/20/106688606/mulatu-astatkes-ethio-jazz-gets-a-new-edge"],["frieze","https://frieze.com/article/inspiration-information-3"]]},
 "moneyjungle":{
+ qob:"https://www.qobuz.com/us-en/album/money-jungle-duke-ellington-charlie-mingus-max-roach/0724353822750",
  ja:"マネー・ジャングル",
  by:"Duke Ellington",
  people:"Duke Ellington|ピアノ; Charles Mingus|ベース; Max Roach|ドラム",
