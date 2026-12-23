@@ -48,6 +48,24 @@ window.QOBUZ={
 '9689aa5a-4471-4fb4-9721-07cecda0fa9f':139708, // A Tribe Called Quest
 '8472f0ce-c57d-46f2-93db-d4a6f6e6473a':694605, // 上原ひろみ
 'fbc87e6f-e9ee-47b6-ae59-abea98a40680':4786658, // 454
+/* ここから、MusicBrainzに登録されているQobuzのリンク（2026-12-23） */
+'130c2184-14f2-4180-a216-04b5a333be57':1131690, // Sampha
+'1ba1d493-7114-45e2-b163-a36d49a0c065':462118, // Chet Baker
+'2f31098d-1258-4f8f-af5f-95815b02f2d2':41438, // Ivan Lins
+'300c4c73-33ac-4255-9d57-4e32627f5e13':43157, // Ringo Starr
+'309c62ba-7a22-4277-9f67-4a162526d18a':37921, // Beck
+'3c004c98-aab6-4b63-a2df-e07c98e73b0a':53290, // José Feliciano
+'5e85f4f1-a491-4e63-9103-6065c5e997d4':36227, // Itzhak Perlman
+'668fd73c-bf54-4310-a139-305517f05311':25050, // Willie Nelson
+'69d9c5ba-7bba-4cb7-ab32-8ccc48ad4f97':574593, // Floating Points
+'8a40d683-e22f-491d-9bff-5e094d212964':35728, // James Cotton
+'963e93e1-3161-4d1d-9366-1be0e6c910a2':1746431, // Gigi Masin
+'b3a0912a-a62a-4388-9368-7cb21ed5caf9':38680, // Pharoah Sanders
+'bb0a1e95-9444-4a05-a1bb-22b8d7ed7844':148772, // Laura Nyro
+'cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c':4591081, // Damian “Jr. Gong” Marley
+'ee69197a-ca57-42ba-bd23-93b756391a5d':38679, // Gábor Szabó
+'f41490ce-fe39-435d-86c0-ab5ce098b423':38508, // Simple Minds
+'fe19b809-e86c-4736-882a-53b72e23171b':37591, // Ramsey Lewis
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
@@ -59,4 +77,12 @@ window.QALBUM={
 '29cfeda7-a273-4b91-b542-cde3f3bfaaec':'u9kw20ui1s71n', // 454 GANGSTER PARTY
 'e8dbb926-8f01-49a2-80e7-7413761fbea4':'aeva6pnyhb0ob', // 454 ONE IN A MILLION
 'ca211013-594b-4c8e-9233-7f25aa3d16f0':'sjiyqujzs8lla', // 454 THANKFUL
+/* ここから、MusicBrainzに登録されているQobuzのリンク（2026-12-23） */
+'b9e168e5-6ace-4103-9cbe-be7684330cfb':'teeav32yhnix0', // Wind
+'c7126542-56ab-3d15-8a86-9caf5b3d4de1':'0060254766588', // New Gold Dream (81–82–83–84)
+'df0bfd42-78a9-40c3-a45f-a12e10d446f8':'0060255735471', // Odelay
+'35cf2c19-9fc8-3b43-8760-f2ca6042cd17':'0099923842927', // Ringo Rama
+'2fc131ce-5962-32ba-bc5b-51d1c6f770b5':'0603497936083', // Doo-Bop
+'970f689d-1778-4953-b3ed-48d057625724':'cnjjko523sz0b', // Promises
+'b745c43d-3abf-48a3-8caf-81c25d40d100':'cs3avlj7fx50b', // Lahai
 };
