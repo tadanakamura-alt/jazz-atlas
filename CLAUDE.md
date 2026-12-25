@@ -1,0 +1,34 @@
+# JAZZ ATLAS（仮称）
+
+ジャズを探すための、個人用のWebアプリ。主にスマホで使う。HTML・CSS・JavaScriptだけで動き、サーバーの処理はない。
+公開先は https://tadanakamura-alt.github.io/jazz-atlas/ で、`main` の直下がそのままGitHub Pagesに出る。**このリポジトリは公開なので、個人情報、鍵、他のサイトの文章の写しを入れない。**
+
+## 守ること
+- 架空のアルバム、曲、参加ミュージシャンを作らない。共演、師弟、影響の関係は事実に基づいて扱い、典拠を確認できるようにする。
+- 実際の人のつながりと「音楽性が似ている」という評価を区別する。確認した事実と、AIによる解釈も区別する。
+- Qobuzでの配信の有無は、確認できていなければ断定しない。Qobuzから大量に情報を集めない。
+- 画像は、自由に使えるもの（Wikimedia Commonsなど。`img/` に縮小して置き、作者と条件を書く）、Cover Art Archive、Apple Musicのジャケット（リンクつき）、店のサイト自身の紹介用画像だけを使う。映画サイトなどの画像は使わない。
+- 読み込みを遅くしない。画像は小さいwebpと遅延読み込みにする。
+- 画面の言葉は、ふつうの日本語の「です・ます」にする。「地層」「旅」「断面」のような比喩の用語は、わかりづらいと指摘されたので使わない。
+- 元々の狙いは、共演者だけでなく「近いアーティスト」（方向性が似ている人、同じ層に人気の人）を探せること。
+- 自分用のWebアプリのまま育てる。端末間の同期とアプリストアへの公開は選ばれなかった。
+
+## ファイル
+- `app.js`：画面と画面の切り替え（`#home` `#find` `#wall` `#tours` `#read` `#cut` など）。`live.js`：MusicBrainzなどからその場で取得（1秒に1回以下、端末に30日保存）。`sw.js`：オフライン対応。
+- `content.js`（解説つき42枚）、`features.js` `features2.js`（特集）、`read.js`（読み物と本）、`episodes.js`、`media.js`（画像の一覧）、`qobuz.js`：直接編集する。
+- `spots.js` `films.js`：`work/data/spots/` の `live.txt` `shops.txt` `films.txt` `films2.txt` を直し、そこで `python gen.py`。
+- `eras.js`（種類とJAZZ×○○）：`work/data/eras/list.txt` を直し、そこで `mb.py`（番号の照合）、`wk.py`（ジャンルの確認）、`build.py`。照合の手直しは `fix.json`、発売年は `year.json`。載せるのは、実在とジャンルの組み合わせを典拠で確かめたものだけ。
+- `data.js`：`work/` で `python tools/fetch_wp.py data/seeds.json data/wp` のあと `node tools/build.mjs`。`songs.js`：`work/` で `python tools/songs_pack.py`。
+- `media.js` を作った `media*.py` は記録として置いてある。元の画像がないので、そのままでは動かない。
+
+## 公開の手順
+1. 変えたら `index.html` の `?v=番号` を全部同じ新しい番号に上げる（上げないと端末に古いファイルが残る）。いまはv33。
+2. `node --check` と、幅375pxでの表示（横にはみ出さない、エラーが出ない）を確かめる。確認は `python -m http.server` で開く。
+3. `main` に入れて、公開中のファイルが同じになったか確かめる。
+
+## つまずいた点
+- MusicBrainzは503、Wikipediaは429をよく返す。まとめて1回で取り、間をあける。アルバムと人の番号はWikidataから取ると速い（`wd.py`）。
+- MusicBrainzの発売年は、録音年や再発の年のことがある。
+- 店は、2026年以降の予定や記事を確認できたものだけ「確認済み」にする。ほかは自動で「営業は要確認」と出る。
+- jazz.co.jp は自動の取得を断る。くり返さない。
+- タワーレコード福岡パルコ店は、2027年2月末の閉店と4月の移転の予定があるため載せていない。移転後に見直す。

@@ -1,0 +1,299 @@
+#s|early|ニューオーリンズ・ジャズ|1910〜20年代|録音に残るジャズの始まり。何人もの管楽器が同時に旋律を吹く、にぎやかな合奏が特徴です。|アメリカ南部の港町ニューオーリンズで育ち、演奏家の移動とともにシカゴやニューヨークへ広がりました。この時代の録音はSP盤で出たため、今は編集盤で聴くのが一般的です。|Dixieland jazz
+Louis Armstrong|ルイ・アームストロング|トランペット、歌|The Complete Hot Five & Hot Seven Recordings|2000|1925〜28年の録音を集めた編集盤。一人の即興を主役にした演奏で知られます。
+King Oliver|キング・オリヴァー|コルネット||0|若いアームストロングをシカゴの楽団に呼び寄せた人です。
+Jelly Roll Morton|ジェリー・ロール・モートン|ピアノ||0|即興と、細かく決めた編曲を組み合わせました。
+Sidney Bechet|シドニー・ベシェ|ソプラノサックス、クラリネット||0|ソプラノサックスをジャズに広めた一人です。
+Bix Beiderbecke|ビックス・バイダーベック|コルネット||0|澄んだ音色で知られ、28歳で亡くなりました。
+Original Dixieland Jass Band|オリジナル・ディキシーランド・ジャス・バンド|バンド||0|1917年に、最初のジャズのレコードとされる盤を出しました。
+Kid Ory|キッド・オリー|トロンボーン||0|アームストロングのホット・ファイヴにも参加しました。
+#s|swing|スウィング|1930〜40年代前半|大人数の楽団（ビッグバンド）が、踊るための音楽として大流行した時代です。|編曲された合奏の間に、一人ずつの即興が入ります。弾むようなリズムがいちばんの魅力です。|Swing music
+Duke Ellington|デューク・エリントン|ピアノ、作曲|Ellington at Newport|1956|「Diminuendo and Crescendo in Blue」の長いサックス独奏で有名なライブ盤です。
+Count Basie|カウント・ベイシー|ピアノ|The Atomic Mr. Basie|1958|ニール・ヘフティが曲と編曲を書いた、後期の代表作です。
+Benny Goodman|ベニー・グッドマン|クラリネット|The Famous 1938 Carnegie Hall Jazz Concert|1950|1938年にカーネギーホールで開いた公演の録音です。
+Lester Young|レスター・ヤング|テナーサックス|The President Plays With the Oscar Peterson Trio|1959|軽くやわらかい音色で、後の演奏家に影響を与えました。
+Coleman Hawkins|コールマン・ホーキンス|テナーサックス|The Hawk Flies High|1957|テナーサックスをジャズの主役の楽器にした人です。
+Django Reinhardt|ジャンゴ・ラインハルト|ギター|Djangology|1961|フランスで活動し、弦楽器だけの楽団で人気になりました。
+Art Tatum|アート・テイタム|ピアノ|The Art Tatum - Ben Webster Quartet|1958|速く正確な指使いで、多くのピアニストを驚かせました。
+Benny Carter|ベニー・カーター|アルトサックス、編曲|Further Definitions|1962|サックス4本の合奏を聴ける、編曲の名手の作品です。
+Artie Shaw|アーティ・ショウ|クラリネット||0|「Begin the Beguine」が大ヒットしました。
+Glenn Miller|グレン・ミラー|トロンボーン、楽団||0|「Moonlight Serenade」や「In the Mood」で知られます。
+#s|bebop|ビバップ|1940年代半ば〜50年代|踊る音楽から、少人数の即興をじっくり聴く音楽へ変わった時代です。|速いテンポと複雑な和音の上で、演奏家が腕を競いました。いまのジャズの演奏の基本は、ここで形になりました。|Bebop
+Charlie Parker|チャーリー・パーカー|アルトサックス|Charlie Parker With Strings|1950|弦楽器の伴奏に乗せて、有名な曲を美しく吹いています。
+Dizzy Gillespie|ディジー・ガレスピー|トランペット|Sonny Side Up|1959|ソニー・ロリンズ、ソニー・スティットとの熱い競演です。
+Bud Powell|バド・パウエル|ピアノ|The Amazing Bud Powell|1952|ビバップの弾き方をピアノで完成させた人です。
+Thelonious Monk|セロニアス・モンク|ピアノ|Brilliant Corners|1957|独特の間と響きを持つ自作曲が中心です。
+Max Roach|マックス・ローチ|ドラム|Clifford Brown & Max Roach|1954|クリフォード・ブラウンと組んだ双頭バンドの作品です。
+Fats Navarro|ファッツ・ナヴァロ|トランペット|The Fabulous Fats Navarro, Volume 1|1956|26歳で亡くなった、張りのある音の名手です。
+Dexter Gordon|デクスター・ゴードン|テナーサックス|Go|1962|堂々とした大きな音を楽しめる、ブルーノートの人気盤です。
+Sonny Stitt|ソニー・スティット|アルト、テナーサックス|Sonny Stitt/Bud Powell/J.J. Johnson|1956|バド・パウエルらと組んだ、勢いのある演奏です。
+Tadd Dameron|タッド・ダメロン|ピアノ、作曲|Fontainebleau|1956|ビバップの時代を代表する作曲家の一人です。
+J.J. Johnson|J.J.ジョンソン|トロンボーン|The Eminent Jay Jay Johnson, Volume 1|1955|速いビバップをトロンボーンで吹きこなしました。
+Barry Harris|バリー・ハリス|ピアノ|At the Jazz Workshop|1960|ビバップを長く教え続けたピアニストの、ライブ盤です。
+#s|cool|クール・ジャズ／ウエストコースト|1940年代末〜50年代|力強さよりも、落ち着いた音色と整った編曲を大事にしたジャズです。|ビバップの後に広がり、特にアメリカ西海岸で盛んになりました。静かに聴きたいときの入口にも向いています。|Cool jazz
+Miles Davis|マイルス・デイヴィス|トランペット|Birth of the Cool|1957|1949〜50年の録音。9人編成の落ち着いた合奏です。
+Gerry Mulligan|ジェリー・マリガン|バリトンサックス|Mulligan Meets Monk|1957|セロニアス・モンクとの共演盤です。
+Chet Baker|チェット・ベイカー|トランペット、歌|Chet Baker Sings|1954|つぶやくような歌とトランペットの両方を聴けます。
+Dave Brubeck|デイヴ・ブルーベック|ピアノ|Time Out|1959|5拍子の「Take Five」が入った大ヒット作です。
+Paul Desmond|ポール・デスモンド|アルトサックス|Take Ten|1963|「Take Five」の作曲者。やわらかい音色が魅力です。
+Stan Getz|スタン・ゲッツ|テナーサックス|Focus|1962|弦楽器の合奏に合わせて即興で吹いた作品です。
+Lennie Tristano|レニー・トリスターノ|ピアノ|Lennie Tristano|1956|多重録音も取り入れた、独自の考え方の作品です。
+Lee Konitz|リー・コニッツ|アルトサックス|Motion|1961|サックス、ベース、ドラムだけの三人で録音しました。
+Art Pepper|アート・ペッパー|アルトサックス|Art Pepper Meets the Rhythm Section|1957|マイルス・デイヴィスのバンドの三人と共演しています。
+Modern Jazz Quartet|モダン・ジャズ・カルテット|バンド|Django|1956|ヴィブラフォンの入った、室内楽のような四人組です。
+Jimmy Giuffre|ジミー・ジュフリー|クラリネット、サックス|The Jimmy Giuffre 3|1957|ドラムのいない、静かな三人組の演奏です。
+#s|hard|ハードバップ|1950年代半ば〜60年代|ビバップに、ブルースやゴスペルの力強さが加わったジャズです。|ブルーノートの有名盤の多くがこの時代のものです。覚えやすい旋律の曲も多く、最初に聴くジャズにも向いています。|Hard bop
+Art Blakey|アート・ブレイキー|ドラム|Moanin'|1959|ジャズ・メッセンジャーズの代表作。表題曲が特に有名です。
+Horace Silver|ホレス・シルヴァー|ピアノ|Song for My Father|1965|ラテン風のリズムの表題曲が人気です。
+Clifford Brown|クリフォード・ブラウン|トランペット|Study in Brown|1955|25歳で亡くなった、明るく力強い音の名手です。
+Sonny Rollins|ソニー・ロリンズ|テナーサックス|Saxophone Colossus|1957|カリブ風の「St. Thomas」が入った代表作です。
+Cannonball Adderley|キャノンボール・アダレイ|アルトサックス|Somethin' Else|1958|マイルス・デイヴィスが参加し、「枯葉」が有名です。
+Lee Morgan|リー・モーガン|トランペット|The Sidewinder|1964|ノリのよい表題曲がヒットしました。
+Hank Mobley|ハンク・モブレー|テナーサックス|Soul Station|1960|おだやかで歌うようなサックスを楽しめます。
+Sonny Clark|ソニー・クラーク|ピアノ|Cool Struttin'|1958|日本で特に人気の高い1枚です。
+Kenny Dorham|ケニー・ドーハム|トランペット|Una Mas|1963|ジョー・ヘンダーソンが参加しています。
+Donald Byrd|ドナルド・バード|トランペット|Byrd in Flight|1960|後にファンク寄りの作品でも成功しました。
+Wes Montgomery|ウェス・モンゴメリー|ギター|The Incredible Jazz Guitar of Wes Montgomery|1960|親指で弾く、丸く太い音が特徴です。
+Benny Golson|ベニー・ゴルソン|テナーサックス、作曲|Groovin' With Golson|1959|「I Remember Clifford」などの名曲を書いた人です。
+Freddie Hubbard|フレディ・ハバード|トランペット|Ready for Freddie|1962|勢いのある高い音と技術で知られます。
+#s|modal|モード・ジャズ|1950年代末〜60年代|次々に変わる和音ではなく、ひとつの音階をもとに、ゆったりと即興するジャズです。|使う和音を減らしたことで、旋律や響きを長く味わえるようになりました。『Kind of Blue』がその代表です。|Modal jazz
+Miles Davis|マイルス・デイヴィス|トランペット|Kind of Blue|1959|ジャズでいちばん有名なアルバムのひとつです。
+John Coltrane|ジョン・コルトレーン|テナー、ソプラノサックス|My Favorite Things|1961|ミュージカルの曲を、長い即興の題材にしました。
+Bill Evans|ビル・エヴァンス|ピアノ|Sunday at the Village Vanguard|1961|『Kind of Blue』にも参加したピアニストのトリオです。
+Herbie Hancock|ハービー・ハンコック|ピアノ|Maiden Voyage|1965|海をテーマにした、広がりのある演奏です。
+Wayne Shorter|ウェイン・ショーター|テナーサックス、作曲|Speak No Evil|1966|不思議な響きの自作曲が並びます。
+McCoy Tyner|マッコイ・タイナー|ピアノ|The Real McCoy|1967|コルトレーンのバンドを離れた後の、力強い作品です。
+Joe Henderson|ジョー・ヘンダーソン|テナーサックス|Page One|1963|「Blue Bossa」と「Recorda Me」が入っています。
+George Russell|ジョージ・ラッセル|作曲、理論|Ezz-thetics|1961|モードの考え方に影響を与えた理論を書いた人です。
+Bobby Hutcherson|ボビー・ハッチャーソン|ヴィブラフォン|Components|1966|透き通った音色を楽しめます。
+Grant Green|グラント・グリーン|ギター|Idle Moments|1965|15分ほどあるゆったりした表題曲が人気です。
+Kenny Garrett|ケニー・ギャレット|アルトサックス|Pursuance: The Music of John Coltrane|1996|コルトレーンの曲を取り上げた、90年代の作品です。
+#s|free|フリー・ジャズ|1950年代末〜60年代|決まった和音や拍子にしばられず、その場の反応で音を作っていくジャズです。|最初は難しく感じるかもしれません。旋律のはっきりしたオーネット・コールマンからが入りやすいです。|Free jazz
+Ornette Coleman|オーネット・コールマン|アルトサックス|The Shape of Jazz to Come|1959|ピアノを入れず、旋律を自由に広げていきます。
+Cecil Taylor|セシル・テイラー|ピアノ|Unit Structures|1966|ピアノを打楽器のように弾く、激しい演奏です。
+Albert Ayler|アルバート・アイラー|テナーサックス|Spiritual Unity|1965|民謡のような旋律と、叫ぶような音が特徴です。
+Eric Dolphy|エリック・ドルフィー|アルトサックス、バスクラリネット|Out to Lunch!|1964|亡くなった年に出た代表作です。
+Archie Shepp|アーチー・シェップ|テナーサックス|Four for Trane|1965|コルトレーンの曲を中心に取り上げています。
+Don Cherry|ドン・チェリー|トランペット|Complete Communion|1966|後に世界各地の音楽とも結びつきました。
+Sun Ra|サン・ラ|鍵盤、楽団|The Magic City|1966|大人数の楽団で、独自の宇宙観を表現しました。
+John Coltrane|ジョン・コルトレーン|テナーサックス|Ascension|1966|11人で録音した、1曲だけの大作です。
+Art Ensemble of Chicago|アート・アンサンブル・オブ・シカゴ|バンド|Les Stances à Sophie|1970|歌手フォンテラ・バスも参加した映画音楽です。
+Anthony Braxton|アンソニー・ブラクストン|サックス、作曲|For Alto|1971|アルトサックス1本だけで作った2枚組です。
+Paul Bley|ポール・ブレイ|ピアノ|Footloose|1963|静かなフリー・ジャズを聴ける三人組です。
+Andrew Hill|アンドリュー・ヒル|ピアノ、作曲|Point of Departure|1965|エリック・ドルフィーが参加しています。
+#s|soul|ソウル・ジャズ|1950年代末〜70年代|ブルースやゴスペルの感覚を前に出した、体の動くジャズです。|オルガンやギターが活躍します。後にヒップホップのサンプリングにもよく使われました。|Soul jazz
+Jimmy Smith|ジミー・スミス|オルガン|Back at the Chicken Shack|1963|ハモンドオルガンをジャズの人気楽器にした人です。
+Ramsey Lewis|ラムゼイ・ルイス|ピアノ|The In Crowd|1965|客席の手拍子も楽しいライブ盤で、大ヒットしました。
+Lou Donaldson|ルー・ドナルドソン|アルトサックス|Alligator Bogaloo|1967|若いジョージ・ベンソンがギターで参加しています。
+Stanley Turrentine|スタンリー・タレンタイン|テナーサックス|Sugar|1971|太く温かい音で、ゆったりと聴かせます。
+Les McCann|レス・マッキャン|ピアノ、歌|Swiss Movement|1969|エディ・ハリスとのライブ。「Compared to What」が有名です。
+Eddie Harris|エディ・ハリス|テナーサックス|The Electrifying Eddie Harris|1968|電気を通したサックスの「Listen Here」が入っています。
+Jack McDuff|ジャック・マクダフ|オルガン|The Honeydripper|1961|オルガンを中心にした、ブルース色の濃い作品です。
+Dr. Lonnie Smith|ドクター・ロニー・スミス|オルガン|Think!|1969|リー・モーガンも参加しています。
+Charles Earland|チャールズ・アーランド|オルガン|Black Talk!|1970|当時のヒット曲も取り上げた、踊れるオルガン・ジャズです。
+Bobby Timmons|ボビー・ティモンズ|ピアノ|This Here Is Bobby Timmons|1960|「Moanin'」を作曲した人です。
+#s|spiritual|スピリチュアル・ジャズ|1960年代半ば〜70年代|祈りや精神性をテーマにした、長くゆったり高まっていくジャズです。|アフリカやインドの楽器を使う作品もあります。Nujabesや、いまのロンドンのジャズが好きな人にも合いそうです。|Spiritual jazz
+John Coltrane|ジョン・コルトレーン|テナーサックス|A Love Supreme|1965|神への感謝を4つの部分で表した作品です。
+Pharoah Sanders|ファラオ・サンダース|テナーサックス|Karma|1969|30分を超える「The Creator Has a Master Plan」が中心です。
+Alice Coltrane|アリス・コルトレーン|ハープ、ピアノ|Journey in Satchidananda|1971|ハープとインドの弦楽器の響きが重なります。
+Yusef Lateef|ユセフ・ラティーフ|サックス、フルートほか|Eastern Sounds|1961|オーボエなども使った、静かで聴きやすい作品です。
+Lonnie Liston Smith|ロニー・リストン・スミス|鍵盤|Expansions|1975|電気ピアノとゆったりしたリズムが心地よい作品です。
+Gary Bartz|ゲイリー・バーツ|アルトサックス|Harlem Bush Music: Uhuru|1971|歌を入れて、社会へのメッセージも伝えています。
+Doug Carn|ダグ・カーン|鍵盤|Infant Eyes|1971|ジーン・カーンの歌が入った、ブラック・ジャズの作品です。
+Charles Tolliver|チャールズ・トリヴァー|トランペット||0|演奏家自身のレーベル、ストラタ・イーストを作りました。
+Billy Harper|ビリー・ハーパー|テナーサックス|Capra Black|1973|力強い合奏と合唱が印象に残ります。
+Joe Henderson|ジョー・ヘンダーソン|テナーサックス|The Elements|1974|アリス・コルトレーンが参加しています。
+Phil Ranelin|フィル・ラネリン|トロンボーン|The Time Is Now!|1974|デトロイトのレーベル、トライブの作品です。
+#s|fusion|フュージョン|1970〜80年代|電気楽器を取り入れ、ロックやファンクのリズムと合わせたジャズです。|マイルス・デイヴィスのバンドにいた人たちが、それぞれのバンドを作って広めました。|Jazz fusion
+Miles Davis|マイルス・デイヴィス|トランペット|Bitches Brew|1970|電気楽器を重ねた2枚組。ここから多くのバンドが生まれました。
+Herbie Hancock|ハービー・ハンコック|鍵盤|Head Hunters|1973|「Chameleon」の太いベースで有名な、ファンク寄りの作品です。
+Weather Report|ウェザー・リポート|バンド|Heavy Weather|1977|「Birdland」が大ヒットしました。
+Return to Forever|リターン・トゥ・フォーエヴァー|バンド|Romantic Warrior|1976|チック・コリアが率いたバンドの、技巧をこらした作品です。
+Mahavishnu Orchestra|マハヴィシュヌ・オーケストラ|バンド|The Inner Mounting Flame|1971|ジョン・マクラフリンの激しいギターが中心です。
+Jaco Pastorius|ジャコ・パストリアス|ベース|Jaco Pastorius|1976|ベースで旋律も和音も弾いてみせたデビュー作です。
+Pat Metheny Group|パット・メセニー・グループ|バンド|Still Life (Talking)|1987|ブラジル音楽の影響が感じられる、明るい作品です。
+George Benson|ジョージ・ベンソン|ギター、歌|Breezin'|1976|歌とギターの両方で大ヒットしました。
+Stanley Clarke|スタンリー・クラーク|ベース|School Days|1976|ベースを主役にした作品です。
+Billy Cobham|ビリー・コブハム|ドラム|Spectrum|1973|「Stratus」はMassive Attackにサンプリングされました。
+Grover Washington, Jr.|グローヴァー・ワシントン・ジュニア|サックス|Winelight|1980|ビル・ウィザースの歌う「Just the Two of Us」が入っています。
+Bob James|ボブ・ジェームス|鍵盤|One|1974|「Nautilus」はヒップホップで何度もサンプリングされました。
+John Scofield|ジョン・スコフィールド|ギター|Still Warm|1986|ブルースの感覚が強いギターです。
+Michael Brecker|マイケル・ブレッカー|テナーサックス|Michael Brecker|1987|多くの録音に参加した名手の、初めてのリーダー作です。
+#s|europe|ヨーロッパのジャズ|1970年代〜|静けさや余韻を大事にした、ドイツのレーベルECMなどのジャズです。|クラシックや各地の民謡の影響も感じられます。夜に一人で聴くのにも向いています。|ECM Records
+Keith Jarrett|キース・ジャレット|ピアノ|The Köln Concert|1975|アメリカ出身。ドイツのケルンで開いた、即興だけの独奏会です。
+Jan Garbarek|ヤン・ガルバレク|サックス|Officium|1994|古い教会音楽を歌う四人組、ヒリヤード・アンサンブルとの共演です。
+Eberhard Weber|エバーハルト・ウェーバー|ベース|The Colours of Chloë|1974|ベースと弦楽器が、風景のように広がります。
+Tomasz Stańko|トマス・スタンコ|トランペット|Suspended Night|2004|ポーランドの若い三人と組んだ、かげりのある演奏です。
+Esbjörn Svensson Trio|エスビョルン・スヴェンソン・トリオ（e.s.t.）|バンド|Seven Days of Falling|2003|ロックや電子音楽が好きな人にも聴きやすい三人組です。
+Enrico Rava|エンリコ・ラヴァ|トランペット|The Pilgrim and the Stars|1975|イタリアを代表するトランペット奏者です。
+John Surman|ジョン・サーマン|サックス|Upon Reflection|1979|サックスとシンセサイザーを一人で重ねて作りました。
+Kenny Wheeler|ケニー・ホイーラー|トランペット|Gnu High|1976|カナダ出身でイギリスで活動。キース・ジャレットが参加しています。
+Bobo Stenson|ボボ・ステンソン|ピアノ|Cantando|2008|スウェーデンのピアニストの、静かな三人組です。
+Michel Petrucciani|ミシェル・ペトルチアーニ|ピアノ|Solo Live|1998|フランスのピアニストの、明るく力強い独奏です。
+#s|neo|伝統を見直したジャズ|1980〜90年代|電気楽器の流行の後、アコースティックな演奏に戻った若い世代のジャズです。|ウィントン・マルサリスが中心になりました。新しさもありながら、昔からのジャズが好きな人に聴きやすいです。|Neo-bop jazz
+Wynton Marsalis|ウィントン・マルサリス|トランペット|Black Codes (From the Underground)|1985|この動きを代表する1枚です。
+Branford Marsalis|ブランフォード・マルサリス|サックス|Crazy People Music|1990|ウィントンの兄。力強い四人組の演奏です。
+Roy Hargrove|ロイ・ハーグローヴ|トランペット|Earfood|2008|覚えやすい曲が多く、後にヒップホップの人たちとも共演しました。
+Joshua Redman|ジョシュア・レッドマン|サックス|MoodSwing|1994|ブラッド・メルドーらとの四人組です。
+Geri Allen|ジェリ・アレン|ピアノ|Twenty One|1994|ロン・カーター、トニー・ウィリアムスと組んでいます。
+Mulgrew Miller|マルグリュー・ミラー|ピアノ|Hand in Hand|1992|多くの若手に慕われたピアニストです。
+Terence Blanchard|テレンス・ブランチャード|トランペット|The Malcolm X Jazz Suite|1993|スパイク・リー監督の映画音楽でも知られます。
+Christian McBride|クリスチャン・マクブライド|ベース|Gettin' to It|1995|23歳の年に出した、初めてのリーダー作です。
+Nicholas Payton|ニコラス・ペイトン|トランペット|Gumbo Nouveau|1996|故郷ニューオーリンズの古い曲を新しく演奏しています。
+Cyrus Chestnut|サイラス・チェスナット|ピアノ|Revelation|1994|ゴスペルの影響を感じるピアノです。
+#s|now|いまのジャズ（アメリカ）|1990年代末〜|ロック、ヒップホップ、クラシックなどを自然に取り込む、いまの世代のジャズです。|同じ演奏家がいろいろなアルバムに参加しているので、気に入った人からたどると広がります。|2010s in jazz
+Brad Mehldau|ブラッド・メルドー|ピアノ|Largo|2002|ロックの録音方法も取り入れた作品です。
+Robert Glasper|ロバート・グラスパー|ピアノ、鍵盤|Black Radio|2012|多くの歌手やラッパーを迎え、グラミー賞を受けました。
+Kamasi Washington|カマシ・ワシントン|テナーサックス|The Epic|2015|3枚組、約3時間の大作です。
+Brian Blade|ブライアン・ブレイド|ドラム|Season of Changes|2008|ゆっくり大きく盛り上がるバンドの演奏です。
+Ambrose Akinmusire|アンブローズ・アキンムシーレ|トランペット|When the Heart Emerges Glistening|2011|ブルーノートからの初めての作品です。
+Vijay Iyer|ヴィジェイ・アイヤー|ピアノ|Historicity|2009|さまざまな時代の曲を、三人で組み立て直しています。
+Mary Halvorson|メアリー・ハルヴォーソン|ギター|Amaryllis|2022|六人組の演奏に、弦楽四重奏も加わります。
+Christian Scott|クリスチャン・スコット（チーフ・アジュアー）|トランペット|Stretch Music|2015|ジャズの形を広げるという考えを、題名にしています。
+Makaya McCraven|マカヤ・マクレイヴン|ドラム|Universal Beings|2018|4つの街での即興演奏を録音し、編集して作りました。
+Jason Moran|ジェイソン・モラン|ピアノ|Ten|2010|結成10年のトリオ、バンドワゴンの作品です。
+Esperanza Spalding|エスペランサ・スポルディング|ベース、歌|Chamber Music Society|2010|弦楽器とベースと歌を組み合わせました。
+Joel Ross|ジョエル・ロス|ヴィブラフォン|KingMaker|2019|若い世代のヴィブラフォン奏者のデビュー作です。
+Immanuel Wilkins|イマニュエル・ウィルキンス|アルトサックス|Omega|2020|ジェイソン・モランがプロデュースしました。
+#s|uk|イギリスの新しいジャズ|2010年代〜|ロンドンの若い世代が、アフロビート、レゲエ、クラブ音楽と混ぜて作るジャズです。|踊れる曲が多く、お互いのバンドに参加し合っています。|British jazz
+Shabaka and the Ancestors|シャバカ・アンド・ジ・アンセスターズ|バンド|Wisdom of Elders|2016|南アフリカの演奏家たちと録音しました。
+Sons of Kemet|サンズ・オブ・ケメット|バンド|Your Queen Is a Reptile|2018|サックスとテューバに、二人のドラムという編成です。
+Nubya Garcia|ヌバイア・ガルシア|テナーサックス|Source|2020|レゲエやコロンビアの音楽も取り入れています。
+Ezra Collective|エズラ・コレクティヴ|バンド|Where I'm Meant to Be|2022|2023年のマーキュリー賞を受けました。
+Moses Boyd|モーゼス・ボイド|ドラム|Dark Matter|2020|クラブ音楽の低音と、ジャズの演奏が一緒になっています。
+Yussef Dayes|ユセフ・デイズ|ドラム|Black Classical Music|2023|初めての単独アルバムです。
+Alfa Mist|アルファ・ミスト|鍵盤、ラップ|Antiphon|2017|静かな電気ピアノに、ヒップホップのリズムが合います。
+GoGo Penguin|ゴーゴー・ペンギン|バンド|v2.0|2014|電子音楽のようなリズムを、ピアノトリオで演奏します。
+The Comet Is Coming|ザ・コメット・イズ・カミング|バンド|Trust in the Lifeforce of the Deep Mystery|2019|シンセサイザーとサックスの、宇宙を思わせる演奏です。
+Joe Armon-Jones|ジョー・アーモン・ジョーンズ|鍵盤|Turn to Clear View|2019|ダブやファンクの感覚が強い作品です。
+Emma-Jean Thackray|エマ・ジーン・サックレイ|トランペット、歌|Yellow|2021|歌と合奏で、明るく盛り上がります。
+Matthew Halsall|マシュー・ハルソール|トランペット|Salute to the Sun|2020|マンチェスターの、おだやかなスピリチュアル・ジャズです。
+#s|japan|日本のジャズ|1950年代〜|海外のジャズを学びながら、日本の演奏家が独自の音を作ってきました。|1970年代の作品は、近年海外でも再発売されて人気です。ジャズ喫茶で聴いてみるのもおすすめです。|Japanese jazz
+秋吉敏子|秋吉敏子|ピアノ、作曲|孤軍|1974|能の鼓なども使った、ビッグバンドの代表作です。
+渡辺貞夫|渡辺貞夫|アルトサックス|カリフォルニア・シャワー|1978|日本のフュージョンを代表する大ヒット作です。
+日野皓正|日野皓正|トランペット|Hi-Nology|1969|60年代末の若者に人気を集めた作品です。
+山下洋輔トリオ|山下洋輔トリオ|バンド|キアズマ|1976|ドイツでのライブ録音。激しいフリー・ジャズです。
+菊地雅章|菊地雅章|ピアノ|Susto|1981|電気楽器を重ねた、日本のファンクの名盤です。
+福居良|福居良|ピアノ|Scenery|1976|近年、海外の若い聴き手にも広く知られました。
+鈴木勲|鈴木勲|ベース|Blow Up|1973|スリー・ブラインド・マイスを代表する1枚です。
+山本剛|山本剛|ピアノ|Misty|1974|音のよさでも知られる人気盤です。
+上原ひろみ|上原ひろみ|ピアノ|Spiral|2005|変化の多い曲を、三人で一気に弾ききります。
+高柳昌行|高柳昌行|ギター||0|日本のフリー・ジャズの重要なギタリストです。
+大友良英|大友良英|ギター、ターンテーブル||0|ノイズからドラマの音楽まで手がけています。
+峰厚介|峰厚介|テナーサックス|Mine|1970|スリー・ブラインド・マイスの最初の作品です。
+#s|vocal|ジャズ・ボーカル|1930年代〜|歌が主役のジャズです。同じ曲を歌手ごとに聴き比べる楽しみもあります。|歌詞の伝え方や、声を楽器のように使うスキャットが聴きどころです。|Vocal jazz
+Billie Holiday|ビリー・ホリデイ|歌|Lady in Satin|1958|晩年のかすれた声と、弦楽器の伴奏が胸に残ります。
+Ella Fitzgerald|エラ・フィッツジェラルド|歌|Ella and Louis|1956|ルイ・アームストロングとの楽しいデュエットです。
+Sarah Vaughan|サラ・ヴォーン|歌|Sarah Vaughan With Clifford Brown|1955|「バードランドの子守唄」が入った名盤です。
+Nina Simone|ニーナ・シモン|歌、ピアノ|Little Girl Blue|1959|ピアノも自分で弾く、デビュー作です。
+Helen Merrill|ヘレン・メリル|歌|Helen Merrill|1955|日本で特に人気の「You'd Be So Nice to Come Home To」が入っています。
+Carmen McRae|カーメン・マクレエ|歌|Carmen Sings Monk|1990|モンクの曲に歌詞を付けて歌っています。
+Betty Carter|ベティ・カーター|歌|The Audience With Betty Carter|1980|即興の力がよくわかるライブ盤です。
+Johnny Hartman|ジョニー・ハートマン|歌|John Coltrane and Johnny Hartman|1963|低い声とコルトレーンのサックスで、バラードを聴かせます。
+Cassandra Wilson|カサンドラ・ウィルソン|歌|Blue Light 'til Dawn|1993|ブルースやフォークの曲を、低い声で歌っています。
+Norah Jones|ノラ・ジョーンズ|歌、ピアノ|Come Away With Me|2002|フォークやカントリーの雰囲気もある大ヒット作です。
+Gregory Porter|グレゴリー・ポーター|歌|Liquid Spirit|2013|ソウルの感覚もある、温かい低い声です。
+Cécile McLorin Salvant|セシル・マクロリン・サルヴァント|歌|WomanChild|2013|古い歌も、物語のように聴かせます。
+#x|hiphop|ヒップホップ|1990年代〜|ジャズのサンプリングと、生演奏のジャズにラップを乗せる作品の両方があります。|Nujabesが好きなら、まずここからどうぞ。サンプリングされた元のジャズを探すのも楽しいです。|Jazz rap
+Nujabes|ヌジャベス|プロデューサー|Modal Soul|2005|ジャズの録音を使った、美しい曲が並びます。
+Guru|グールー|ラップ|Guru's Jazzmatazz, Volume 1|1993|ドナルド・バードらジャズの演奏家と共演しています。
+A Tribe Called Quest|ア・トライブ・コールド・クエスト|グループ|The Low End Theory|1991|ロン・カーターがベースで1曲参加しています。
+Us3|アススリー|グループ|Hand on the Torch|1993|ブルーノートの録音をサンプリングした「Cantaloop」が大ヒットしました。
+Digable Planets|ディガブル・プラネッツ|グループ|Reachin' (A New Refutation of Time and Space)|1993|くつろいだラップと、ジャズのサンプリングが合います。
+Madlib|マッドリブ|プロデューサー|Shades of Blue|2003|ブルーノートの曲を、許可を得て作り直した作品です。
+Robert Glasper Experiment|ロバート・グラスパー・エクスペリメント|バンド|Black Radio|2012|ジャズの演奏家が、歌とラップを迎えて作りました。
+The Roots|ザ・ルーツ|グループ|Do You Want More?!!!??!|1995|生演奏のヒップホップ。ジャズの感覚が強い作品です。
+Kendrick Lamar|ケンドリック・ラマー|ラップ|To Pimp a Butterfly|2015|カマシ・ワシントンやグラスパーらが参加しています。
+Tom Misch & Yussef Dayes|トム・ミッシュ＆ユセフ・デイズ|ギター、ドラム|What Kinda Music|2020|ギターとドラムの二人が中心です。ラップが入る曲もあります。
+#x|rock|ロック|1960年代末〜|電気ギターの激しさと、ジャズの即興が一緒になった音楽です。|ロックのバンドがジャズに近づいた作品と、その逆の両方を選びました。|Jazz rock
+The Tony Williams Lifetime|ザ・トニー・ウィリアムス・ライフタイム|バンド|Emergency!|1969|マイルス・デイヴィスのバンドにいたドラマーの、激しい三人組です。
+Soft Machine|ソフト・マシーン|バンド|Third|1970|イギリスのロックバンドの、長い4曲を収めた2枚組です。
+Frank Zappa|フランク・ザッパ|ギター、作曲|Hot Rats|1969|歌の少ない、演奏が中心の作品です。
+Steely Dan|スティーリー・ダン|バンド|Aja|1977|ウェイン・ショーターが表題曲でサックスを吹いています。
+Jeff Beck|ジェフ・ベック|ギター|Blow by Blow|1975|歌のない、ギターが主役の大ヒット作です。
+Blood, Sweat & Tears|ブラッド・スウェット・アンド・ティアーズ|バンド|Blood, Sweat & Tears|1968|管楽器の入ったロックで、グラミー賞を受けました。
+The Bad Plus|ザ・バッド・プラス|バンド|These Are the Vistas|2003|ニルヴァーナの曲をピアノトリオで演奏しています。
+Snarky Puppy|スナーキー・パピー|バンド|We Like It Here|2014|客を入れたスタジオでの、大人数の生演奏です。
+Donny McCaslin|ダニー・マッキャスリン|テナーサックス|Beyond Now|2016|デヴィッド・ボウイ『★』に参加した後に作りました。
+#x|funk|ファンク／ソウル|1970年代〜|体が動くリズムと歌心を、ジャズの演奏で楽しめます。|ジャズ・ファンクやレアグルーヴと呼ばれ、サンプリングの元にもなってきました。|Jazz-funk
+Herbie Hancock|ハービー・ハンコック|鍵盤|Thrust|1974|『Head Hunters』の次に出た、さらに細かいリズムの作品です。
+Donald Byrd|ドナルド・バード|トランペット|Places and Spaces|1975|マイゼル兄弟が手がけた、歌も入った明るい作品です。
+Roy Ayers Ubiquity|ロイ・エアーズ・ユビキティ|バンド|Everybody Loves the Sunshine|1976|表題曲は数多くサンプリングされています。
+Grant Green|グラント・グリーン|ギター|Live at the Lighthouse|1972|熱気のあるファンクのライブ盤です。
+The Crusaders|ザ・クルセイダーズ|バンド|Street Life|1979|ランディ・クロフォードの歌う表題曲がヒットしました。
+The RH Factor|ザ・RHファクター|バンド|Hard Groove|2003|ロイ・ハーグローヴが、ディアンジェロらを迎えて作りました。
+Medeski Martin & Wood|メデスキ、マーティン＆ウッド|バンド|Combustication|1998|オルガン中心の三人組。DJも参加しています。
+Marcus Miller|マーカス・ミラー|ベース|M²|2001|指ではじくベースの名手の、グラミー賞受賞作です。
+#x|brazil|ブラジル音楽|1960年代〜|ボサノヴァのやわらかいリズムと、ジャズの即興が合わさった音楽です。|休日の朝や、静かに過ごしたい時間に合います。サンバやミナスの音楽とつながる作品も選びました。|Bossa nova
+Stan Getz & João Gilberto|スタン・ゲッツ＆ジョアン・ジルベルト|サックス、歌|Getz/Gilberto|1964|「イパネマの娘」が入り、世界で大ヒットしました。
+Antônio Carlos Jobim|アントニオ・カルロス・ジョビン|ピアノ、作曲|Wave|1967|弦楽器を加えた、歌のほとんどない作品です。
+Charlie Byrd|チャーリー・バード|ギター|Jazz Samba|1962|スタン・ゲッツと作った、ボサノヴァ流行のきっかけの1枚です。
+Wayne Shorter|ウェイン・ショーター|サックス|Native Dancer|1975|ミルトン・ナシメントが歌っています。
+Sérgio Mendes|セルジオ・メンデス|ピアノ||0|「マシュ・ケ・ナダ」をヒットさせました。
+Airto Moreira|アイアート・モレイラ|打楽器|Fingers|1973|マイルス・デイヴィスのバンドにもいた打楽器奏者です。
+Azymuth|アジムス|バンド|Light as a Feather|1979|「Jazz Carnival」がイギリスでもヒットしました。
+Egberto Gismonti|エグベルト・ジスモンチ|ギター、ピアノ|Dança das Cabeças|1977|打楽器奏者ナナ・ヴァスコンセロスとの二人だけの演奏です。
+Eliane Elias|イリアーヌ・イリアス|ピアノ、歌|Made in Brazil|2015|サンパウロ出身のピアニスト、歌手です。
+#x|latin|キューバ／ラテン|1940年代〜|キューバの打楽器の細かいリズムと、ジャズが出会った音楽です。|ディジー・ガレスピーらが1940年代に始め、いまも新しい演奏家が続いています。|Afro-Cuban jazz
+Machito|マチート|歌、楽団|Kenya|1957|ジャズの演奏家も加わった、熱い大編成です。
+Mongo Santamaría|モンゴ・サンタマリア|打楽器|Watermelon Man|1963|ハービー・ハンコックの曲をヒットさせました。
+Cal Tjader|カル・ジェイダー|ヴィブラフォン|Soul Sauce|1965|さわやかなヴィブラフォンのラテン・ジャズです。
+Irakere|イラケレ|バンド|Irakere|1979|キューバのバンド。グラミー賞を受けました。
+Chucho Valdés|チューチョ・バルデス|ピアノ|Border-Free|2013|イラケレを作ったピアニストの、後年の作品です。
+Gonzalo Rubalcaba|ゴンサロ・ルバルカバ|ピアノ|The Blessing|1991|チャーリー・ヘイデンらと録音しました。
+Danilo Pérez|ダニーロ・ペレス|ピアノ|Panamonk|1996|モンクの曲を、パナマ出身の感覚で弾いています。
+Eddie Palmieri|エディ・パルミエリ|ピアノ|Palmas|1994|ジャズの管楽器を前に出した作品です。
+#x|classical|クラシック|1950年代〜|オーケストラや室内楽の響きと、ジャズの即興が重なります。|クラシックをよく聴く人にも入りやすいはずです。|Third stream
+Miles Davis|マイルス・デイヴィス|トランペット|Sketches of Spain|1960|ギル・エヴァンスの編曲で「アランフェス協奏曲」を演奏しています。
+Jacques Loussier Trio|ジャック・ルーシェ・トリオ|バンド||0|バッハの曲をピアノトリオで演奏して人気になりました。
+Bill Evans|ビル・エヴァンス|ピアノ|Bill Evans Trio With Symphony Orchestra|1966|バッハやショパンの曲を、オーケストラと演奏しています。
+Uri Caine|ユリ・ケイン|ピアノ|Urlicht / Primal Light|1997|マーラーの曲を、ジャズの演奏家と大胆に作り直しました。
+Claude Bolling|クロード・ボラン|ピアノ、作曲|Suite for Flute and Jazz Piano Trio|1975|フルート奏者ジャン＝ピエール・ランパルとの人気作です。
+Brad Mehldau|ブラッド・メルドー|ピアノ|After Bach|2018|バッハの曲と、そこから生まれた自作を並べています。
+Maria Schneider|マリア・シュナイダー|作曲、楽団|Winter Morning Walks|2013|歌手ドーン・アップショウと弦楽合奏のための作品です。
+Modern Jazz Quartet|モダン・ジャズ・カルテット|バンド|Blues on Bach|1974|バッハをもとにした曲と、ブルースを交互に演奏します。
+Wayne Shorter|ウェイン・ショーター|サックス|Emanon|2018|管弦楽との共演と、四人組の演奏を収めた3枚組です。
+#x|electronic|電子音楽／クラブ|1990年代〜|打ち込みのリズムやシンセサイザーと、ジャズの演奏を組み合わせた音楽です。|夜の移動中や作業中にも合います。|Nu jazz
+St Germain|サン・ジェルマン|プロデューサー|Tourist|2000|ハウスのリズムにジャズの演奏を乗せたヒット作です。
+Nils Petter Molvær|ニルス・ペッター・モルヴェル|トランペット|Khmer|1997|冷たい電子音の上に、静かなトランペットが響きます。
+Bugge Wesseltoft|ブッゲ・ヴェッセルトフト|鍵盤|New Conception of Jazz|1996|ノルウェーで、ジャズとクラブ音楽を結びつけました。
+The Cinematic Orchestra|ザ・シネマティック・オーケストラ|バンド|Every Day|2002|フォンテラ・バスらの歌が入った、映画のような作品です。
+Jazzanova|ジャザノヴァ|プロデューサー|In Between|2002|ベルリンのDJと制作者の集まりです。
+Flying Lotus|フライング・ロータス|プロデューサー|You're Dead!|2014|アリス・コルトレーンの親族。ハービー・ハンコックも参加しています。
+Floating Points|フローティング・ポインツ|プロデューサー|Promises|2021|ファラオ・サンダース、ロンドン交響楽団との共演です。
+Matthew Herbert|マシュー・ハーバート|プロデューサー|Goodbye Swingtime|2003|ビッグバンドの演奏を加工して作りました。
+BADBADNOTGOOD|バッドバッドノットグッド|バンド|IV|2016|ヒップホップや電子音楽の好きな、カナダのバンドです。
+Portico Quartet|ポルティコ・カルテット|バンド|Isla|2009|ハングという金属の打楽器の響きが印象に残ります。
+#x|india|インド音楽|1960年代〜|シタールやタブラの響き、長く続く音階を、ジャズの即興に取り入れた音楽です。|コルトレーンもインド音楽に強い関心を持っていました。|Indo jazz
+Shakti|シャクティ|バンド|Shakti|1976|ジョン・マクラフリンが、インドの演奏家と組んだバンドです。
+Joe Harriott & John Mayer|ジョー・ハリオット＆ジョン・メイヤー|サックス、作曲|Indo-Jazz Fusions|1967|ジャズとインド音楽の演奏家が一緒に演奏しています。
+Zakir Hussain|ザキール・フセイン|タブラ|Making Music|1987|ジョン・マクラフリン、ヤン・ガルバレクが参加しています。
+Rudresh Mahanthappa|ルドレシュ・マハンサッパ|アルトサックス|Kinsmen|2008|インドのサックス奏者カドリ・ゴパルナートとの共演です。
+Vijay Iyer|ヴィジェイ・アイヤー|ピアノ|Tirtha|2011|ギターとタブラの演奏家と組んだ三人組です。
+Trilok Gurtu|トリロク・グルトゥ|打楽器|Usfret|1988|インドの打楽器とジャズ、ロックが混ざっています。
+Charles Lloyd|チャールズ・ロイド|サックス、フルート|Sangam|2006|ザキール・フセイン、エリック・ハーランドとの三人組です。
+#x|africa|アフリカ音楽|1960年代〜|南アフリカのジャズや、エチオピアの音階、アフロビートのリズムを楽しめます。|いまのロンドンのジャズにも強く影響しています。|African jazz
+Mulatu Astatke|ムラトゥ・アスタトゥケ|ヴィブラフォン、作曲|Mulatu of Ethiopia|1972|エチオピアの音階とジャズを合わせた「エチオ・ジャズ」の作品です。
+Abdullah Ibrahim|アブドゥーラ・イブラヒム|ピアノ|Water From an Ancient Well|1986|南アフリカの、おおらかで美しい旋律です。
+Hugh Masekela|ヒュー・マセケラ|トランペット|The Promise of a Future|1968|「Grazing in the Grass」がアメリカで1位になりました。
+Tony Allen|トニー・アレン|ドラム|The Source|2017|アフロビートのリズムを作ったドラマーの、ジャズの作品です。
+Randy Weston|ランディ・ウェストン|ピアノ|Uhuru Afrika|1961|アフリカの独立をテーマにした大編成の作品です。
+Art Blakey|アート・ブレイキー|ドラム|The African Beat|1962|アフリカ系の打楽器奏者たちと録音しました。
+Manu Dibango|マヌ・ディバンゴ|サックス|Soul Makossa|1972|カメルーン出身。表題曲が世界でヒットしました。
+Kokoroko|ココロコ|バンド|Could We Be More|2022|アフロビートなどをもとにした、ロンドンのバンドです。
+#x|folk|フォーク／カントリー|1960年代〜|素朴な歌や広い風景を思わせる、アメリカの古い音楽とジャズの組み合わせです。|ギターの作品が多く、静かで親しみやすいものを中心に選びました。|Bill Frisell
+Bill Frisell|ビル・フリゼール|ギター|Nashville|1997|ナッシュビルの演奏家たちと録音しました。
+Pat Metheny & Charlie Haden|パット・メセニー＆チャーリー・ヘイデン|ギター、ベース|Beyond the Missouri Sky|1997|ギターとベースだけの、静かで広がりのある作品です。
+Joni Mitchell|ジョニ・ミッチェル|歌、ギター|Hejira|1976|ジャコ・パストリアスのベースが寄り添います。
+Van Morrison|ヴァン・モリソン|歌|Astral Weeks|1968|ジャズの演奏家が伴奏した、フォークの名盤です。
+Gary Burton|ゲイリー・バートン|ヴィブラフォン|Tennessee Firebird|1967|カントリーの演奏家たちと作った、早い時期の作品です。
+Charlie Haden|チャーリー・ヘイデン|ベース|Rambling Boy|2008|子どもの頃に歌っていたカントリーに戻った作品です。
+Julian Lage|ジュリアン・ラージ|ギター|Arclight|2016|古い歌も取り上げた、電気ギターの三人組です。
+Brian Blade|ブライアン・ブレイド|ドラム|Fellowship|1998|ペダルスティール・ギターの響きが入っています。
+#x|flamenco|フラメンコ／マヌーシュ|1930年代〜|スペインのフラメンコや、ロマの人たちのギターとジャズの組み合わせです。|速いギターと、情熱的な旋律が聴きどころです。|Flamenco jazz
+Paco de Lucía, Al Di Meola & John McLaughlin|パコ・デ・ルシア、アル・ディ・メオラ、ジョン・マクラフリン|ギター|Friday Night in San Francisco|1981|三人のギターだけで競い合うライブ盤です。
+Pedro Iturralde|ペドロ・イトゥラルデ|サックス|Jazz Flamenco|1967|若いパコ・デ・ルシアも参加した録音です。
+Chick Corea|チック・コリア|ピアノ|My Spanish Heart|1976|スペインやラテンの音楽への思いを形にした2枚組です。
+Chano Domínguez|チャノ・ドミンゲス|ピアノ|Flamenco Sketches|2012|『Kind of Blue』の曲をフラメンコで演奏しています。
+Biréli Lagrène|ビレリ・ラグレーン|ギター|Gipsy Project|2001|ジャンゴ・ラインハルトの音楽を受けつぐ名手です。
+The Rosenberg Trio|ローゼンバーグ・トリオ|バンド|Seresta|1989|ギター2本とベースの、親族による三人組です。
+Charles Mingus|チャールズ・ミンガス|ベース、作曲|The Black Saint and the Sinner Lady|1963|フラメンコ風のギターも入った、大編成の組曲です。

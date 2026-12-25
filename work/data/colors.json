@@ -1,0 +1,202 @@
+{
+ "antiphon": {
+  "bg": "#cb7b59",
+  "ink": "#14130f",
+  "cr": 5.8
+ },
+ "blackfocus": {
+  "bg": "#e5e5e5",
+  "ink": "#14130f",
+  "cr": 14.8
+ },
+ "blackradio": {
+  "bg": "#fdfdfd",
+  "ink": "#14130f",
+  "cr": 18.3
+ },
+ "bringbacks": {
+  "bg": "#6b3432",
+  "ink": "#ffffff",
+  "cr": 9.7
+ },
+ "butterfly": {
+  "bg": "#32312f",
+  "ink": "#ffffff",
+  "cr": 13.0
+ },
+ "conversations": {
+  "bg": "#5992d2",
+  "ink": "#14130f",
+  "cr": 5.7
+ },
+ "displaced": {
+  "bg": "#161616",
+  "ink": "#ffffff",
+  "cr": 18.1
+ },
+ "easternsounds": {
+  "bg": "#2c2e29",
+  "ink": "#ffffff",
+  "cr": 13.7
+ },
+ "exitsigns": {
+  "bg": "#bc322f",
+  "ink": "#ffffff",
+  "cr": 5.8
+ },
+ "headhunters": {
+  "bg": "#273a8f",
+  "ink": "#ffffff",
+  "cr": 10.1
+ },
+ "inmyelement": {
+  "bg": "#38332a",
+  "ink": "#ffffff",
+  "cr": 12.5
+ },
+ "journey": {
+  "bg": "#8f3122",
+  "ink": "#ffffff",
+  "cr": 8.0
+ },
+ "kindofblue": {
+  "bg": "#161615",
+  "ink": "#ffffff",
+  "cr": 18.1
+ },
+ "koln": {
+  "bg": "#fbffff",
+  "ink": "#14130f",
+  "cr": 18.5
+ },
+ "largo": {
+  "bg": "#6e6249",
+  "ink": "#ffffff",
+  "cr": 6.0
+ },
+ "liberation": {
+  "bg": "#6d3f31",
+  "ink": "#ffffff",
+  "cr": 8.7
+ },
+ "magico": {
+  "bg": "#011446",
+  "ink": "#ffffff",
+  "cr": 17.7
+ },
+ "maiden": {
+  "bg": "#9dcd07",
+  "ink": "#14130f",
+  "cr": 9.9
+ },
+ "maxbrown": {
+  "bg": "#8e9386",
+  "ink": "#14130f",
+  "cr": 5.9
+ },
+ "modalsoul": {
+  "bg": "#bc382b",
+  "ink": "#ffffff",
+  "cr": 5.6
+ },
+ "moneyjungle": {
+  "bg": "#3c3c3b",
+  "ink": "#ffffff",
+  "cr": 11.0
+ },
+ "mysong": {
+  "bg": "#918e88",
+  "ink": "#14130f",
+  "cr": 5.7
+ },
+ "nefertiti": {
+  "bg": "#bc835f",
+  "ink": "#14130f",
+  "cr": 5.8
+ },
+ "officium": {
+  "bg": "#3e3e43",
+  "ink": "#ffffff",
+  "cr": 10.6
+ },
+ "shapeofjazz": {
+  "bg": "#c12d11",
+  "ink": "#ffffff",
+  "cr": 5.8
+ },
+ "sonskemet": {
+  "bg": "#e26e29",
+  "ink": "#14130f",
+  "cr": 5.7
+ },
+ "source": {
+  "bg": "#c0967f",
+  "ink": "#14130f",
+  "cr": 7.0
+ },
+ "sunrise": {
+  "bg": "#ceb067",
+  "ink": "#14130f",
+  "cr": 8.9
+ },
+ "survivors": {
+  "bg": "#e8dcd0",
+  "ink": "#14130f",
+  "cr": 13.8
+ },
+ "undercurrent": {
+  "bg": "#58504d",
+  "ink": "#ffffff",
+  "cr": 7.9
+ },
+ "v2": {
+  "bg": "#ffffff",
+  "ink": "#14130f",
+  "cr": 18.6
+ },
+ "vanguard": {
+  "bg": "#e5d9bd",
+  "ink": "#14130f",
+  "cr": 13.3
+ },
+ "vinylhunter": {
+  "bg": "#fcfcfc",
+  "ink": "#14130f",
+  "cr": 18.1
+ },
+ "voodoo": {
+  "bg": "#9a523e",
+  "ink": "#ffffff",
+  "cr": 5.8
+ },
+ "butnotforme": {
+  "bg": "#356b81",
+  "ink": "#ffffff",
+  "cr": 5.9
+ },
+ "inspiration3": {
+  "bg": "#d3a84e",
+  "ink": "#14130f",
+  "cr": 8.4
+ },
+ "lowend": {
+  "bg": "#cb0405",
+  "ink": "#ffffff",
+  "cr": 5.9
+ },
+ "scenery": {
+  "bg": "#fc4d3e",
+  "ink": "#14130f",
+  "cr": 5.5
+ },
+ "sevensteps": {
+  "bg": "#ee9933",
+  "ink": "#14130f",
+  "cr": 8.2
+ },
+ "trio64": {
+  "bg": "#6593ba",
+  "ink": "#14130f",
+  "cr": 5.7
+ }
+}
