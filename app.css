@@ -147,3 +147,13 @@ summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weig
 .ct button{border:0;background:#efebe1}
 @media(max-width:360px){.jt b{font-size:17px}.rt a{font-size:13px}}
 h1,h2,h3,.tc b,.fpc b,.ml b{line-break:strict}
+
+/* ジャズの時代（種類・年代・JAZZ×○○） */
+.et3{justify-content:flex-start;gap:24px}.et3 a{font-size:16px}.eh{padding:26px 0 30px}.eh h1{font-size:clamp(34px,7vw,84px);line-height:1.15;overflow-wrap:anywhere}.eh p{margin-top:12px;line-height:1.8;max-width:34em}
+.egs{display:grid;gap:12px}.eg{display:grid;gap:14px;padding:16px;text-decoration:none;align-content:space-between}.eg small{display:block;font-size:13px;font-weight:700}.eg b{display:block;font-size:24px;line-height:1.35;font-weight:900;overflow-wrap:anywhere}.eg:hover b{text-decoration:underline;text-underline-offset:4px}.egd{display:block;margin-top:6px;font-size:15px;line-height:1.7}.egc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.egc .cov span,.ep .cov span{font-size:11px;padding:6px}
+.ey{font-weight:900;font-size:20px;margin-bottom:8px}.eps{display:grid;gap:28px 40px;margin-top:20px}.ep{display:grid;grid-template-columns:116px minmax(0,1fr);gap:16px;align-items:start}.ep h3{font-size:19px;line-height:1.4;font-weight:900}.ep h3 a{text-underline-offset:4px}.ep p{line-height:1.75}.epa{margin-top:4px;font-weight:700}.ep:has(.epn){grid-template-columns:minmax(0,1fr)}.epn{display:none}
+.env{justify-content:space-between;margin-top:40px;border-top:1px solid;align-items:start}.env a{white-space:normal;text-decoration:underline;text-underline-offset:4px;font-size:16px}.env a:hover{box-shadow:none}.env a:last-child{text-align:right}.env small{display:block;font-size:12px}
+.yf{margin-top:18px}.yc{font-size:15px;margin-left:10px}.yg{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(100px,13vw,160px),1fr));gap:20px 12px;margin-top:18px}.yg a{text-decoration:none}.yg .cap{display:block;font-size:13px;line-height:1.5;margin-top:6px;overflow-wrap:anywhere}.yg .cap b{display:block}
+.ec{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.ec a{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;background:#efebe1;font-weight:700;font-size:15px;text-decoration:none}.ec a:hover{text-decoration:underline}.ech{margin-top:36px}
+@media(min-width:720px){.egs{grid-template-columns:repeat(2,minmax(0,1fr))}.eps{grid-template-columns:repeat(2,minmax(0,1fr))}.ep{grid-template-columns:150px minmax(0,1fr)}}
+@media(min-width:1040px){.egs{grid-template-columns:repeat(3,minmax(0,1fr))}}
