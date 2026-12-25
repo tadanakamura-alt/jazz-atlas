@@ -13,10 +13,13 @@
 - 元々の狙いは、共演者だけでなく「近いアーティスト」（方向性が似ている人、同じ層に人気の人）を探せること。
 - 自分用のWebアプリのまま育てる。端末間の同期とアプリストアへの公開は選ばれなかった。
 
+## 次の予定（v39）
+- 解説つきの名盤（`content.js`、いま42枚）を100枚くらいに増やす。「名盤100」のような本やリストに何度も出てくる定番をもれなく入れる。複数のリストを見比べて選び、リストの文章や順位は写さない。人数と枚数は `node work/tools/count.mjs` で数えられる。
+
 ## ファイル
 - `app.js`：画面と画面の切り替え（`#home` `#find` `#wall` `#tours` `#read` `#cut` など）。`live.js`：MusicBrainzなどからその場で取得（1秒に1回以下、端末に30日保存）。`sw.js`：オフライン対応。
 - `content.js`（解説つき42枚）、`features.js` `features2.js`（特集）、`read.js`（読み物と本）、`episodes.js`、`media.js`（画像の一覧）、`qobuz.js`：直接編集する。
-- `tvlink.js`：豆知識（`read.js` の `TRIVIA`）の「この話の音楽」。`work/data/tv/` の `list.txt` を直し、そこで `mb.py`（番号と、曲がその盤に入っているかの照合）、`build.py`。照合の手直しは `fix.json`、Qobuzの番号は `qobuz.json`（`qobuz.js` にも同じものを足す）。豆知識の題名がつなぎ目なので、題名を変えたら `build.py` をやり直す。
+- `tvlink.js`：豆知識（`read.js` の `TRIVIA`）の「この話の音楽」。`work/data/tv/` の `list.txt` を直し、そこで `mb.py`（番号と、曲がその盤に入っているかの照合）、`build.py`。照合の手直しは `fix.json`、Qobuzの番号は `qobuz.json`（`qobuz.js` にも同じものを足す）。豆知識の題名がつなぎ目なので、題名を変えたら `build.py` をやり直す。新しい人は `read.js` の `ID` に番号を足す。種類「噂と伝説」は、「〜という話があります」のように確かでないことを本文に書き、わかっている反証も添える。
 - `eraart.js`：「時代」の詳しいページの帯のイラスト。`eras.js` の `id` ごとに1つ。項目を足したら絵も足す。
 - `qobuz.js` の番号は、Qobuzに直接問い合わせず、MusicBrainzに載っているQobuzへのリンク（`ws/2/url?query=targetid:… AND url:*qobuz*`）と、Web検索に出る公開ページの名前から集める。同名の別人に注意する。番号がないものは検索の画面が開く。
 - `spots.js` `films.js`：`work/data/spots/` の `live.txt` `shops.txt` `films.txt` `films2.txt` を直し、そこで `python gen.py`。
@@ -25,7 +28,7 @@
 - `media.js` を作った `media*.py` は記録として置いてある。元の画像がないので、そのままでは動かない。
 
 ## 公開の手順
-1. 変えたら `index.html` の `?v=番号` を全部同じ新しい番号に上げる（上げないと端末に古いファイルが残る）。いまはv37。
+1. 変えたら `index.html` の `?v=番号` を全部同じ新しい番号に上げる（上げないと端末に古いファイルが残る）。いまはv38。
 2. `node --check` と、幅375pxでの表示（横にはみ出さない、エラーが出ない）を確かめる。確認は `python -m http.server` で開く。
 3. `main` に入れて、公開中のファイルが同じになったか確かめる。
 

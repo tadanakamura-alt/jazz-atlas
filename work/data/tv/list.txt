@@ -1,7 +1,7 @@
 # 豆知識につける音楽とジャケット。題名の一部 | アーティスト（MusicBrainzの表記） | アルバム | 年 | 曲（アルバムだけなら空） | ひとこと（任意。典拠で確かめたことだけ）
 の片面は、30年|Miles Davis|Kind of Blue|1959||
 ほとんどリハーサル|Miles Davis|Kind of Blue|1959|So What|
-ケルン・コンサート|Keith Jarrett|The Köln Concert|1975||
+頼んだものと違うピアノ|Keith Jarrett|The Köln Concert|1975||
 デビーは、3歳|Bill Evans Trio|Waltz for Debby|1962|Waltz for Debby|
 デビーは、3歳|Bill Evans|New Jazz Conceptions|1957|Waltz for Debby|初めての録音
 名演の10日後|Bill Evans Trio|Sunday at the Village Vanguard|1961||
@@ -57,7 +57,7 @@ A列車|Duke Ellington|Ellington Uptown|1952|Take the "A" Train|
 楽譜が読めなかった|Erroll Garner|Concert by the Sea|1955||
 今夜は神様|Art Tatum|God Is in the House|1973||
 踊るはずが|Ella Fitzgerald|Ella and Louis|1956||
-歌詞を忘れて|Ella Fitzgerald|Ella in Berlin: Mack the Knife|1960|Mack the Knife|
+歌詞を忘れて、グラミー|Ella Fitzgerald|Ella in Berlin: Mack the Knife|1960|Mack the Knife|
 11歳でシカゴ|Herbie Hancock|Maiden Voyage|1965|Maiden Voyage|
 歯を失い|Chet Baker|She Was Too Good to Me|1974||
 リル・ハーディン|Louis Armstrong|The Complete Hot Five & Hot Seven Recordings|2000|Struttin' With Some Barbecue|
@@ -99,3 +99,119 @@ BLUE GIANT|上原ひろみ|BLUE GIANT|2023||
 ブルーノートの音で|Herbie Hancock|Empyrean Isles|1964|Cantaloupe Island|もとになった曲
 R&Bでグラミー賞|Robert Glasper Experiment|Black Radio|2012||
 スタジオに置いてあった|Louis Armstrong|Memories of You||Memories of You|
+# ここから v38
+ほら吹きジョージ|George Kawaguchi|The Big 4|1976||
+スキャットは、歌詞|Louis Armstrong|The Complete Hot Five & Hot Seven Recordings|2000|Heebie Jeebies|
+「まねされるから」|Freddie Keppard|The Complete Set: 1923-1926|2005||
+私が1902年に発明|Jelly Roll Morton|Birth of the Hot|1995|Black Bottom Stomp|
+アル・カポネの誕生日会|Fats Waller|The Very Best of Fats Waller|2000|Ain't Misbehavin'|
+銃を向けられて|Art Blakey & The Jazz Messengers|Moanin'|1959|Moanin'|
+グレン・ミラーは、どこへ|Glenn Miller|The Essential Glenn Miller|1995|Moonlight Serenade|
+『Bitches Brew』という題名|Miles Davis|Bitches Brew|1970|Bitches Brew|
+夢のバンド|Miles Davis|Miles in the Sky|1968||トニー・ウィリアムスが参加した、ロックに近づいたころの録音です
+モンローとエラ|Ella Fitzgerald|Ella Fitzgerald Sings the Cole Porter Song Book|1956||出演の翌年の録音です
+聴いてはいけない歌|Billie Holiday|Lady Day: The Complete Billie Holiday on Columbia 1933–1944|2001|Gloomy Sunday|
+「Donna Lee」を書いた|Charlie Parker|The Complete Savoy & Dial Master Takes|2002|Donna Lee|
+「Donna Lee」を書いた|Jaco Pastorius|Jaco Pastorius|1976|Donna Lee|エレキベースで弾いた演奏です
+フレディは、だれなのか|Miles Davis|Kind of Blue|1959|Freddie Freeloader|
+「スパイ大作戦」のリズム|Lalo Schifrin|Music From Mission: Impossible|1967|Mission: Impossible|
+「バードは生きている」|Charlie Parker|Charlie Parker With Strings|1950|Just Friends|
+バディ・リッチの、最後|Buddy Rich|Big Swing Face|1967||
+100歳の誕生日は|Eubie Blake|The Eighty-Six Years of Eubie Blake|1969||
+丸ごと弾く、日本の|山口ちなみ|The Köln Concert|2025||
+丸ごと弾く、日本の|Keith Jarrett|The Köln Concert|1975||もとになった即興の演奏です
+即興なのに、楽譜がある|Keith Jarrett|The Köln Concert|1975||
+『クールの誕生』は|Miles Davis|Birth of the Cool|1957|Boplicity|
+アランフエス協奏曲を|Miles Davis|Sketches of Spain|1960|Concierto de Aranjuez|
+切って貼って|Miles Davis|In a Silent Way|1969||
+27回くり返して|Duke Ellington|Ellington at Newport|1956|Diminuendo and Crescendo in Blue|
+知ったのは、当日の朝|Art Pepper|Art Pepper Meets the Rhythm Section|1957||
+倒産しかけた|Lee Morgan|The Sidewinder|1964|The Sidewinder|
+教会で録音された|Stan Getz|Jazz Samba|1962|Desafinado|
+修道院の響き|Jan Garbarek|Officium|1994|Parce mihi domine|
+107週間|Ahmad Jamal|At the Pershing: But Not for Me|1958|Poinciana|
+『Head Hunters』のジャケット|Herbie Hancock|Head Hunters|1973|Chameleon|
+ラテン語の授業|Charles Mingus|Mingus Ah Um|1959|Better Git It in Your Soul|
+初めてのソロアルバム|Marshall Allen|New Dawn|2025||
+窓を開けたら|Miles Davis|Doo-Bop|1992||
+ビール瓶で始まる|Herbie Hancock|Head Hunters|1973|Watermelon Man|
+スクラッチを広めた|Herbie Hancock|Future Shock|1983|Rockit|
+1位から降ろした|Louis Armstrong|Hello, Dolly!|1964|Hello, Dolly!|
+ホワイトハウスで「Salt|Dizzy Gillespie|Shaw 'Nuff|1989|Salt Peanuts|
+8小節のつもり|Dizzy Gillespie|At Newport|1957|Manteca|
+最も恐れられる曲|John Coltrane|Giant Steps|1960|Giant Steps|
+最も恐れられる曲|Tommy Flanagan|Giant Steps|1982|Giant Steps|弾き直したほうの演奏です
+演説のリズム|John Coltrane|Live at Birdland|1964|Alabama|
+歌詞を入れさせなかった|Charles Mingus|Charles Mingus Presents Charles Mingus|1960|Original Faubus Fables|歌詞が入っているほうの録音です
+帽子に捧げた|Charles Mingus|Mingus Ah Um|1959|Goodbye Pork Pie Hat|
+2時間を超える大作|Charles Mingus|Epitaph|1990||
+「St. Thomas」は|Sonny Rollins|Saxophone Colossus|1957|St. Thomas|
+書いたのは、10代の少年|John Coltrane|John Coltrane and Johnny Hartman|1963|Lush Life|
+もとは子どもの遊び歌|Ella Fitzgerald|Swingsation: Ella Fitzgerald With Chick Webb|1998|A-Tisket, A-Tasket|
+1,500回以上録音|Nat King Cole|Love Is the Thing|1957|Stardust|
+有名なクリスマスの曲|Nat King Cole|The Christmas Song|1962|The Christmas Song|
+20分で書いた|Quincy Jones|Big Band Bossa Nova|1962|Soul Bossa Nova|
+「音痴」という題名|João Gilberto|Chega de Saudade|1959|Desafinado|
+もとは泣いて眠る歌|Glenn Miller|The Essential Glenn Miller|1995|Moonlight Serenade|
+即興のソロに、歌詞|Eddie Jefferson|Body and Soul|1968||
+即興のソロに、歌詞|Annie Ross|King Pleasure Sings / Annie Ross Sings|1953|Twisted|
+立っているのもやっと|Charlie Parker|The Complete Savoy & Dial Master Takes|2002|Relaxin' at Camarillo|
+楽器を一つも使わず|Bobby McFerrin|Simple Pleasures|1988|Don't Worry, Be Happy|
+「Spain」の始まり|Return to Forever|Light as a Feather|1973|Spain|
+「ハイ・デ・ホー」|Cab Calloway|Are You Hep to the Jive?|1994|Minnie the Moocher|
+別の人に当たって|Sidney Bechet|The Best of Sidney Bechet|1994|Summertime|
+チップを払わない|Bobby Hutcherson|Happenings|1967|Maiden Voyage|
+チップを払わない|Art Blakey|A Night at Birdland, Volume 1|1954||本人の紹介の声から始まります
+「世界一のベーシスト|Jaco Pastorius|Jaco Pastorius|1976|Portrait of Tracy|
+1歳半で舞台|Buddy Rich|Swingin' New Big Band|1966|West Side Story Medley|
+友だちが付けた爵位|Duke Ellington|Ellington Uptown|1952||
+くわえたまま眠る|John Coltrane|Blue Train|1957|Blue Train|
+西部劇で決闘|John Coltrane|Crescent|1964|The Drum Thing|エルヴィンのドラムが主役です
+メイドの役は|Hazel Scott|Relaxed Piano Moods|1955||
+落とした学校|Nina Simone|Little Girl Blue|1959|My Baby Just Cares for Me|
+「ドライ・マティーニ|Paul Desmond|Take Ten|1963|Take Ten|
+骨折を100回以上|Michel Petrucciani|Solo Live|1998||
+ピアノを離れて|Mary Lou Williams|Black Christ of the Andes|1964||
+一緒に、せきをする|Keith Jarrett|Paris / London: Testament|2009||
+マリリン・モンローの伴奏者|Cannonball Adderley|Somethin' Else|1958|Autumn Leaves|ハンク・ジョーンズがピアノを弾いています
+もう一つの家族|Louis Armstrong|Satch Plays Fats|1955||
+湖に浸かって|Hermeto Pascoal|Slaves Mass|1977||
+「できるだけ多くの弦を|Pat Metheny Group|Imaginary Day|1997|Into the Dream|
+フレットを抜いて|Weather Report|Heavy Weather|1977|Birdland|
+本物の鳥がいた|Charlie Parker|One Night in Birdland|1977||
+罰金の心配がなかった|Charlie Christian|Live Sessions at Minton's Playhouse|||
+ロリンズのソロ|The Rolling Stones|Tattoo You|1981|Waiting on a Friend|
+「素顔のままで」|Billy Joel|The Stranger|1977|Just the Way You Are|
+17ポンドを|Lou Reed|Transformer|1972|Walk on the Wild Side|
+あの人」を探せ|Steely Dan|Aja|1977|Deacon Blues|
+ショーターは、最初に断った|Steely Dan|Aja|1977|Aja|
+ボウイの最後の仲間|David Bowie|Blackstar|2016|Lazarus|
+「愛するデューク」|Stevie Wonder|Songs in the Key of Life|1976|Sir Duke|
+最後のミンガス|Joni Mitchell|Mingus|1979|Goodbye Pork Pie Hat|
+ジャズが大好き|Charlie Watts Quintet|Warm & Tender|1993||
+レディー・ガガ|Tony Bennett|Cheek to Cheek|2014|Cheek to Cheek|
+2,700万枚|Norah Jones|Come Away With Me|2002|Don't Know Why|
+キャブ・キャロウェイの動き|Cab Calloway|Are You Hep to the Jive?|1994|Minnie the Moocher|
+『ターミナル』の男|Benny Golson|Benny Golson and the Philadelphians|1958||
+ピアノは、指まで本物|Jon Batiste|Soul|2020||
+19日で撮った|Justin Hurwitz|Whiplash|2014|Caravan|
+アカデミー賞候補に|Dexter Gordon|The Other Side of Round Midnight|1986||
+音楽に合わせて歩いて|Henry Mancini|The Pink Panther|1963|The Pink Panther Theme|
+ハーモニカ|Toots Thielemans|Man Bites Harmonica!|1958||
+エチオピアのジャズの父|Mulatu Astatke|Éthiopiques, Volume 4: Ethio Jazz & musique instrumentale, 1969–1974|1998|Yèkèrmo Sèw|
+バスキアの絵|Charlie Parker|Bird and Diz|1952||
+コットン・クラブ|Duke Ellington|The Best of Early Ellington|1996|East St. Louis Toodle-Oo|
+「Crazy Blues」|Mamie Smith|Crazy Blues: The Best Of|2004|Crazy Blues|
+ゲットー・スウィンガーズ|Coco Schumann|Double|||
+「SUKIYAKI」|坂本九|上を向いて歩こう|1961|上を向いて歩こう|
+ナット・キング・コール|美空ひばり|ひばりジャズを歌う～ナット・キング・コールをしのんで|1965||
+ジュリー・ロンドン|八代亜紀|夜のアルバム|2012||
+ジュリー・ロンドン|Julie London|Julie Is Her Name|1955|Cry Me a River|
+22歳でピアノ|Ryo Fukui|Scenery|1976|Early Summer|
+ミジンコ|Yosuke Yamashita Trio|Clay|1974||坂田明がサックスを吹いています
+バリケードの中|山下洋輔トリオ|DANCING古事記|1969||
+日野皓正のお父さん|日野皓正|Alone Together|1970||
+『坂道のアポロン』|菅野よう子|坂道のアポロン オリジナル・サウンドトラック|2012||
+中上健次|Albert Ayler|Spiritual Unity|1965|Ghosts|
+大江健三郎は|Duke Ellington|Never No Lament: The Blanton-Webster Band|2003|Ko-Ko|
+新宿ピットイン|Elvin Jones|Live at Pit Inn|1985||

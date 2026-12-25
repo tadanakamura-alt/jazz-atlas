@@ -306,6 +306,17 @@ window.QOBUZ={
 '75bd5186-9d89-4da9-95de-fce055c28895':187721, // Erroll Garner
 'bc090b7f-3a8c-432e-aecc-c34b4997bcba':557078, // Clifford Brown & Max Roach
 'b370defd-86cc-42f3-85b4-7c2a8305c04a':41543, // Us3
+'354203a0-fa53-4296-9094-12a232da0503':466618, // Marshall Allen
+'fbe054ec-a143-4101-9e9e-64abc5ff5ac9':29674, // Nat King Cole
+'5803c81e-739a-4057-9a5c-cf84e55db630':39098, // Quincy Jones
+'a996b5bd-db99-4257-b036-336f63448aa2':36509, // Bobby McFerrin
+'64b94289-9474-4d43-8c93-918ccc1920d1':11412, // Billy Joel
+'9d1ebcfe-4c15-4d18-95d3-d919898638a1':31779, // Lou Reed
+'5441c29d-3602-4898-b1a1-b77fa23b8e50':38326, // David Bowie
+'1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e':22195, // Stevie Wonder
+'8be0594f-8c13-46bb-ab06-f93ffba5c776':27329, // Tony Bennett
+'f850888c-8465-4dd4-b618-730edf07beab':2001308, // Justin Hurwitz
+'e7ee5f13-baf5-4a87-b58b-f871c137d4f5':34537, // Julie London
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
@@ -474,4 +485,36 @@ window.QALBUM={
 'f9afcb1d-6674-353e-8a8a-0dbff1054ed7':'0088807233722', // Jazz at Massey Hall
 '6d9fa1f7-59c7-3ced-b2b6-a581f75696ed':'0060254741616', // The Sermon!
 '0656829d-fa20-4c64-870f-a3bfbc3d11ed':'xy0sefue0u1xc', // THE BEST COMPILATION of LUPIN THE THIRD『LUPIN! LUPIN!! LUPINISSIMO!!!』
+'6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8':'m44q289u7ewib', // Come Away With Me
+'735bcee6-6be6-3957-af15-d21ba2bd355b':'0074646938423', // The Stranger
+'1fd18f5b-9a92-41fd-a590-da6b5cc60d85':'oljo8h6c7s5cb', // Blackstar
+'a9e30282-5b37-3f92-b897-b9659a1a312b':'0886443874428', // Bitches Brew
+'7d0a9612-7636-34fe-84d9-445c8df9c0f3':'0696998655621', // In a Silent Way
+'24d2fedc-7976-3b88-bb91-b49a05f26e55':'0060253764835', // The Sidewinder
+'da30d0aa-1dff-34dc-be23-16b789c6d637':'0002894453692', // Officium
+'ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f':'0060253780968', // Songs in the Key of Life
+'6c8345df-f822-33af-b64a-eff2e46941b9':'0886445151930', // Transformer
+'fdbc4f51-817d-33ab-af9f-4bcc22286932':'vjz28nmtcuyua', // Tattoo You
+'7815e9a2-4a1c-4bf3-b8d3-48a794090218':'0060253797223', // Cheek to Cheek
+'9cedba59-9bfe-36bd-81fc-bed263ddfd62':'hsjcwbef5m9ca', // The Christmas Song
+'c00632c9-c7fd-3b30-b982-f345750b7615':'0060253775803', // Big Band Bossa Nova
+'74cd52d0-d51e-3915-991b-56ea216ca79c':'0060254786527', // Live at Birdland
+'eab35e92-f601-37b6-a94b-a31e6dfc1185':'0060254786544', // Crescent
+'0a8e97fd-457c-30bc-938a-2fba79cb04e7':'rx2gtsiik9hjb', // At the Pershing: But Not for Me
+'dcc0d723-e27f-36e8-8438-dbbde7eb9a67':'r0bzf5he9i8pb', // Ella Fitzgerald Sings the Cole Porter Song Book
+'bd0ad2df-0cb0-33e5-8619-fcee0dc0502a':'0060253742097', // Light as a Feather
+'6e844ba6-e276-3050-9b5a-ede5fbb1d3a8':'0077774805957', // Simple Pleasures
+'7f86ad0f-d1d0-3732-a395-4e2e648e1262':'0074646596227', // Future Shock
+'708a3a3d-63d2-3a79-95bf-dc9d7ddc11ad':'0093624679165', // Imaginary Day
+'0435d127-cf55-3c6e-b487-e764ebd8cc24':'dor3uvl81iqrb', // Hello, Dolly!
+'8694465e-0848-33e7-8eea-dc218220db7b':'0090266869022', // Take Ten
+'2bac8f63-3528-481f-aed1-2cd5211fecae':'yjbx049y0dy4a', // New Dawn
+'48552bdf-5920-4780-a765-31a8a5f3e569':'3700368401774', // Éthiopiques, Volume 4: Ethio Jazz & musique instrumentale, 1969–1974
+'e0b56cbe-df98-4ab7-a5d6-d2f62b35eb34':'zc6jkg2yw7upc', // Whiplash
+'47013d98-ba13-3aea-acc1-aef71efa5e30':'0060255710015', // Music From Mission: Impossible
+'c2ee4be6-8e36-3fe3-80fe-e207ea88cdc4':'5099930118454', // Julie Is Her Name
+'0bcac9b4-9ad2-3297-9a7d-a4c28cfb2f77':'yyqsjpa9966ia', // Charles Mingus Presents Charles Mingus
+'c988cbde-e735-3bdb-a7e4-d418b60c4491':'0060253744478', // Happenings
+'78b00b36-8cb8-3ae5-86f9-04ed4bae3029':'0888880074003', // The Complete Hot Five & Hot Seven Recordings
+'046d718c-adde-3b40-b87d-8e7bf58d8b16':'0886445007398', // The Pink Panther
 };

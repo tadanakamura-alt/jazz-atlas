@@ -25,6 +25,11 @@
 "Blue in Green",
 "Blue In Green",
 "Blue in Green (5.1 mix)"
+],
+"Freddie Freeloader": [
+"Freddie Freeloader",
+"Freddie Freeloader (pitch-corrected)",
+"Freddie Freeloader (false start)"
 ]
 }
 },
@@ -222,7 +227,11 @@
 ]
 ]
 ],
-"s": {}
+"s": {
+"St. Thomas": [
+"St. Thomas"
+]
+}
 },
 "Hank Mobley|No Room for Squares": {
 "c": [
@@ -1272,6 +1281,11 @@ null,
 "s": {
 "Goodbye Pork Pie Hat": [
 "Goodbye Pork Pie Hat"
+],
+"Better Git It in Your Soul": [
+"Better Git It in Your Soul",
+"Better Git It in Your Soul (alternate)",
+"Better Git It in Your Soul (alternate take)"
 ]
 }
 },
@@ -2147,6 +2161,9 @@ null,
 "s": {
 "Chattanooga Choo Choo": [
 "Chattanooga Choo Choo"
+],
+"Moonlight Serenade": [
+"Moonlight Serenade"
 ]
 }
 },
@@ -2439,6 +2456,9 @@ null,
 "Melancholy Blues",
 "Melancholy Blues (common take)",
 "Melancholy Blues (rare take)"
+],
+"Heebie Jeebies": [
+"Heebie Jeebies"
 ]
 }
 },
@@ -2492,7 +2512,2591 @@ null,
 ],
 "Yardbird Suite": [
 "Yardbird Suite"
+],
+"Donna Lee": [
+"Donna Lee"
+],
+"Relaxin' at Camarillo": [
+"Relaxin' at Camarillo (D1071-C)"
 ]
 }
+},
+"George Kawaguchi|The Big 4": {
+"c": [
+[
+"f2e2d741-1b14-491e-8b00-13f11b69f237",
+"The Big 4",
+"1976",
+"Album",
+[],
+[
+[
+"fe69c759-e7ea-4ac0-b8ba-4e877c0c4230",
+"George Kawaguchi's The Big 4"
+]
+]
+]
+],
+"s": {}
+},
+"Freddie Keppard|The Complete Freddie Keppard 1923/27": {
+"c": [],
+"s": {}
+},
+"Jelly Roll Morton|Birth of the Hot": {
+"c": [
+[
+"046a81bc-528c-3137-94d3-1ad5d6b6751c",
+"Birth of the Hot",
+"1995",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"3d094919-071f-4070-95dc-e1f350e4a5f3",
+"Jelly Roll Morton"
+]
+]
+]
+],
+"s": {
+"Black Bottom Stomp": [
+"Black Bottom Stomp"
+]
+}
+},
+"Fats Waller|The Very Best of Fats Waller": {
+"c": [
+[
+"b7023f2f-e652-373a-ace3-af76bc740671",
+"The Very Best of Fats Waller",
+"2000",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"569fc5bf-bcb6-4bc5-9a00-bd0d258e34f1",
+"Fats Waller"
+]
+]
+]
+],
+"s": {
+"Ain't Misbehavin'": [
+"Ain’t Misbehavin’ (I’m Savin’ My Love for You)"
+]
+}
+},
+"Art Blakey & The Jazz Messengers|Moanin'": {
+"c": [
+[
+"e809b0f3-5683-3248-b39a-e7ee8e86d2d9",
+"Moanin’",
+"1958",
+"Album",
+[],
+[
+[
+"209ddf15-ee0a-41a1-a1f5-6f4c0409d2ee",
+"Art Blakey and The Jazz Messengers"
+]
+]
+],
+[
+"f8bae2e8-0ada-42f4-afcc-dccab0539033",
+"Moanin'",
+"2001",
+"Album",
+[
+"Live"
+],
+[
+[
+"209ddf15-ee0a-41a1-a1f5-6f4c0409d2ee",
+"Art Blakey & The Jazz Messengers"
+],
+[
+"0d74dcc7-5684-4695-830f-a9846aad8ba9",
+"Wynton Marsalis"
+]
+]
+],
+[
+"f09d9662-72c1-4a35-9a79-cdab76e49573",
+"Moanin'",
+"2010",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"209ddf15-ee0a-41a1-a1f5-6f4c0409d2ee",
+"Art Blakey & The Jazz Messengers"
+]
+]
+]
+],
+"s": {
+"Moanin'": [
+"Moanin'",
+"Moanin’",
+"Moanin’ (alternate take)"
+]
+}
+},
+"Miles Davis|Bitches Brew": {
+"c": [
+[
+"a9e30282-5b37-3f92-b897-b9659a1a312b",
+"Bitches Brew",
+"1970",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {
+"Bitches Brew": [
+"Bitches Brew",
+"Bitches Brew (4.0 mix)"
+]
+}
+},
+"Miles Davis|Miles in the Sky": {
+"c": [
+[
+"5be21119-1842-38bd-8f43-23333e7ee182",
+"Miles in the Sky",
+"1968",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {}
+},
+"Ella Fitzgerald|Ella Fitzgerald Sings the Cole Porter Song Book": {
+"c": [
+[
+"dcc0d723-e27f-36e8-8438-dbbde7eb9a67",
+"Ella Fitzgerald Sings the Cole Porter Song Book",
+"1956-09",
+"Album",
+[],
+[
+[
+"54799c0e-eb45-4eea-996d-c4d71a63c499",
+"Ella Fitzgerald"
+]
+]
+]
+],
+"s": {}
+},
+"Billie Holiday|Lady Day: The Complete Billie Holiday on Columbia 1933–1944": {
+"c": [
+[
+"92d33d8d-2c60-3e77-b9de-ab0a4b1c6ffb",
+"Lady Day: The Complete Billie Holiday on Columbia (1933–1944)",
+"2001-10-01",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"d59c4cda-11d9-48db-8bfe-b557ee602aed",
+"Billie Holiday"
+]
+]
+]
+],
+"s": {
+"Gloomy Sunday": [
+"Gloomy Sunday"
+]
+}
+},
+"Jaco Pastorius|Jaco Pastorius": {
+"c": [
+[
+"346b2263-a899-3d3e-8b08-84efe58dfe10",
+"Jaco Pastorius",
+"1976-05-22",
+"Album",
+[],
+[
+[
+"46a6fac0-2e14-4214-b08e-3bdb1cffa5aa",
+"Jaco Pastorius"
+]
+]
+]
+],
+"s": {
+"Donna Lee": [
+"Donna Lee"
+],
+"Portrait of Tracy": [
+"Portrait of Tracy"
+]
+}
+},
+"Lalo Schifrin|Music From Mission: Impossible": {
+"c": [
+[
+"47013d98-ba13-3aea-acc1-aef71efa5e30",
+"Music From Mission: Impossible",
+"1967",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"adf017f5-76d6-4d31-b1b9-a0211675e7c2",
+"Lalo Schifrin"
+]
+]
+]
+],
+"s": {
+"Mission: Impossible": [
+"Mission Impossible Theme(full theme)"
+]
+}
+},
+"Charlie Parker|Charlie Parker With Strings": {
+"c": [
+[
+"a62849c1-252f-4044-a6f8-3b72aa3057ee",
+"Charlie Parker With Strings",
+"1949-11-30",
+"Album",
+[],
+[
+[
+"c7356af9-9ea6-4a78-a55b-c73775716312",
+"Charlie Parker"
+]
+]
+],
+[
+"4fa4f15e-0b27-4d9f-be98-3af02a4d4859",
+"Charlie Parker With Strings",
+"2020",
+"Album",
+[],
+[
+[
+"c7356af9-9ea6-4a78-a55b-c73775716312",
+"Charlie Parker"
+]
+]
+],
+[
+"3614ac63-5504-4d50-8fa8-77b3e79c79c7",
+"Charlie Parker With Strings",
+"1952",
+"EP",
+[],
+[
+[
+"c7356af9-9ea6-4a78-a55b-c73775716312",
+"Charlie Parker"
+]
+]
+]
+],
+"s": {
+"Just Friends": [
+"Just Friends"
+]
+}
+},
+"Buddy Rich|Big Swing Face": {
+"c": [
+[
+"cbf7be2f-902a-3d6b-a8c5-b3f0cc8819e9",
+"Big Swing Face",
+"1967",
+"Album",
+[],
+[
+[
+"67808f96-31c7-4703-aa64-bc15097603cd",
+"The Buddy Rich Big Band"
+]
+]
+],
+[
+"88ca0ab3-c950-484c-b30a-96d58826eaa3",
+"Big Swing Face",
+"1996",
+"Album",
+[],
+[
+[
+"8bad6c8e-c8a1-427d-b082-1275e3ebbe60",
+"Buddy Rich"
+]
+]
+]
+],
+"s": {}
+},
+"Eubie Blake|The Eighty-Six Years of Eubie Blake": {
+"c": [
+[
+"347497a9-4a44-495c-9c31-749777768071",
+"The Eighty-Six Years Of Eubie Blake",
+"",
+"Album",
+[],
+[
+[
+"bdbed61b-6a7e-41b2-b9ba-2c42c65128a9",
+"Eubie Blake"
+]
+]
+],
+[
+"a0e01b5b-459b-4706-9b60-7456ba109f0c",
+"The Eighty-Six Years Of Eubie Blake",
+"1973",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"bdbed61b-6a7e-41b2-b9ba-2c42c65128a9",
+"Eubie Blake"
+]
+]
+]
+],
+"s": {}
+},
+"山口ちなみ|The Koln Concert": {
+"c": [],
+"s": {}
+},
+"Miles Davis|Birth of the Cool": {
+"c": [
+[
+"903d5fe8-ab43-33b2-9411-6738af50de19",
+"Birth of the Cool",
+"1957-02",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {
+"Boplicity": [
+"Boplicity"
+]
+}
+},
+"Miles Davis|Sketches of Spain": {
+"c": [
+[
+"966fede2-31b2-3b6a-ab50-4a650d3bb97d",
+"Sketches of Spain",
+"1960-08",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+],
+[
+"ed29fcc6-ae8d-4e0e-b3fe-047e8c5ca478",
+"Sketches of Spain",
+"2011-12-01",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {
+"Concierto de Aranjuez": [
+"Concierto de Aranjuez",
+"Concierto De Aranjuez",
+"Concierto de Aranjuez (adagio)"
+]
+}
+},
+"Miles Davis|In a Silent Way": {
+"c": [
+[
+"7d0a9612-7636-34fe-84d9-445c8df9c0f3",
+"In a Silent Way",
+"1969-07-30",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {}
+},
+"Duke Ellington|Ellington at Newport": {
+"c": [
+[
+"c7af2ab6-81b0-3f92-8253-9417d00f1361",
+"Ellington at Newport",
+"1956-09",
+"Album",
+[
+"Live"
+],
+[
+[
+"c01557ad-d41e-4316-a285-605769e2ab3b",
+"Duke Ellington & His Orchestra"
+]
+]
+]
+],
+"s": {
+"Diminuendo and Crescendo in Blue": [
+"Diminuendo and Crescendo in Blue"
+]
+}
+},
+"Art Pepper|Art Pepper Meets the Rhythm Section": {
+"c": [
+[
+"5dc7981a-c20f-361b-8365-ad677ba41b7a",
+"Art Pepper Meets the Rhythm Section",
+"1957",
+"Album",
+[],
+[
+[
+"266b9126-4a40-4b9b-b21e-422d72e64254",
+"Art Pepper"
+]
+]
+]
+],
+"s": {}
+},
+"Lee Morgan|The Sidewinder": {
+"c": [
+[
+"24d2fedc-7976-3b88-bb91-b49a05f26e55",
+"The Sidewinder",
+"1964-07",
+"Album",
+[],
+[
+[
+"a1235272-3650-4ed7-9317-5a55a08701ec",
+"Lee Morgan"
+]
+]
+]
+],
+"s": {
+"The Sidewinder": [
+"The Sidewinder"
+]
+}
+},
+"Stan Getz|Jazz Samba": {
+"c": [
+[
+"ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45",
+"Jazz Samba",
+"1962-04-20",
+"Album",
+[],
+[
+[
+"8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+"Stan Getz"
+],
+[
+"9d99c378-247c-47a3-94ea-753efa330023",
+"Charlie Byrd"
+]
+]
+],
+[
+"f0b41120-a364-415c-ac5e-43385418f0f1",
+"Jazz Samba",
+"1994",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+"Stan Getz"
+],
+[
+"8d08cabf-03a3-4f38-a815-8197a0984f19",
+"Astrud"
+],
+[
+"286ec4c2-b5ca-4f85-b331-280a6d73dd14",
+"João Gilberto"
+]
+]
+],
+[
+"bd5a3186-10ae-4c0b-8e6c-055c7ce62d16",
+"Jazz Samba",
+"2021",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+"Stan Getz"
+],
+[
+"9d99c378-247c-47a3-94ea-753efa330023",
+"Charlie Byrd"
+]
+]
+]
+],
+"s": {
+"Desafinado": [
+"Desafinado",
+"Desafinado (single version)",
+"Desafinado (45 rpm issue)"
+]
+}
+},
+"Jan Garbarek|Officium": {
+"c": [
+[
+"da30d0aa-1dff-34dc-be23-16b789c6d637",
+"Officium",
+"1994-09-01",
+"Album",
+[],
+[
+[
+"ea7aba28-8853-4e30-83b7-7deeb3da36cd",
+"Jan Garbarek"
+],
+[
+"c8db3d2b-19d8-4dc7-b2cb-deea37aa274a",
+"The Hilliard Ensemble"
+]
+]
+]
+],
+"s": {
+"Parce mihi domine": [
+"Parce mihi domine",
+"Parce mihi domine (2)",
+"Parce mihi, Domine: Peccavi"
+]
+}
+},
+"Ahmad Jamal|At the Pershing: But Not for Me": {
+"c": [
+[
+"0a8e97fd-457c-30bc-938a-2fba79cb04e7",
+"Ahmad Jamal at the Pershing: But Not for Me",
+"1958",
+"Album",
+[
+"Live"
+],
+[
+[
+"9e7ca87b-4e3d-4d14-90f1-a74acb645fe2",
+"Ahmad Jamal Trio"
+]
+]
+]
+],
+"s": {
+"Poinciana": [
+"Poinciana",
+"Poinciana (single version)"
+]
+}
+},
+"Herbie Hancock|Head Hunters": {
+"c": [
+[
+"322f18bb-5491-38e9-9044-c0a468651eec",
+"Head Hunters",
+"1973-10-13",
+"Album",
+[],
+[
+[
+"27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+"Herbie Hancock"
+]
+]
+]
+],
+"s": {
+"Chameleon": [
+"Chameleon",
+"Chameleon (5.1 mix)",
+"Chameleon (4.0 mix)"
+],
+"Watermelon Man": [
+"Watermelon Man",
+"Watermelon Man (4.0 mix)",
+"Watermelon Man (5.1 mix)"
+]
+}
+},
+"Marshall Allen|New Dawn": {
+"c": [
+[
+"2bac8f63-3528-481f-aed1-2cd5211fecae",
+"New Dawn",
+"2025-02-14",
+"Album",
+[],
+[
+[
+"354203a0-fa53-4296-9094-12a232da0503",
+"Marshall Allen"
+]
+]
+]
+],
+"s": {}
+},
+"Miles Davis|Doo-Bop": {
+"c": [
+[
+"2fc131ce-5962-32ba-bc5b-51d1c6f770b5",
+"Doo‐Bop",
+"1992-06-26",
+"Album",
+[],
+[
+[
+"561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+"Miles Davis"
+]
+]
+]
+],
+"s": {}
+},
+"Herbie Hancock|Future Shock": {
+"c": [
+[
+"7f86ad0f-d1d0-3732-a395-4e2e648e1262",
+"Future Shock",
+"1983-08",
+"Album",
+[],
+[
+[
+"27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+"Herbie Hancock"
+]
+]
+]
+],
+"s": {
+"Rockit": [
+"Rockit",
+"Rockit (mega mix)"
+]
+}
+},
+"Louis Armstrong|Hello, Dolly!": {
+"c": [
+[
+"0435d127-cf55-3c6e-b487-e764ebd8cc24",
+"Hello, Dolly!",
+"1964",
+"Album",
+[],
+[
+[
+"eea8a864-fcda-4602-9569-38ab446decd6",
+"Louis Armstrong"
+]
+]
+],
+[
+"e02b00d4-a7cb-35d6-b890-1d5f7c29a5ab",
+"Hello Dolly",
+"1989",
+"Album",
+[
+"Live"
+],
+[
+[
+"eea8a864-fcda-4602-9569-38ab446decd6",
+"Louis Armstrong"
+]
+]
+],
+[
+"1010812f-aa58-41bd-87e4-1e1aacf29de8",
+"Hello Dolly",
+"1993",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"eea8a864-fcda-4602-9569-38ab446decd6",
+"Louis Armstrong"
+]
+]
+],
+[
+"4fe42982-acdf-4e51-ae04-985d85109b76",
+"Hello Dolly",
+"1994",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"eea8a864-fcda-4602-9569-38ab446decd6",
+"Louis Armstrong"
+]
+]
+]
+],
+"s": {
+"Hello, Dolly!": [
+"Hello Dolly"
+]
+}
+},
+"Dizzy Gillespie|Shaw 'Nuff": {
+"c": [
+[
+"13d7b002-0a84-4080-a1db-4bf17a3dba31",
+"Shaw 'Nuff",
+"1988",
+"Album",
+[],
+[
+[
+"e9ba8ccb-505f-4e5c-b909-65998d0d35b5",
+"Dizzy Gillespie"
+]
+]
+]
+],
+"s": {
+"Salt Peanuts": [
+"Salt Peanuts"
+]
+}
+},
+"Dizzy Gillespie|Dizzy Gillespie at Newport": {
+"c": [],
+"s": {}
+},
+"John Coltrane|Giant Steps": {
+"c": [
+[
+"2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6",
+"Giant Steps",
+"1960-01-27",
+"Album",
+[],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+],
+[
+"ac831627-08d3-42dd-b4bf-427270c7b41d",
+"Giant Steps",
+"1960",
+"EP",
+[],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+]
+],
+"s": {
+"Giant Steps": [
+"Giant Steps",
+"Giant Steps (alternate take)",
+"Giant Steps (take 3) (incomplete)"
+]
+}
+},
+"Tommy Flanagan|Giant Steps": {
+"c": [
+[
+"c3cf9b2c-922d-351b-9571-d1b678ba7a4f",
+"Giant Steps (In Memory of John Coltrane)",
+"1982",
+"Album",
+[],
+[
+[
+"c39a1eeb-e646-43e9-b984-4ffdc92b0241",
+"Tommy Flanagan"
+]
+]
+]
+],
+"s": {
+"Giant Steps": [
+"Giant Steps"
+]
+}
+},
+"John Coltrane|Live at Birdland": {
+"c": [
+[
+"74cd52d0-d51e-3915-991b-56ea216ca79c",
+"Live at Birdland",
+"1964",
+"Album",
+[
+"Live"
+],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+],
+[
+"b21e15e7-ad0b-393b-bed4-6f93e950d228",
+"Live at Birdland",
+"1976",
+"Album",
+[
+"Live"
+],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+],
+[
+"badda5cf-f2c5-4dc2-b3d3-07467bdf0f71",
+"Eric Dolphy"
+]
+]
+]
+],
+"s": {
+"Alabama": [
+"Alabama"
+]
+}
+},
+"Charles Mingus|Charles Mingus Presents Charles Mingus": {
+"c": [
+[
+"0bcac9b4-9ad2-3297-9a7d-a4c28cfb2f77",
+"Charles Mingus Presents Charles Mingus",
+"1960",
+"Album",
+[],
+[
+[
+"f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+"Charles Mingus"
+]
+]
+]
+],
+"s": {
+"Original Faubus Fables": [
+"Original Faubus Fables"
+]
+}
+},
+"Charles Mingus|Epitaph": {
+"c": [
+[
+"03f690c2-a121-332b-8533-d46e9274f29b",
+"Epitaph",
+"1990-07-01",
+"Album",
+[
+"Live"
+],
+[
+[
+"f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+"Charles Mingus"
+]
+]
+],
+[
+"1c0f7717-5ee4-4c29-a7c3-2801ffe30210",
+"Epitaph",
+"2009-01",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+"Charles Mingus"
+]
+]
+]
+],
+"s": {}
+},
+"John Coltrane|John Coltrane and Johnny Hartman": {
+"c": [
+[
+"6324bb2f-8ff2-31f1-990d-cc6afc2d6614",
+"John Coltrane and Johnny Hartman",
+"1963",
+"Album",
+[],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+],
+[
+"356abadf-a35c-4f93-baa2-9977b1c14046",
+"Johnny Hartman"
+]
+]
+]
+],
+"s": {
+"Lush Life": [
+"Lush Life"
+]
+}
+},
+"Ella Fitzgerald|The Very Best of Ella Fitzgerald": {
+"c": [
+[
+"72d6fc79-4e8d-3746-bb61-360216f0d6ee",
+"The Very Best of Ella Fitzgerald",
+"2001",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"54799c0e-eb45-4eea-996d-c4d71a63c499",
+"Ella Fitzgerald"
+]
+]
+],
+[
+"aceb7edf-622e-3842-aa6c-1b0868c05630",
+"The Very Best of Ella Fitzgerald",
+"2001",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"54799c0e-eb45-4eea-996d-c4d71a63c499",
+"Ella Fitzgerald"
+]
+]
+]
+],
+"s": {
+"A-Tisket, A-Tasket": []
+}
+},
+"Nat King Cole|Love Is the Thing": {
+"c": [
+[
+"708197ed-9f7f-3bac-9578-17cc4ce48ffc",
+"Love Is the Thing",
+"1957",
+"Album",
+[],
+[
+[
+"fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+"The Voice of Nat “King” Cole"
+],
+[
+"64c72ce2-b246-43f0-b859-8a92e93dce9f",
+"The Orchestra of Gordon Jenkins"
+]
+]
+],
+[
+"8b3d851a-8312-4cd8-967b-9b75d787ed21",
+"Love Is The Thing",
+"1996",
+"Album",
+[],
+[
+[
+"fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+"Nat King Cole"
+]
+]
+]
+],
+"s": {
+"Stardust": [
+"Stardust"
+]
+}
+},
+"Nat King Cole|The Christmas Song": {
+"c": [
+[
+"9cedba59-9bfe-36bd-81fc-bed263ddfd62",
+"The Christmas Song",
+"1960",
+"Album",
+[],
+[
+[
+"fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+"Nat King Cole"
+]
+]
+]
+],
+"s": {
+"The Christmas Song": [
+"The Christmas Song",
+"The Christmas Song (Merry Christmas to You)"
+]
+}
+},
+"Quincy Jones|Big Band Bossa Nova": {
+"c": [
+[
+"c00632c9-c7fd-3b30-b982-f345750b7615",
+"Big Band Bossa Nova",
+"1962",
+"Album",
+[],
+[
+[
+"5803c81e-739a-4057-9a5c-cf84e55db630",
+"Quincy Jones"
+]
+]
+],
+[
+"fe1724cb-31c4-466b-a590-9e715bcba9a7",
+"Big Band Bossa Nova",
+"2016-10-26",
+"Album",
+[],
+[
+[
+"c49d862f-6b82-464a-a39f-b031533df784",
+"Quincy Jones and His Orchestra"
+]
+]
+]
+],
+"s": {
+"Soul Bossa Nova": [
+"Soul Bossa Nova"
+]
+}
+},
+"João Gilberto|Chega de Saudade": {
+"c": [
+[
+"9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+"Chega de saudade",
+"1959",
+"Album",
+[],
+[
+[
+"286ec4c2-b5ca-4f85-b331-280a6d73dd14",
+"João Gilberto"
+]
+]
+]
+],
+"s": {
+"Desafinado": [
+"Desafinado"
+]
+}
+},
+"Eddie Jefferson|Body and Soul": {
+"c": [
+[
+"3d025a7a-b96e-32ea-a22f-010baba8ca68",
+"Body and Soul",
+"1968",
+"Album",
+[],
+[
+[
+"a1cc8896-cf5a-49ec-810f-34f0e2bfec37",
+"Eddie Jefferson"
+]
+]
+]
+],
+"s": {}
+},
+"Annie Ross|King Pleasure Sings / Annie Ross Sings": {
+"c": [
+[
+"14d09cfc-d6ec-39d6-94a0-26d499ef87da",
+"King Pleasure Sings / Annie Ross Sings",
+"1987",
+"Album",
+[],
+[
+[
+"f6966875-4227-4c74-aa0f-2f2ee3ba1b7d",
+"Annie Ross"
+],
+[
+"5776a0f9-2b45-4b4f-81ba-ffa1f215d7e6",
+"King Pleasure"
+]
+]
+]
+],
+"s": {
+"Twisted": [
+"Twisted"
+]
+}
+},
+"Bobby McFerrin|Simple Pleasures": {
+"c": [
+[
+"6e844ba6-e276-3050-9b5a-ede5fbb1d3a8",
+"Simple Pleasures",
+"1988-08-22",
+"Album",
+[],
+[
+[
+"a996b5bd-db99-4257-b036-336f63448aa2",
+"Bobby McFerrin"
+]
+]
+]
+],
+"s": {
+"Don't Worry, Be Happy": [
+"Don’t Worry, Be Happy"
+]
+}
+},
+"Return to Forever|Light as a Feather": {
+"c": [
+[
+"bd0ad2df-0cb0-33e5-8619-fcee0dc0502a",
+"Light as a Feather",
+"1973",
+"Album",
+[],
+[
+[
+"8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+"Chick Corea"
+],
+[
+"5f8cce81-1ff5-4cca-9c6e-8d3c58dc0c36",
+"Return to Forever"
+]
+]
+]
+],
+"s": {
+"Spain": [
+"Spain",
+"Spain (alternative take)",
+"Spain (composite alternative take)"
+]
+}
+},
+"Cab Calloway|Are You Hep to the Jive?": {
+"c": [
+[
+"2f10c3ad-f377-3068-9343-aa37432df29f",
+"Are You Hep to the Jive?",
+"1994-08-09",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"315bd083-892b-4e76-a9f0-91a7408168fc",
+"Cab Calloway"
+]
+]
+]
+],
+"s": {
+"Minnie the Moocher": [
+"Minnie the Moocher (Theme Song)"
+]
+}
+},
+"Sidney Bechet|The Best of Sidney Bechet": {
+"c": [
+[
+"dc4436dd-53d9-3721-ab47-444405978f33",
+"The Best of Sidney Bechet",
+"1994-05-03",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"bf1b23ea-9b76-42cf-a5f6-4a691e81af5e",
+"Sidney Bechet"
+]
+]
+]
+],
+"s": {
+"Summertime": [
+"Summertime"
+]
+}
+},
+"Bobby Hutcherson|Happenings": {
+"c": [
+[
+"c988cbde-e735-3bdb-a7e4-d418b60c4491",
+"Happenings",
+"1967",
+"Album",
+[],
+[
+[
+"edbe5d7f-9511-4dfe-847a-8fe19080caaf",
+"Bobby Hutcherson"
+]
+]
+]
+],
+"s": {
+"Maiden Voyage": [
+"Maiden Voyage"
+]
+}
+},
+"Art Blakey|A Night at Birdland, Volume 1": {
+"c": [
+[
+"dcb10e95-ce52-3b1d-9ad6-6189150ef8c0",
+"A Night at Birdland, Volume 1",
+"1956-07",
+"Album",
+[
+"Live"
+],
+[
+[
+"9294b1df-e64f-466b-aa81-b109ffb5cac0",
+"The Art Blakey Quintet"
+]
+]
+]
+],
+"s": {}
+},
+"Buddy Rich|Swingin' New Big Band": {
+"c": [
+[
+"5b8f84f4-183b-3026-aa5c-1df41803915c",
+"Swingin' New Big Band",
+"1966",
+"Album",
+[
+"Live"
+],
+[
+[
+"8bad6c8e-c8a1-427d-b082-1275e3ebbe60",
+"Buddy Rich"
+]
+]
+]
+],
+"s": {
+"West Side Story Medley": [
+"West Side Story Medley",
+"West Side Story Medley: Overture-Coole-Something's Coming-Somewhere"
+]
+}
+},
+"John Coltrane|Blue Train": {
+"c": [
+[
+"12349ce8-2087-3d16-93da-70cd65621774",
+"Blue Train",
+"1958-02",
+"Album",
+[],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+],
+[
+"248e386c-46f1-458e-92d5-f8365ce37a36",
+"Blue Train",
+"2004",
+"Album",
+[
+"Compilation",
+"Live"
+],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+],
+[
+"c63baaaa-10c0-4b86-ad7e-1f39d7e2eccc",
+"Blue Train",
+"2008",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+],
+[
+"a3703e2d-cb78-4217-87ed-02da8e3ed71d",
+"Blue Train",
+"1957",
+"Single",
+[],
+[
+[
+"b625448e-bf4a-41c3-a421-72ad46cdb831",
+"John Coltrane"
+]
+]
+]
+],
+"s": {
+"Blue Train": [
+"Blue Train",
+"Blue Train (false start)",
+"Blue Train (alternate take)"
+]
+}
+},
+"John Coltrane|Crescent": {
+"c": [
+[
+"eab35e92-f601-37b6-a94b-a31e6dfc1185",
+"Crescent",
+"1964",
+"Album",
+[],
+[
+[
+"a43270af-bc4a-4552-847e-617b11f38d7b",
+"John Coltrane Quartet"
+]
+]
+]
+],
+"s": {
+"The Drum Thing": [
+"The Drum Thing"
+]
+}
+},
+"Hazel Scott|Relaxed Piano Moods": {
+"c": [
+[
+"e29cc95b-fc9a-3a1b-a9cb-8f5a3bf3524d",
+"Relaxed Piano Moods",
+"1992",
+"Album",
+[],
+[
+[
+"a3f751eb-f652-4c0d-9c69-38ea299e743d",
+"Hazel Scott"
+]
+]
+]
+],
+"s": {}
+},
+"Nina Simone|Little Girl Blue": {
+"c": [
+[
+"19ca48c1-af98-3000-bc9a-97ef5fa3e3be",
+"Little Girl Blue",
+"1958-06-24",
+"Album",
+[],
+[
+[
+"2944824d-4c26-476f-a981-be849081942f",
+"Nina Simone"
+]
+]
+],
+[
+"eb5f5415-fcd1-4ca0-b0be-4080cb315a98",
+"Little Girl Blue",
+"1994",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"2944824d-4c26-476f-a981-be849081942f",
+"Nina Simone"
+]
+]
+]
+],
+"s": {
+"My Baby Just Cares for Me": [
+"My Baby Just Cares for Me",
+"My Baby Just Cares for Me (special extended version)"
+]
+}
+},
+"Oscar Pettiford|My Little Cello": {
+"c": [],
+"s": {}
+},
+"Paul Desmond|Take Ten": {
+"c": [
+[
+"8694465e-0848-33e7-8eea-dc218220db7b",
+"Take Ten",
+"1963",
+"Album",
+[],
+[
+[
+"d5bf3447-c526-4f7c-9931-4b7c80fe34de",
+"Paul Desmond"
+]
+]
+]
+],
+"s": {
+"Take Ten": [
+"Take Ten"
+]
+}
+},
+"Michel Petrucciani|Solo Live": {
+"c": [
+[
+"a9c86e8c-4cbc-3899-a954-731dcae9d268",
+"Solo Live",
+"1998",
+"Album",
+[
+"Live"
+],
+[
+[
+"2b75141c-05e9-42eb-ae63-6695d86cdc19",
+"Michel Petrucciani"
+]
+]
+]
+],
+"s": {}
+},
+"Mary Lou Williams|Black Christ of the Andes": {
+"c": [
+[
+"1bce2ad1-f883-39a2-93d0-0d75867be578",
+"Mary Lou Williams",
+"1964-08-08",
+"Album",
+[],
+[
+[
+"4a0c1055-ec66-47a0-a668-c60f48477ed2",
+"Mary Lou Williams"
+]
+]
+]
+],
+"s": {}
+},
+"Keith Jarrett|Paris / London: Testament": {
+"c": [
+[
+"db458929-1aa3-4617-b51b-ff65b2374753",
+"Paris / London: Testament",
+"2009-02-10",
+"Album",
+[
+"Live"
+],
+[
+[
+"061c4920-3ea6-4835-98f6-02f3b82f5e3a",
+"Keith Jarrett"
+]
+]
+]
+],
+"s": {}
+},
+"Louis Armstrong|Satch Plays Fats": {
+"c": [
+[
+"e67a8008-e2a1-3df0-95d5-81c30c319175",
+"Satch Plays Fats: A Tribute to the Immortal Fats Waller",
+"1955",
+"Album",
+[],
+[
+[
+"eea8a864-fcda-4602-9569-38ab446decd6",
+"Louis Armstrong"
+]
+]
+]
+],
+"s": {}
+},
+"Hermeto Pascoal|Slaves Mass": {
+"c": [
+[
+"5b18feb1-4845-3973-8869-99f92755ff01",
+"Slaves Mass",
+"1977",
+"Album",
+[],
+[
+[
+"c7a4c4a0-9544-44e3-87f2-5779d18b753f",
+"Hermeto Pascoal"
+]
+]
+]
+],
+"s": {}
+},
+"Pat Metheny Group|Imaginary Day": {
+"c": [
+[
+"708a3a3d-63d2-3a79-95bf-dc9d7ddc11ad",
+"Imaginary Day",
+"1997-10-07",
+"Album",
+[],
+[
+[
+"66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+"Pat Metheny Group"
+]
+]
+]
+],
+"s": {
+"Into the Dream": [
+"Into the Dream",
+"Into the Dream (5.1 mix)"
+]
+}
+},
+"Weather Report|Heavy Weather": {
+"c": [
+[
+"f1753c0a-50be-3591-8cbb-6848142e055f",
+"Heavy Weather",
+"1977",
+"Album",
+[],
+[
+[
+"0f9997bd-e079-429e-8ccd-9378c9b0c746",
+"Weather Report"
+]
+]
+]
+],
+"s": {
+"Birdland": [
+"Birdland",
+"Birdland (Live)"
+]
+}
+},
+"Charlie Parker|One Night in Birdland": {
+"c": [
+[
+"043d5438-cf18-4e64-96d9-b53ab8de6a1f",
+"One Night In Birdland",
+"1977",
+"Album",
+[
+"Live"
+],
+[
+[
+"c7356af9-9ea6-4a78-a55b-c73775716312",
+"Charlie Parker"
+]
+]
+]
+],
+"s": {}
+},
+"Charlie Christian|Live Sessions at Minton's Playhouse": {
+"c": [
+[
+"46154e0b-61f2-327d-b83c-dd93e9ab6d3b",
+"Live Sessions at Minton's Playhouse",
+"1989",
+"Album",
+[
+"Live"
+],
+[
+[
+"98607588-f641-4d2b-b10b-03152c8dbc13",
+"Charlie Christian"
+]
+]
+]
+],
+"s": {}
+},
+"The Rolling Stones|Tattoo You": {
+"c": [
+[
+"fdbc4f51-817d-33ab-af9f-4bcc22286932",
+"Tattoo You",
+"1981-08-18",
+"Album",
+[],
+[
+[
+"b071f9fa-14b0-4217-8e97-eb41da73f598",
+"The Rolling Stones"
+]
+]
+]
+],
+"s": {
+"Waiting on a Friend": [
+"Waiting on a Friend",
+"Waiting On A Friend (Bonus)"
+]
+}
+},
+"Billy Joel|The Stranger": {
+"c": [
+[
+"735bcee6-6be6-3957-af15-d21ba2bd355b",
+"The Stranger",
+"1977-09-29",
+"Album",
+[],
+[
+[
+"64b94289-9474-4d43-8c93-918ccc1920d1",
+"Billy Joel"
+]
+]
+]
+],
+"s": {
+"Just the Way You Are": [
+"Just the Way You Are",
+"Just the Way You Are (5.1 mix)"
+]
+}
+},
+"Lou Reed|Transformer": {
+"c": [
+[
+"6c8345df-f822-33af-b64a-eff2e46941b9",
+"Transformer",
+"1972-11-08",
+"Album",
+[],
+[
+[
+"9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+"Lou Reed"
+]
+]
+]
+],
+"s": {
+"Walk on the Wild Side": [
+"Walk on the Wild Side"
+]
+}
+},
+"Steely Dan|Aja": {
+"c": [
+[
+"8588c5a5-b491-37a4-8d51-2227346a072e",
+"Aja",
+"1977-09-23",
+"Album",
+[],
+[
+[
+"e01c3376-15fa-40d7-b747-5f219bdefdd7",
+"Steely Dan"
+]
+]
+],
+[
+"3e9b985b-1c77-4264-a1a3-18e4575e0d43",
+"Aja",
+"1977",
+"Single",
+[],
+[
+[
+"e01c3376-15fa-40d7-b747-5f219bdefdd7",
+"Steely Dan"
+]
+]
+]
+],
+"s": {
+"Deacon Blues": [
+"Deacon Blues"
+],
+"Aja": [
+"Aja"
+]
+}
+},
+"David Bowie|Blackstar": {
+"c": [
+[
+"1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
+"★",
+"2016-01-08",
+"Album",
+[],
+[
+[
+"5441c29d-3602-4898-b1a1-b77fa23b8e50",
+"David Bowie"
+]
+]
+]
+],
+"s": {
+"Lazarus": [
+"Lazarus"
+]
+}
+},
+"Stevie Wonder|Songs in the Key of Life": {
+"c": [
+[
+"ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f",
+"Songs in the Key of Life",
+"1976-09-28",
+"Album",
+[],
+[
+[
+"1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
+"Stevie Wonder"
+]
+]
+]
+],
+"s": {
+"Sir Duke": [
+"Sir Duke"
+]
+}
+},
+"Joni Mitchell|Mingus": {
+"c": [
+[
+"a8579333-0a29-3f17-95e2-ec58d5c94a2d",
+"Mingus",
+"1979-06",
+"Album",
+[],
+[
+[
+"a6de8ef9-b1a1-4756-97aa-481bbb8a4069",
+"Joni Mitchell"
+]
+]
+]
+],
+"s": {
+"Goodbye Pork Pie Hat": [
+"Goodbye Pork Pie Hat"
+]
+}
+},
+"Charlie Watts Quintet|Warm & Tender": {
+"c": [
+[
+"22bf50c0-7894-3826-bac1-e5d1045ca86d",
+"Warm & Tender",
+"1993",
+"Album",
+[],
+[
+[
+"88db1676-94dd-4881-bef1-fcd6d115229f",
+"Charlie Watts Quintet"
+]
+]
+]
+],
+"s": {}
+},
+"Tony Bennett|Cheek to Cheek": {
+"c": [
+[
+"7815e9a2-4a1c-4bf3-b8d3-48a794090218",
+"Cheek to Cheek",
+"2014-09-13",
+"Album",
+[],
+[
+[
+"8be0594f-8c13-46bb-ab06-f93ffba5c776",
+"Tony Bennett"
+],
+[
+"650e7db6-b795-4eb5-a702-5ea2fc46c848",
+"Lady Gaga"
+]
+]
+]
+],
+"s": {
+"Cheek to Cheek": [
+"Cheek to Cheek"
+]
+}
+},
+"Norah Jones|Come Away With Me": {
+"c": [
+[
+"6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8",
+"Come Away With Me",
+"2002-02-22",
+"Album",
+[],
+[
+[
+"985c709c-7771-4de3-9024-7bda29ebe3f9",
+"Norah Jones"
+]
+]
+],
+[
+"7ea0336b-fcbe-4621-b377-347a5c2387c0",
+"Come Away With Me",
+"2002-10-08",
+"Single",
+[],
+[
+[
+"985c709c-7771-4de3-9024-7bda29ebe3f9",
+"Norah Jones"
+]
+]
+]
+],
+"s": {
+"Don't Know Why": [
+"Don’t Know Why",
+"Don't Know Why",
+"Don’t Know Why (first sessions demo)"
+]
+}
+},
+"Benny Golson|Benny Golson and the Philadelphians": {
+"c": [
+[
+"6c903d83-0bb4-3128-bc55-582e08535482",
+"Benny Golson and the Philadelphians",
+"1998",
+"Album",
+[],
+[
+[
+"486bfccd-e9d5-4d7e-96b1-b9bbc6218743",
+"Benny Golson"
+]
+]
+]
+],
+"s": {}
+},
+"Jon Batiste|Soul": {
+"c": [
+[
+"3a41f6b8-3b73-465e-9adb-9cdf7ea80368",
+"Music From and Inspired by Soul",
+"2020-12-18",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"a2a72dba-3a08-43c4-859c-4c7f5fcc9599",
+"Jon Batiste"
+]
+]
+],
+[
+"9bb5dfc7-50fb-4832-ab7a-e5186ef945a7",
+"A Little Bit of Soul",
+"2020-12-21",
+"EP",
+[],
+[
+[
+"a2a72dba-3a08-43c4-859c-4c7f5fcc9599",
+"Jon Batiste"
+]
+]
+]
+],
+"s": {}
+},
+"Justin Hurwitz|Whiplash": {
+"c": [
+[
+"e0b56cbe-df98-4ab7-a5d6-d2f62b35eb34",
+"Whiplash: Original Motion Picture Soundtrack",
+"2014-09-26",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"f850888c-8465-4dd4-b618-730edf07beab",
+"Justin Hurwitz"
+]
+]
+]
+],
+"s": {
+"Caravan": [
+"Caravan",
+"Caravan (Bad Drumming)",
+"Caravan (Timo Garcia remix)"
+]
+}
+},
+"Dexter Gordon|The Other Side of Round Midnight": {
+"c": [
+[
+"01b21355-f35f-3325-96d0-ae6f4030d682",
+"The Other Side of Round Midnight",
+"1986",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"cc1588e1-5ba3-45a6-b80c-b31035c89339",
+"Dexter Gordon"
+]
+]
+]
+],
+"s": {}
+},
+"Henry Mancini|The Pink Panther": {
+"c": [
+[
+"046d718c-adde-3b40-b87d-8e7bf58d8b16",
+"The Pink Panther",
+"1963",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+"Henry Mancini"
+]
+]
+]
+],
+"s": {
+"The Pink Panther Theme": [
+"The Pink Panther Theme"
+]
+}
+},
+"Toots Thielemans|Man Bites Harmonica!": {
+"c": [
+[
+"6eef68ac-bc3d-360a-9642-cdbf7f6aabea",
+"Man Bites Harmonica!",
+"1990",
+"Album",
+[],
+[
+[
+"20404789-b0f3-43de-bbe1-f4fe39e83e87",
+"Toots Thielemans"
+]
+]
+]
+],
+"s": {}
+},
+"Mulatu Astatke|Éthiopiques, Volume 4: Ethio Jazz & musique instrumentale, 1969–1974": {
+"c": [
+[
+"48552bdf-5920-4780-a765-31a8a5f3e569",
+"Éthiopiques 4",
+"1998-03-24",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"67f0c7ca-14e8-47a3-be0e-bd2f2ffe25bb",
+"Mulatu Astatke"
+]
+]
+]
+],
+"s": {
+"Yèkèrmo Sèw": [
+"Yèkèrmo Sèw"
+]
+}
+},
+"Duke Ellington|The Best of Early Ellington": {
+"c": [
+[
+"114317fb-d957-3c70-b998-ff0e4481982c",
+"The Best of Early Ellington",
+"1996",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"c01557ad-d41e-4316-a285-605769e2ab3b",
+"Duke Ellington & His Orchestra"
+]
+]
+]
+],
+"s": {
+"East St. Louis Toodle-Oo": [
+"East St. Louis Toodle-oo"
+]
+}
+},
+"Mamie Smith|Crazy Blues: The Best of Mamie Smith": {
+"c": [],
+"s": {}
+},
+"Coco Schumann|Double": {
+"c": [
+[
+"5dabdf24-64e2-3077-9274-4d92116da513",
+"Double",
+"1997",
+null,
+[],
+[
+[
+"f8ca0921-e820-43ed-929d-97cff3365394",
+"Coco Schumann"
+]
+]
+]
+],
+"s": {}
+},
+"坂本九|上を向いて歩こう": {
+"c": [
+[
+"32d8cf3d-3515-462a-b1ca-850fdbd499f9",
+"上を向いて歩こう",
+"1961-10-15",
+"Single",
+[],
+[
+[
+"ec79fc88-5258-48c5-8a58-c06419911e01",
+"坂本九"
+]
+]
+],
+[
+"6defa6bc-b7ec-41c7-9acc-aee15d034434",
+"上を向いて歩こう",
+"1965-04-15",
+"Single",
+[],
+[
+[
+"ec79fc88-5258-48c5-8a58-c06419911e01",
+"坂本九"
+]
+]
+],
+[
+"9a3d37e1-a2c4-412f-84a0-87e83f7f6db2",
+"上を向いて歩こう",
+"1976-10-20",
+"Single",
+[],
+[
+[
+"ec79fc88-5258-48c5-8a58-c06419911e01",
+"坂本九"
+]
+]
+],
+[
+"ff03ccee-b83c-491d-814f-2c6fb0c09017",
+"上を向いて歩こう",
+"2011-07-12",
+"EP",
+[],
+[
+[
+"ec79fc88-5258-48c5-8a58-c06419911e01",
+"坂本九"
+]
+]
+]
+],
+"s": {
+"上を向いて歩こう": [
+"上を向いて歩こう"
+]
+}
+},
+"美空ひばり|ひばりジャズを歌う～ナット・キング・コールをしのんで": {
+"c": [
+[
+"d30e9197-c61e-484b-9f7a-9747ad9829e4",
+"ナットキングコールをしのんで ひばりジャズを歌う",
+"1998-10-21",
+"Album",
+[],
+[
+[
+"ebb2a572-3424-4e2c-b468-102c4308e4c3",
+"美空ひばり"
+]
+]
+]
+],
+"s": {}
+},
+"八代亜紀|夜のアルバム": {
+"c": [
+[
+"fe7dd804-442a-4e0a-bc42-e1468b697568",
+"夜のアルバム",
+"2012-10-10",
+"Album",
+[],
+[
+[
+"694ba29c-5b5f-46ae-ba19-0ad3b3c5b24f",
+"八代亜紀"
+]
+]
+]
+],
+"s": {}
+},
+"Julie London|Julie Is Her Name": {
+"c": [
+[
+"c2ee4be6-8e36-3fe3-80fe-e207ea88cdc4",
+"Julie Is Her Name",
+"1955-12",
+"Album",
+[],
+[
+[
+"e7ee5f13-baf5-4a87-b58b-f871c137d4f5",
+"Julie London"
+]
+]
+]
+],
+"s": {
+"Cry Me a River": [
+"Cry Me a River",
+"Cry Me A River"
+]
+}
+},
+"Ryo Fukui|Scenery": {
+"c": [
+[
+"4f560eee-a321-4d39-8293-09431b00587e",
+"SCENERY",
+"1976",
+"Album",
+[],
+[
+[
+"52173902-3bd0-4ed2-9eeb-899127789ffc",
+"福居良"
+]
+]
+]
+],
+"s": {
+"Early Summer": [
+"Early Summer"
+]
+}
+},
+"山下洋輔トリオ|Clay": {
+"c": [],
+"s": {}
+},
+"山下洋輔トリオ|DANCING古事記": {
+"c": [
+[
+"eda8736c-0f54-48b9-adc9-40e8ea165cce",
+"Dancing 古事記",
+"1969",
+"Album",
+[
+"Live"
+],
+[
+[
+"404e6f08-fc84-4b89-86c6-64a72d57d018",
+"山下洋輔トリオ"
+]
+]
+]
+],
+"s": {}
+},
+"日野皓正|Hi-Nology": {
+"c": [],
+"s": {}
+},
+"菅野よう子|坂道のアポロン オリジナル・サウンドトラック": {
+"c": [
+[
+"c8c83370-706c-4e3b-a835-ba515b369579",
+"坂道のアポロン KIDS ON THE SLOPE ORIGINAL SOUNDTRACK",
+"2012-04-25",
+"Album",
+[
+"Soundtrack"
+],
+[
+[
+"5ffb73c0-b739-4231-ba22-f8d361be1d45",
+"菅野よう子"
+]
+]
+]
+],
+"s": {}
+},
+"Albert Ayler|Spiritual Unity": {
+"c": [
+[
+"0299b455-5537-3b27-ba6e-396882bf3ef2",
+"Spiritual Unity",
+"1965",
+"Album",
+[],
+[
+[
+"e11e7ec1-10a4-4e1c-806e-e8e19d088003",
+"Albert Ayler Trio"
+]
+]
+]
+],
+"s": {
+"Ghosts": [
+"Ghosts: First Variation",
+"Ghosts: Second Variation"
+]
+}
+},
+"Duke Ellington|Never No Lament: The Blanton-Webster Band": {
+"c": [
+[
+"7f11a8e0-84d5-354a-867f-925573840966",
+"Never No Lament: The Blanton‐Webster Band, 1940–1942",
+"2003-04-01",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"3af06bc4-68ad-4cae-bb7a-7eeeb45e411f",
+"Duke Ellington"
+]
+]
+]
+],
+"s": {
+"Ko-Ko": [
+"Ko-Ko",
+"Ko‐Ko (alternate take)"
+]
+}
+},
+"Elvin Jones|Live at Pit Inn": {
+"c": [
+[
+"66fa73fd-c749-4732-885d-04593b4e2385",
+"Live At Pit Inn",
+"1985-12-21",
+"Album",
+[
+"Live"
+],
+[
+[
+"cf3ed1a6-cca1-49ca-a198-95b89c777f8f",
+"Elvin Jones Jazz Machine"
+]
+]
+]
+],
+"s": {}
+},
+"笠置シヅ子|ブギの女王": {
+"c": [],
+"s": {}
+},
+"Freddie Keppard|The Complete Set: 1923-1926": {
+"c": [
+[
+"c281a953-3cfd-32ce-a54d-b789b3f7eb19",
+"The Complete Set: 1923-1926",
+"2005",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"71fdf6e9-8296-460d-869c-f9f7e95434d3",
+"Freddie Keppard"
+]
+]
+]
+],
+"s": {}
+},
+"山口ちなみ|The Köln Concert": {
+"c": [
+[
+"c4bdcd81-020e-4c2c-9a81-212ddb0785d4",
+"The Köln Concert",
+"2025-03-25",
+"Album",
+[],
+[
+[
+"0c18cfc5-f2f9-4578-bb06-0ab1d105b7b0",
+"山口ちなみ"
+]
+]
+]
+],
+"s": {}
+},
+"Dizzy Gillespie|At Newport": {
+"c": [
+[
+"0e4ec499-1941-31f4-b0d8-95d54f0f708d",
+"At Newport",
+"1957",
+"Album",
+[
+"Live"
+],
+[
+[
+"e9ba8ccb-505f-4e5c-b909-65998d0d35b5",
+"Dizzy Gillespie"
+]
+]
+]
+],
+"s": {
+"Manteca": [
+"Manteca",
+"Manteca Theme"
+]
+}
+},
+"Mamie Smith|Crazy Blues: The Best Of": {
+"c": [
+[
+"9fc6e435-dea8-4d6f-acb1-1431d70b2608",
+"Crazy Blues: The Best Of",
+"2004-05-04",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"918aef2a-cce5-4747-a0f0-c33a8ec299cb",
+"Mamie Smith"
+]
+]
+]
+],
+"s": {
+"Crazy Blues": [
+"Crazy Blues"
+]
+}
+},
+"Ella Fitzgerald|Swingsation: Ella Fitzgerald With Chick Webb": {
+"c": [
+[
+"04c6389f-b7e4-36a4-bfa9-c8051613957b",
+"Swingsation: Ella Fitzgerald With Chick Webb",
+"1998-06-16",
+"Album",
+[
+"Compilation"
+],
+[
+[
+"54799c0e-eb45-4eea-996d-c4d71a63c499",
+"Ella Fitzgerald"
+]
+]
+]
+],
+"s": {
+"A-Tisket, A-Tasket": [
+"A‐Tisket, A‐Tasket"
+]
+}
+},
+"日野皓正|Alone Together": {
+"c": [
+[
+"8ac416e9-8572-4ca0-8341-aa777e00f0cb",
+"Alone Together",
+"1970",
+"Album",
+[],
+[
+[
+"60d3fa1e-05eb-457c-ae11-9eee4bcf51b8",
+"日野皓正"
+]
+]
+]
+],
+"s": {}
 }
 }
