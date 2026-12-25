@@ -71,7 +71,235 @@ window.QOBUZ={
 '7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7':49410, // The Dave Brubeck Quartet
 'ffcb192d-4dd8-4c92-b387-f1e711a8ffb8':3128734, // haruka nakamura
 'cbcbb22c-3a8d-46af-b4ba-09c98f0d7931':259051, // J Dilla
-'c7b38fda-4013-4275-83ca-88eb1d1a2f2c':1432020, // DJ OKAWARI
+'c7b38fda-4013-4275-83ca-88eb1d1a2f2c':1432020, // DJ OKAWARI,
+// ここから下は、MusicBrainzに載っているQobuzへのリンクか、検索で見つけた公開ページの名前から（2026-12-25）
+'eea8a864-fcda-4602-9569-38ab446decd6':46484, // Louis Armstrong
+'744fa1ae-051c-463c-957a-25a4ddc01c2f':31188, // King Oliver
+'3d094919-071f-4070-95dc-e1f350e4a5f3':15083, // Jelly Roll Morton
+'bf1b23ea-9b76-42cf-a5f6-4a691e81af5e':24663, // Sidney Bechet
+'32286190-da0f-4a85-b3d6-09a84d7e2bbc':3722, // Bix Beiderbecke
+'6e3d6e70-2f11-4732-a789-4a9d608ef24a':46121, // Original Dixieland Jass Band
+'0dbd6300-efdc-420b-857e-895e18fad317':3515, // Count Basie
+'b09ae88f-4156-4caa-b129-1cacb5e1632e':9481, // Benny Goodman
+'d613e4ae-093a-49a1-b06a-579480f7f7e8':26029, // Lester Young
+'5c8cb181-38fe-4300-8153-650b2ed0258f':29586, // Coleman Hawkins
+'650bf385-6f6d-4992-a3b9-779d144920a4':17608, // Django Reinhardt
+'e073f6af-d696-4340-b847-e81fabc4d55b':24659, // Art Tatum
+'25cf5731-bed9-4604-97a4-8b9655de1a30':28107, // Benny Carter
+'85545102-7c29-4707-aea2-30ff55018df9':19251, // Artie Shaw
+'7b353d3c-2bd9-40e3-a21d-b7da3f941339':121063, // Glenn Miller
+'c7356af9-9ea6-4a78-a55b-c73775716312':16173, // Charlie Parker
+'e9ba8ccb-505f-4e5c-b909-65998d0d35b5':9248, // Dizzy Gillespie
+'dbc5809c-7837-4b6f-961e-340d64fbb41c':17035, // Bud Powell
+'8e8c7417-c905-46b1-b42a-5260b4274ed4':2036, // Thelonious Monk
+'0b6aea55-d855-4a33-ae08-b0280dd28684':17886, // Max Roach
+'d2a135f4-bb6b-4fb6-a09b-115e740b7fe0':28707, // Fats Navarro
+'cc1588e1-5ba3-45a6-b80c-b31035c89339':28098, // Dexter Gordon
+'d7828cdd-7d63-49c0-b09b-cf3df7ecaf80':26027, // Sonny Stitt
+'52763c17-465b-48e9-9e2b-3345ea8ba761':6637, // Tadd Dameron
+'33e50556-d4be-421b-a5d1-644bd536ec07':31249, // J.J. Johnson
+'413ad03f-d419-43f8-90e2-c24306b965fe':34623, // Barry Harris
+'68f19808-1f7b-46d4-bd1d-71aaf0f6b267':25078, // Gerry Mulligan
+'de0222a6-e1c4-403d-8b01-3f66d505061b':4906, // Dave Brubeck
+'d5bf3447-c526-4f7c-9931-4b7c80fe34de':35389, // Paul Desmond
+'8f2422ab-0ec6-4c92-80c4-afe9622fab32':35381, // Stan Getz & João Gilberto
+'6532800a-a00f-424e-8328-36c7c1c864cc':31420, // Lennie Tristano
+'9136db51-46ba-4208-afd6-7753fb0739aa':36832, // Lee Konitz
+'266b9126-4a40-4b9b-b21e-422d72e64254':558224, // Art Pepper
+'75472b2f-55ca-47bb-a192-5ac8601350ba':931609, // Modern Jazz Quartet
+'a7bd6de6-1739-4927-93f0-693b1f8fed32':9306, // Jimmy Giuffre
+'601e7466-eaf5-4a91-9909-ffd770b7e04a':35562, // Art Blakey
+'d185d986-ee96-4fd3-bd61-8c848a4765b6':19370, // Horace Silver
+'2a291f34-73cb-40c5-b721-eab1269c7ba8':25123, // Clifford Brown
+'3b47247e-5b57-49b6-a0ed-bad80243802a':35032, // Sonny Rollins
+'a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8':35122, // Cannonball Adderley
+'19a4c591-7a8d-4792-b465-6955346be1df':35122, // Cannonball Adderley Quintet（本人のページへ）
+'a1235272-3650-4ed7-9317-5a55a08701ec':34544, // Lee Morgan
+'026b096e-e024-42ab-82f3-107bddae77c2':34609, // Hank Mobley
+'58368691-5b44-45d8-b617-47a7633f5e30':36314, // Sonny Clark
+'4476453a-d37e-4c52-b60d-07c90b6fa661':28099, // Kenny Dorham
+'69f95e5c-4b34-4c8b-b8fe-c59f9296195a':32906, // Donald Byrd
+'663f8232-8c46-4851-803f-a91d31593b14':35009, // Wes Montgomery
+'486bfccd-e9d5-4d7e-96b1-b9bbc6218743':28087, // Benny Golson
+'59ae7a1a-f454-435b-8a5a-e327e692bb5a':36315, // Freddie Hubbard
+'2379937f-6e0d-46a2-b8ff-633fafd72002':31729, // Wayne Shorter
+'22fe7b6f-af38-458e-87bd-8971e7a2912e':35031, // McCoy Tyner
+'bcab8301-c7e5-4689-a4ad-9ee947b4ce37':34574, // Joe Henderson
+'a4766482-46bd-4333-aa29-4148afac366b':18306, // George Russell
+'edbe5d7f-9511-4dfe-847a-8fe19080caaf':35191, // Bobby Hutcherson
+'1a88b270-d763-48d5-a62c-2bb9cabb140c':34546, // Grant Green
+'d72e6ce3-641f-46a4-b5a7-786008422061':54501, // Kenny Garrett
+'0d06bb57-c3b6-4188-9b73-826c41c3e29e':36672, // Cecil Taylor
+'b2dcc67a-45f9-4b9f-8221-3da4e0d32491':39761, // Albert Ayler
+'badda5cf-f2c5-4dc2-b3d3-07467bdf0f71':27749, // Eric Dolphy
+'5ceff60b-8183-49bf-a855-328d3c172106':28406, // Archie Shepp
+'c27cac8e-4c4a-48c0-a4ba-41399b9c176d':20169, // Sun Ra
+'ed7156ee-07da-484b-b5a5-be322afa1a34':37623, // Art Ensemble of Chicago
+'4e5f99db-d181-4317-9124-602b776f5306':4763, // Anthony Braxton
+'5ff0b393-1706-47ce-8bda-a0fd3fe9b98a':27748, // Paul Bley
+'ede80a9f-f114-4041-b0d9-2584a0b30ec9':115618, // Andrew Hill
+'4f8a0d9b-5777-40da-b29a-e9753d5ae693':34543, // Jimmy Smith
+'db147d97-f5cf-4e80-9e1a-08ddcb1d0bf8':34548, // Lou Donaldson
+'51e0df97-1fe2-401c-ba92-9f854b7831c3':35589, // Stanley Turrentine
+'bc16d640-a069-42ec-a8c1-c24fd5c3d206':44134, // Les McCann & Eddie Harris
+'f9ba6d40-60f3-4c85-ac23-0bf67c3247e4':50707, // Eddie Harris
+'e0cd33e5-f664-4a21-b7eb-f0b07dd2c1d0':50953, // Jack McDuff
+'58c2a0ee-183d-463a-a8fb-9c388fedd33d':62670, // Dr. Lonnie Smith
+'82a74a77-0349-48ea-b45f-ad61f2562fca':42618, // Charles Earland
+'ef05197e-aacb-4dbf-9cc4-2a9abee82f03':35037, // Bobby Timmons
+'b7eb7b38-7f51-45e9-b583-64303b24eabe':124612, // Lonnie Liston Smith
+'d2cdb3df-783b-472e-91ab-70630fc6a4ad':35195, // Gary Bartz
+'44ba7dbf-c18d-4a35-9513-f554c1041266':204459, // Doug Carn
+'23f68d2b-edef-4e97-9250-8cee9ceb992c':466646, // Charles Tolliver
+'0f9997bd-e079-429e-8ccd-9378c9b0c746':148744, // Weather Report
+'5f8cce81-1ff5-4cca-9c6e-8d3c58dc0c36':39355, // Return to Forever
+'a2be74f5-0735-46f7-a295-7e41aab30029':160833, // Mahavishnu Orchestra
+'46a6fac0-2e14-4214-b08e-3bdb1cffa5aa':42234, // Jaco Pastorius
+'66a7f1f8-0ad6-4e3a-9346-a643e2739a8c':50729, // Pat Metheny Group
+'467f69b6-8d6d-4d2c-bfad-e89adf2806ff':37588, // George Benson
+'5ab6ca23-9e17-43f2-ad92-869d28bdbf11':34614, // Stanley Clarke
+'255497f8-26fb-4044-b97e-d4787d5974f6':42253, // Billy Cobham
+'c60e178f-36f1-4169-9c03-84addbdbf104':154055, // Grover Washington, Jr.
+'f4d2fc5a-cacb-47c8-b096-ee73864b1aa8':11257, // Bob James
+'cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2':35377, // John Scofield
+'795058e7-927e-4fcd-a5a0-f57c2fe9d3d1':39346, // Michael Brecker
+'3b1464ca-c640-4102-b4a4-aaca9ddca442':38654, // Eberhard Weber
+'f5d729a4-66c0-4500-bd43-10de200372a3':50751, // Tomasz Stańko
+'cfa7c6b1-bbb3-4f9a-a636-cbfafb9b4bcf':460801, // Esbjörn Svensson Trio
+'4da58868-23ff-4839-b7f3-e79b00cf6d6f':20180, // John Surman
+'b3f8b449-af84-4766-bced-ff9aa6ba6f2b':21929, // Kenny Wheeler
+'d0dd9820-f864-4f97-a1d2-78fa8d6ca862':35327, // Bobo Stenson
+'2b75141c-05e9-42eb-ae63-6695d86cdc19':38178, // Michel Petrucciani
+'0d74dcc7-5684-4695-830f-a9846aad8ba9':14141, // Wynton Marsalis
+'fd9cdeb8-5436-46a7-8e17-4ee900219246':148753, // Branford Marsalis
+'8cdf780e-b909-4d25-9060-e552e95b3414':39375, // Roy Hargrove
+'b00a17c3-72b2-4e39-96f9-770ba6cf4573':261356, // Joshua Redman
+'4d688d75-12e3-481d-bd0d-e4b0cf6cd719':44983, // Geri Allen
+'1390dc2e-7b23-41b8-bc45-1d037161fdff':74801, // Mulgrew Miller
+'f21be110-0169-45f5-b5e7-c64a71d218e5':35601, // Terence Blanchard
+'6035000d-b53b-4b01-b5a0-a7572c34e806':39076, // Christian McBride
+'5c7b1d11-d3e7-4beb-a6c3-6b79fb427ce9':39405, // Nicholas Payton
+'4bec6c76-e5fd-4cf2-99d9-52befa313986':305438, // Cyrus Chestnut
+'c7a3e868-c6d8-4512-a5ef-f6cbe42899b0':1591421, // Kamasi Washington
+'4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f':43737, // Brian Blade
+'2d3f545f-f56d-47cf-93c6-956c4fea6b39':572695, // Ambrose Akinmusire
+'ba2ff5ad-b5a4-499b-aac1-b31fd093112b':196615, // Vijay Iyer
+'5b79b380-0167-4f6e-b707-28c065053353':335244, // Mary Halvorson
+'29b9d080-7de7-4608-8a50-57274a611bdd':53878, // Christian Scott
+'2f97f8ef-1bd6-439e-b725-c65081d12d86':36840, // Jason Moran
+'5c12b265-5e59-44e0-b657-5cf4169f7316':23346, // Esperanza Spalding
+'6d09039b-3e1f-49ef-b8e3-b8b7267a8578':814757, // Joel Ross
+'61112049-cba4-409b-a4dc-a5f5a4d7c62e':4355391, // Immanuel Wilkins
+'d51acca9-a88b-4f5c-a2fe-f069de70ca1d':3431792, // Ezra Collective
+'2b82372f-8c85-4b47-a9fc-36fe4d4df5b4':2424602, // The Comet Is Coming
+'9c757ca6-7739-4962-9294-b5a41c653c51':3496632, // Emma-Jean Thackray
+'b191a9d7-9f6b-4fc8-a097-488cf79d0242':1454498, // Matthew Halsall
+'78fe2146-ec71-44c8-86eb-117607e53933':2375, // Toshiko Akiyoshi
+'378278bf-9cdd-4b4a-b319-38eddab9f1b1':53812, // Sadao Watanabe
+'60d3fa1e-05eb-457c-ae11-9eee4bcf51b8':958905, // Terumasa Hino
+'5216d6d4-144f-481b-a38a-364d7e72e4e5':31752, // Masabumi Kikuchi
+'05e142b4-eb26-4957-863a-16b922c3830c':252977, // Tsuyoshi Yamamoto
+'faf66a9d-12a6-414b-8f26-35ec04bd23d5':694549, // Otomo Yoshihide
+'d59c4cda-11d9-48db-8bfe-b557ee602aed':22720, // Billie Holiday
+'54799c0e-eb45-4eea-996d-c4d71a63c499':24811, // Ella Fitzgerald & Louis Armstrong
+'351d8bdf-33a1-45e2-8c04-c85fad20da55':26690, // Sarah Vaughan
+'2944824d-4c26-476f-a981-be849081942f':25046, // Nina Simone
+'bce6f3f4-8db1-4fbb-9dbe-8a1224b57dfb':37692, // Helen Merrill
+'29b0a6c7-ab3a-4bf3-a64f-63c8a3548196':35926, // Carmen McRae
+'ce407e9f-de68-4c8e-b966-43a1b3356191':39442, // Betty Carter
+'356abadf-a35c-4f93-baa2-9977b1c14046':35052, // Johnny Hartman
+'eb6595d3-e559-4bcc-a516-843bfdba82e9':34532, // Cassandra Wilson
+'985c709c-7771-4de3-9024-7bda29ebe3f9':34525, // Norah Jones
+'7ac1e33f-0cdf-4e81-b914-41830700d746':725956, // Gregory Porter
+'c12e6a0e-2317-40d1-b092-cc70f50fd548':1084896, // Cécile McLorin Salvant
+'215c6ab2-7888-4061-bd56-9fb650328106':41427, // Guru
+'ff44f779-74ab-48f8-aac3-39ebe8f7c18e':43345, // Digable Planets
+'ea9078ef-20ca-4506-81ea-2ae5fe3a42e8':435725, // Madlib
+'80b3cf5e-18fe-4c59-98c7-e5bb87210710':50245, // The Roots
+'47c2f7ec-a63b-4919-b025-cde1aeddb36c':39447, // The Tony Williams Lifetime
+'5193ce6b-a315-4c50-ae49-54e69ffbc988':71492, // Soft Machine
+'e20747e7-55a4-452e-8766-7b985585082d':22424, // Frank Zappa
+'e01c3376-15fa-40d7-b747-5f219bdefdd7':71928, // Steely Dan
+'14a4bc78-1c2d-4ca7-8d1b-9b58076a2a17':56333, // Jeff Beck
+'f81d592c-993f-4693-b53a-57db5a6257b9':158246, // Blood, Sweat & Tears
+'b9bede5d-89b6-4c43-9c45-ca3930cf4db8':50826, // The Bad Plus
+'fe85367e-4036-43c1-874b-b91af81cb4f3':2177488, // Snarky Puppy
+'207c883c-3358-42f4-8d51-dcab3c7054bc':64174, // Donny McCaslin
+'d1501f92-f523-4e95-a787-432875c8d6dc':34886, // Roy Ayers Ubiquity
+'fcb79f1a-d3a9-41fe-9cd7-d16537907337':39391, // The Crusaders
+'6eed1ed9-ab02-45cd-a306-828bc1b98671':35213, // Medeski Martin & Wood
+'8fbabd07-4b2b-4f4c-add5-680429a8c44a':42232, // Marcus Miller
+'7a8dbe84-f4c0-4457-bfa3-edced1f8cde0':11406, // Antônio Carlos Jobim
+'9d99c378-247c-47a3-94ea-753efa330023':5127, // Charlie Byrd
+'6bf591c4-b050-478e-9d9f-167394d66c90':14531, // Sérgio Mendes
+'dd2abaa1-0b73-4ded-82ed-c80cce8d6378':70981, // Airto Moreira
+'5f86a079-be87-4eb3-8709-afe2498afa37':70985, // Azymuth
+'2c9bfd68-38d2-4e9f-9baa-7f99ce7f2f79':9303, // Egberto Gismonti
+'9974cbc1-6a00-4a97-8a36-e4a25bfe0293':35612, // Eliane Elias
+'8b280260-dacb-4195-a34d-16e5068de288':25651, // Machito
+'915f84de-eac2-4e78-99ad-9ab6e2c50af6':23549, // Mongo Santamaría
+'1015b5e3-8e3d-4d78-806a-c530cf742e66':35391, // Cal Tjader
+'70365513-39d7-47e3-b898-1f70f607b1fe':44136, // Irakere
+'6999d571-cc1b-4426-8071-b3b266a0a5d1':44137, // Chucho Valdés
+'70053535-a3ae-4aad-a6cd-68c55085b843':36313, // Gonzalo Rubalcaba
+'8d0e541a-78a2-445f-a2e6-ebf20ee45f41':39395, // Danilo Pérez
+'42b5af45-312e-4dc1-ad0c-84dea2d5dcb2':23545, // Eddie Palmieri
+'387821e6-a7b2-495b-81d3-7139f1f8233c':13536, // Jacques Loussier Trio
+'75f0db0e-12c5-4c86-be14-5b87008a7967':5165, // Uri Caine
+'08039065-b22a-47ce-83e7-a696eb02ff93':4407, // Claude Bolling
+'9a04dc8c-82f1-457a-a25a-3ff19e1b471e':38237, // St Germain
+'4a0308e2-6b10-4cd9-9551-c7613c09dc17':35322, // Nils Petter Molvær
+'a7835277-ab17-4506-a033-60f018757b84':35025, // Bugge Wesseltoft
+'7c158ea8-c0aa-410e-bdc1-20bba9759577':291271, // The Cinematic Orchestra
+'fc7376fe-1a6f-4414-b4a7-83f50ed59c92':291266, // Flying Lotus
+'754294d5-d7d2-4ea2-8184-1dcaaf55a56f':744791, // BADBADNOTGOOD
+'0e6e5a3e-b5cb-45ff-97f4-c23c88efc563':120604, // Portico Quartet
+'1eb30e7e-e374-4de7-8d13-ae5855ae6df8':159945, // Shakti
+'a198b33b-a907-462d-a437-b6cc1b98b8f7':41324, // Zakir Hussain
+'5af7a83c-88ba-493f-8bec-5c9e3b895e3e':40171, // Trilok Gurtu
+'b9b579ad-e499-4e3e-9d09-06bc8e504135':36839, // Charles Lloyd
+'67f0c7ca-14e8-47a3-be0e-bd2f2ffe25bb':53240, // Mulatu Astatke
+'fd64e185-9973-44d5-ad09-5d5562804292':52795, // Abdullah Ibrahim
+'83a2e0fb-3d9b-46ff-b383-3dde54c15297':37600, // Hugh Masekela
+'ea524cc6-191a-4c05-ab88-3bb5c0880ca5':40699, // Tony Allen
+'7e198258-7093-46ac-a71e-91075fd0f5af':27206, // Randy Weston
+'826b488f-5164-45ca-abc4-ab11b3c321eb':27182, // Manu Dibango
+'2650f0e7-3879-4b2c-8908-d025113cbece':2999638, // Kokoroko
+'a21318db-f228-4a4d-8bce-6947a62985a5':8629, // Bill Frisell
+'7daac7f9-8fcc-485f-a14f-f8091d98cf25':14616, // Pat Metheny
+'a6de8ef9-b1a1-4756-97aa-481bbb8a4069':35384, // Joni Mitchell
+'a41ac10f-0a56-4672-9161-b83f9b223559':25039, // Van Morrison
+'c116b504-ce24-4264-96dc-d10a7458236f':111658, // Julian Lage
+'8446fcca-109e-4c6d-a2ff-5a269b32b4c2':6251, // Chick Corea
+'7e8ae06f-1f55-4125-afcf-77cd63d76611':69557, // Chano Domínguez
+'57e0894c-d70d-4026-a001-cf212f8550f2':42732, // Biréli Lagrène
+'901f5dba-4317-4423-b9fb-f669cdb185e6':43504, // The Rosenberg Trio
+'c2237ac9-5d0c-4fd2-8bbe-823a43d05b4a':40578, // Red Garland
+'00dbf694-d614-44cc-91d3-21bf18800e3d':31376, // Gene Ammons
+'2b675ce3-dd1b-4a45-b288-634c45af6d2c':39059, // Hampton Hawes
+'7c0c1773-513e-4c47-88de-310550319921':13994, // Shelly Manne & His Friends
+'cf347470-d1d1-48b4-bda1-8171418ef5a7':39187, // Barney Kessel
+'b083ec9b-27e0-4fda-801d-cb40861a0578':16541, // Oscar Peterson Trio
+'4a1f7fe0-e509-4c4a-9fa1-9cf6c3ca891c':31568, // Roland Kirk
+'4704f86b-33b0-458a-9460-8f9b52869d74':15398, // Oliver Nelson
+'2e38e1de-2890-4620-8467-5b0bb4641cb9':26026, // Milt Jackson
+'4b6d948c-372d-44e0-ba09-a649cc0e5c76':148749, // Deodato
+'8c12559e-ddcf-472a-8a8c-0f0c3fc91c6a':36810, // Jim Hall
+'5c510750-8981-4241-89e1-8d5ffcf0b6e0':34981, // Clifford Jordan Quartet
+'b5b89643-c488-4f39-a302-25cab31084a5':148745, // Gil Scott-Heron & Brian Jackson
+'a569ac3b-f21b-4773-84a6-f180a2b2aaf0':38182, // Stanley Cowell
+'09eb1ddf-a67d-4b8d-8e47-1741fc9e31a8':3431791, // Maisha
+'8ff2bf9c-d1b6-4134-ae14-b837913c3dfd':646014, // Jaimie Branch
+'b48d7422-680f-495e-9c98-fdbdfe76807a':4533927, // Angel Bat Dawid
+'321531fc-db73-4ffa-a959-61a61a2908c1':37926, // Erykah Badu
+'f2d13d28-6f74-4dd5-b596-8bd0b6f67615':35320, // Jack DeJohnette
+'b3c94036-6166-41d2-91a2-dc3a0b5fa188':67236, // Q‐Tip
+'3fc0070f-6b5b-4fc3-b5d3-afc87c80354a':803335, // Joshua Idehen
+'0b285612-e40d-4f86-aa50-14cdee980e53':437487, // Terri Walker
+'a9e79d89-f90b-4cef-943e-68151336a430':35005, // Nat Adderley
+'c4cdf239-e646-4339-b064-7a94f5af6583':204460, // Brian Jackson
+'286ec4c2-b5ca-4f85-b331-280a6d73dd14':38684, // João Gilberto
+'ed801bdd-f057-41c0-94fb-76cb5676cd59':16541, // Oscar Peterson
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
@@ -99,4 +327,114 @@ window.QALBUM={
 '7561a4ec-6246-4397-85f0-38dbd0e31fd2':'s7qkl5qslns7a', // MELODICA
 '6b78c33a-64c4-3472-99e9-be45a392acb4':'chrfeg52ijqxb', // Donuts
 'ce569c5b-b67b-3e0c-b4c0-04d916d13891':'vz8zgahd1zteb', // Shades of Blue
+// ここから下は、MusicBrainzに載っているQobuzへのリンクか、検索で見つけた公開ページから（2026-12-25）
+'5b91f2d3-bc5b-365c-99f0-1cee467f0249':'wmns77489xrcb', // Cool Struttin'
+'5c910ade-e5ed-40c2-8577-b5ccd7e15c30':'5099967945252', // Flamenco Sketches
+'1b464368-017c-3aba-8a2d-437bcf43b5d0':'5099930605459', // The Atomic Mr. Basie
+'c7af2ab6-81b0-3f92-8253-9417d00f1361':'0886444754507', // Ellington at Newport
+'8531ce16-7670-336d-9d26-0ac7b32b5806':'0090266395729', // Djangology
+'764d0d9e-68b1-39fe-b1d1-eda104926777':'3610154682709', // Brilliant Corners
+'2b77fa1f-384d-3056-9491-91cb64a96eae':'0060253764804', // Go
+'00283f0e-27ed-3323-9e8e-79ddd6d5c506':'s5qtybfbb0zta', // Mulligan Meets Monk
+'a0aabd83-2341-335d-a0d6-e0ea609b0b3f':'xkamg22wp325a', // Chet Baker Sings
+'903d5fe8-ab43-33b2-9411-6738af50de19':'0509996365215', // Birth of the Cool
+'cf29d6a2-a18a-3bb6-a861-495148baee1f':'ejqsir6q83o8a', // Saxophone Colossus
+'5dc7981a-c20f-361b-8365-ad677ba41b7a':'w6wn4xosgr8cb', // Art Pepper Meets the Rhythm Section
+'ba93a16f-97a6-3167-ba35-ddfccc75ceb7':'0002521860362', // The Incredible Jazz Guitar of Wes Montgomery
+'e809b0f3-5683-3248-b39a-e7ee8e86d2d9':'zd37uuw658erc', // Moanin'
+'495c22f5-90b3-3e87-8be1-2c55aef3ed82':'t9tywhij3q4kc', // Somethin' Else
+'9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e':'0060253764801', // Soul Station
+'79a8fca9-2678-3c9c-a18f-b6f715d2375d':'qlrsn75jfkoua', // Sunday at the Village Vanguard
+'8e8a594f-2175-38c7-a871-abb68ec363e7':'5099749522428', // Kind of Blue
+'b60cdf20-74b7-3bed-b233-0f4818235895':'sp13gs5jtnl0b', // My Favorite Things
+'370d6fb7-8a0b-3e3e-a5f4-d0fcdf2869a1':'0060253765419', // Unit Structures
+'eae0c18f-f2fd-3b97-8631-3f682a2f3957':'0060253764843', // Speak No Evil
+'d7931540-f35c-3978-9bd8-6e77ab66334d':'0060254714885', // Point of Departure
+'c60ca1d0-366c-315b-a15d-62100981795b':'0060254714896', // Complete Communion
+'10bb15b0-2d55-369a-90c3-a5131406ac9e':'fr59z5iyjs9rc', // Back at the Chicken Shack
+'54abe394-dfae-3f4b-9975-65e17b7c2b6f':'0886443461420', // School Days
+'90059646-f8d5-3f1a-8315-0e511cae7f7f':'xyc2pbcfv0uwc', // Eastern Sounds
+'346b2263-a899-3d3e-8b08-84efe58dfe10':'0074646497722', // Jaco Pastorius
+'f1753c0a-50be-3591-8cbb-6848142e055f':'0074646510827', // Heavy Weather
+'1f5694c1-300e-3b48-84df-fd862272f06d':'0081227690861', // Breezin'
+'f2799018-f4bd-31e8-8718-49e626a1b5f4':'qja0zfh9roc8b', // The Colours of Chloë
+'322f18bb-5491-38e9-9044-c0a468651eec':'0074646512326', // Head Hunters
+'2089c115-8979-3dbd-84a4-902a5b13b668':'0060254711052', // Suspended Night
+'215ec15a-68b4-3b54-8082-75a0b4f8ffcf':'0060254711500', // Cantando
+'131b2624-d17e-314f-b7d7-3d57f9842410':'0093624564362', // MoodSwing
+'30074be9-33ed-3b40-998d-ae60ef0ff0b9':'0603497941889', // Spectrum
+'ad775d76-0297-30d2-8ada-5b5bfdc53b62':'0603497926039', // Winelight
+'32c28a0c-d32d-3f58-b9e1-74f79f5b7d6d':'0073145239892', // Gettin' to It
+'b1e58092-26af-4eca-91dd-7233ec54ce2a':'jznzokc14slkc', // When the Heart Emerges Glistening
+'c8f17afd-64f1-3d38-8984-49004538e973':'0060251764181', // Earfood
+'516d4629-7bf3-3ac3-907a-ed9a022db840':'0060254707654', // The Köln Concert
+'11a8e523-e4b0-4c7b-a425-54b5e10c5569':'q3f0go2f3evvc', // Source
+'ef3b1887-ead5-40c0-83e2-3c2f7ab8a8c3':'gsua3i5ctrxea', // Where I'm Meant to Be
+'08fc963b-3b41-4cd5-a154-e1431561b5ac':'hfw7alw2uxbtb', // Dark Matter
+'b68242d1-c48e-4579-9de2-02d4646f6784':'l5smyi15ag7za', // Omega
+'3cf45d95-4bf8-3197-8580-4882ae3108e5':'pfkkdf8dr3rma', // Largo
+'fffaa737-94cb-42b9-b1f1-44698110ea8a':'rdbpn7keshtxa', // The Epic
+'bf1b856c-e3c7-47c4-9a35-8fa4e6c1f89e':'upf62hdqyfxac', // Chamber Music Society
+'d5f67e27-8871-4219-8c6a-2e2884c450a8':'g37qx38c25u5b', // Your Queen Is a Reptile
+'be67e5e2-6774-46c4-9eeb-73ca26a46f55':'j6mphcfbtks8b', // Turn to Clear View
+'7ffacf95-1f20-45da-accb-57c3c7cd17dd':'h7my7fn3gjikc', // Antiphon
+'dc7a73e4-b92a-4000-8ae5-d87492dfcbb1':'5099972976753', // Black Radio
+'94bf751a-ca33-4e01-96b3-d5d70b4893cf':'uald2xmz9h1ka', // v2.0
+'02bc86ec-e917-4cda-bd15-ffe65e10511a':'dqnpea45zuela', // Universal Beings
+'12dee9b7-fc87-48fc-b362-e4887677ec95':'c7rzw51kgsuza', // Salute to the Sun
+'19ca48c1-af98-3000-bc9a-97ef5fa3e3be':'a7s3ipy1b5cwb', // Little Girl Blue
+'6324bb2f-8ff2-31f1-990d-cc6afc2d6614':'i1nw1rs1d0clc', // John Coltrane and Johnny Hartman
+'eb676be9-13af-42b0-9ad2-b066d3313462':'0060254708850', // Liquid Spirit
+'b452fb77-3ff0-3b22-8b04-5ac153fb0c06':'0073145391172', // Emergency!
+'bd62a5df-6643-3aef-b129-9d4e6e296022':'um2ewvxtvrz1b', // Modal Soul
+'3f974fbd-9db8-3dff-9466-b9ae6fd9146c':'sfrcmgwpzfuuc', // Hot Rats
+'d9103c72-3807-4378-9ce7-b6f3e8fdd547':'0060254728991', // To Pimp a Butterfly
+'c3733436-fcba-3c08-b082-d548df5c5139':'0012414141828', // The Low End Theory
+'a3ce07b4-fb8d-3413-ad8d-de15977cc5e2':'5099751066620', // These Are the Vistas
+'e4bd9276-84c9-3c90-8c90-7797f487fc8d':'0074646498422', // Thrust
+'855640e4-6aed-3635-aa5a-633c3474fa6d':'0004400651922', // Hard Groove
+'f92e55ef-e35d-3254-a627-191f3b3c9677':'5099749982222', // Blood, Sweat & Tears
+'98bfbff4-7ba2-4902-890a-c9f5bc475a42':'0088807236697', // Made in Brazil
+'2c04fb3e-2e24-48df-be09-a7eb574b0bba':'0060254780929', // Dança das Cabeças
+'5d166cfe-8918-3ad9-847c-8aaf6875c548':'0724349301153', // Combustication
+'2b5535ee-adbe-33a5-8986-74eace9dd169':'0724352266852', // Kenya
+'8588c5a5-b491-37a4-8d51-2227346a072e':'wgxlq4u72t80a', // Aja
+'935fccc4-064a-339c-ba4c-b0acee6ff5eb':'ryhxpc8yd2lta', // Wave
+'b248d212-aace-3c3e-a23d-e13aaac1f87a':'tr097unrzq42a', // Getz/Gilberto
+'ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45':'a4fusv7v0iahb', // Jazz Samba
+'650b366c-c135-418d-8edc-54482c44cf58':'tf0y8cwtdq8ya', // After Bach
+'966fede2-31b2-3b6a-ab50-4a650d3bb97d':'0871444819295', // Sketches of Spain
+'16297acb-896e-48e4-8390-f9ca95c4f0d9':'5060421565873', // IV
+'a1d4a471-bae9-4d0c-82d5-751ce37a5793':'0801061025632', // You're Dead!
+'f0838fc2-7e83-4bde-9196-13b80d043c70':'epdjnv9mvwpva', // The Source
+'1174f1e2-9d57-487c-a025-5194f97f0320':'0673203110724', // Arclight
+'53926047-68bc-36a6-95f8-9209f285c95d':'0063757781226', // Water From an Ancient Well
+'0f8ce4c1-f224-37bc-8a2c-8c930082aebd':'5099963645750', // Tourist
+'5820e38c-cd2c-422f-8007-62044b4f13b2':'zw88eqyy9cs2a', // Could We Be More
+'ed9770a6-8946-3e04-8dc3-aba641a64ed7':'mqmkw13g8heuc', // Every Day
+'7d568f14-d86e-3584-97d0-c1824599de04':'0603497885886', // Astral Weeks
+'039f2ae4-36dd-3608-9103-67ce7f6c9288':'0603497907120', // Hejira
+'9d0ba007-2eaf-3764-894c-a74e77b49846':'0073145433032', // My Spanish Heart
+'48070ee2-1865-3b11-ba36-360b1453a37a':'0060253742091', // The Black Saint and the Sinner Lady
+'2e52bd6a-53e6-325c-925b-19eaa449db44':'nybcg4sruqxsh', // Metaphorical Music
+'794ec2de-07e4-3773-84c2-9d807678746f':'0060254730153', // Standards, Vol. 1
+'2976c1d9-55fc-3a4a-913c-f117e4436df5':'0060254730109', // The Survivors’ Suite
+'bc90068b-1a16-499e-a2aa-4bd2333835ff':'0060252789555', // Sunrise
+'9605c075-c64c-366b-ad7f-ec98523fc162':'0060255736891', // Voodoo
+'864a5e3c-b769-496c-b9b5-081a2aab4588':'v9or5htqjszvc', // Beautiful Vinyl Hunter
+'b60a80b9-5077-38f7-92df-fda49d5a73f5':'0060254730118', // My Song
+'eb84987d-15bd-3f69-bcd0-a0804c9d1130':'j44jtqyibxu1a', // Nefertiti
+'eb0c85b1-d16f-39d2-9c24-f9f2bdc006a4':'0730003304026', // Inspiration Information, Volume 3
+'12349ce8-2087-3d16-93da-70cd65621774':'gqfzhpttf1nya', // Blue Train
+'afb1433e-c8b6-3924-8798-c494a3040346':'0088807239046', // Relaxin’ With the Miles Davis Quintet
+'f8718b6e-ba89-3341-8f87-a7ac479dbf3f':'apcyn38sxac5z', // Soultrane
+'9ce4b9ee-9ad4-3deb-95a4-4cb4e68c145e':'gbcorhi3jvtvb', // Night Train
+'3678d699-0529-42e5-ac40-5bda433a9732':'cz8l32v1lj29a', // The Cat
+'2e0a64d0-4788-3951-abac-7c42f53fca6f':'zm4xqoe1mcpib', // Way Out West
+'46fa76ea-8bed-3f13-808b-ac313db502b8':'mwlvxs29j1llb', // Return to Forever
+'68f00cab-90fb-3d31-9b9e-db974476e87e':'0074646512920', // Prelude
+'58a66044-fe3b-3b04-98b0-b955c24a2f62':'0603497899562', // Blues & Roots
+'abac8d3d-f25a-386f-a819-5063c8df56a4':'xrf47ee30yy4b', // Bright Size Life
+'d1ec0d5f-6a56-4dc6-8d7d-fdedc9bf218e':'v3vptqgw38jub', // We Out Here
+'c34fb98e-ddf6-4f91-8a96-cd3b478b0d49':'ro7bm8jf92bna', // Starting Today
 };

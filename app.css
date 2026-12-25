@@ -162,3 +162,8 @@ html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
 /* ページをめくる動き。.pg は隣のページの見本、.lf はめくっている間の今のページ */
 .pg{position:fixed;left:0;right:0;bottom:0;z-index:-1;overflow:hidden;background:var(--bg);pointer-events:none;contain:strict;transform-origin:0 50%}.pg.bk{z-index:4}.pg>i{position:absolute;inset:0;background:#000;opacity:0}
 .lf{background:var(--bg);min-height:100vh;will-change:transform;box-shadow:0 0 24px #0005}.pg.bk{box-shadow:0 0 24px #0005}
+/* 時代の帯 */
+.ehb h1{font-size:clamp(34px,8vw,96px)}
+@media(max-width:720px){.et3{gap:20px}.ehb{grid-template-columns:minmax(0,1fr) 40%}.et3 a{font-size:15px}}
+.ehd{padding-bottom:0}.ehd>div{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:14px;align-items:end}.ehd p{padding-bottom:26px}.ehd svg{width:100%;display:block}
+@media(min-width:720px){.ehd>div{grid-template-columns:minmax(0,1fr) minmax(0,340px)}}

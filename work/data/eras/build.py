@@ -17,7 +17,7 @@ for l in open('list.txt',encoding='utf8'):
         if y!=int(f[4]):
             # list.txt の年は発売年。MusicBrainz/Wikidata には録音年や再発の年が入っていることがあるので、YEAR に入れたものだけ相手の年にする
             print('年',k,f[4],'/',y,r[1]);y=YEAR.get(k,int(f[4]))
-        al=[r[0],f[3],y,' & '.join(c[1] for c in r[3])]
+        al=[r[0],f[3],y,' & '.join(dict.fromkeys(c[1] for c in r[3]))]
         ws=f[0].split(' & ')[0].split(',')[0].split()[-1].lower()
         c=[c for c in r[3] if ws in c[1].lower()];main=(c or r[3])[0]
         if not c:print('名義',k,r[3])
