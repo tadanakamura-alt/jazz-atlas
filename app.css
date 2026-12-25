@@ -159,3 +159,6 @@ h1,h2,h3,.tc b,.fpc b,.ml b{line-break:strict}
 @media(min-width:1040px){.egs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* 時代と楽しむの横スワイプ中に、ブラウザの「戻る」が動かないようにする */
 html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
+/* ページをめくる動き。.pg は隣のページの見本、.lf はめくっている間の今のページ */
+.pg{position:fixed;left:0;right:0;bottom:0;z-index:-1;overflow:hidden;background:var(--bg);pointer-events:none;contain:strict;transform-origin:0 50%}.pg.bk{z-index:4}.pg>i{position:absolute;inset:0;background:#000;opacity:0}
+.lf{background:var(--bg);min-height:100vh;will-change:transform;box-shadow:0 0 24px #0005}.pg.bk{box-shadow:0 0 24px #0005}

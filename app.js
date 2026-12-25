@@ -441,11 +441,26 @@ const net=()=>{let x=$('#off');if(navigator.onLine===false){if(!x){x=document.cr
 addEventListener('offline',net);addEventListener('online',()=>{net();if($('[data-retry]'))go()});net();
 navigator.storage?.persist?.().catch(()=>{});
 if('serviceWorker'in navigator&&(location.hostname!=='localhost'||/[?&]sw/.test(location.search)))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
-/* 時代と楽しむは、横にスワイプすると隣のタブに移る。端から始まる動き（端末の「戻る」）と、拡大中や文字の選択中は何もしない */
-let sw0=null;app.addEventListener('touchstart',e=>{const t=e.touches[0],w=innerWidth;sw0=e.touches.length===1&&app.querySelector('.rt [aria-current]')&&t.clientX>24&&t.clientX<w-24&&!((window.visualViewport?.scale||1)>1.05)&&!e.target.closest('select,input,textarea')?{x:t.clientX,y:t.clientY,at:e.timeStamp}:null},{passive:true});
-app.addEventListener('touchcancel',()=>{sw0=null},{passive:true});
-app.addEventListener('touchend',e=>{const s=sw0;sw0=null;if(!s||e.touches.length)return;const t=e.changedTouches[0],dx=t.clientX-s.x,dy=t.clientY-s.y;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*2||e.timeStamp-s.at>800||String(getSelection()))return;
- const l=[...app.querySelectorAll('.rt a')],to=l[l.findIndex(a=>a.hasAttribute('aria-current'))+(dx<0?1:-1)];if(to)location.hash=to.getAttribute('href')},{passive:true});
-addEventListener('hashchange',go);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(plot,120)});
+/* 時代と楽しむは、横にスワイプすると隣のタブに移る。端から始まる動き（端末の「戻る」）と、拡大中や文字の選択中は何もしない。
+   指の動きに合わせて左端を軸に紙をめくる。次へは今のページが起き上がって下から次が見え、前へは前のページがかぶさる。動きを減らす設定では、めくらずに切り替える。見本は最初の画面に入る分だけ作る */
+const TP={wall,'wall-year':wYear,'wall-mix':wMix,read:()=>{tvn=-1;return read()},books,films,spots:()=>places(false),shops:()=>places(true)};
+let sw0=null,pg=null;
+const swTo=d=>{const l=[...app.querySelectorAll('.rt a')];return l[l.findIndex(a=>a.hasAttribute('aria-current'))+d]?.getAttribute('href').slice(1)};
+const pgSet=v=>{const g=pg;g.v=v;const a=90*Math.min(1,g.d>0?v:1-v)**(g.d>0?.7:1/.7);g.leaf.style.transform=`perspective(${innerWidth*5}px) rotateY(${-a}deg)`;g.leaf.style.visibility=a>89.5?'hidden':'';g.sh.style.opacity=.32*(1-v)};
+function pgOpen(d,to){const y=scrollY,top=app.offsetTop,el=document.createElement('div');el.className='pg'+(d<0?' bk':'');el.inert=true;el.setAttribute('aria-hidden','true');el.style.top=top+'px';const tm=document.createElement('template');tm.innerHTML=TP[to]()+'<i></i>';tm.content.querySelectorAll(':is(.scs,.fls,.bkl,.tcs,.yg,.egs)>*').forEach((x,i)=>{if(i>=24)x.remove()});el.append(tm.content);document.body.append(el);
+ pg={d,to,el,sh:el.lastChild,leaf:d>0?app:el,v:0,af:0};if(d>0){app.classList.add('lf');app.style.transformOrigin=`0 ${y+innerHeight/2-top}px`}pgSet(0)}
+function pgEnd(){const g=pg;if(!g)return;pg=null;cancelAnimationFrame(g.af);clearTimeout(g.tm);app.classList.remove('lf');app.style.transform=app.style.transformOrigin=app.style.visibility='';g.el.remove()}
+/* 指を離したあと、めくり終えるか元に戻す。移ったあとは、画像が出そろうまで少しの間だけ見本を重ねておく */
+function pgRun(ok){const g=pg,a=g.v,b=ok?1:0,ms=120+200*Math.abs(b-a),t0=performance.now();g.run=1;const f=t=>{if(pg!==g)return;const p=Math.min(1,Math.max(0,(t-t0)/ms));pgSet(a+(b-a)*(1-(1-p)**2));if(p<1)g.af=requestAnimationFrame(f);else if(ok){g.done=1;location.hash=g.to}else pgEnd()};g.af=requestAnimationFrame(f)}
+function pgGo(){const g=pg;if(g?.done&&location.hash==='#'+g.to){go();app.classList.remove('lf');app.style.transform=app.style.transformOrigin=app.style.visibility='';g.el.classList.add('bk');g.el.style.transform=g.el.style.visibility='';g.tm=setTimeout(()=>{if(pg===g)pgEnd()},120)}else{pgEnd();sw0=null;go()}}
+const swNo=()=>{sw0=null;if(pg&&!pg.run)pgRun(false)};
+app.addEventListener('touchstart',e=>{if(e.touches.length>1||pg)return swNo();const t=e.touches[0],w=innerWidth;sw0=app.querySelector('.rt [aria-current]')&&t.clientX>24&&t.clientX<w-24&&!((window.visualViewport?.scale||1)>1.05)&&!e.target.closest('select,input,textarea')?{x:t.clientX,y:t.clientY,at:e.timeStamp,calm:matchMedia('(prefers-reduced-motion:reduce)').matches}:null},{passive:true});
+app.addEventListener('touchmove',e=>{const s=sw0;if(!s||s.no||s.calm)return;const t=e.touches[0],dx=t.clientX-s.x,dy=t.clientY-s.y;
+ if(!pg){if(Math.hypot(dx,dy)<8)return;const d=dx<0?1:-1,to=swTo(d);if(Math.abs(dx)<Math.abs(dy)*1.5||!to||!e.cancelable||String(getSelection())){s.no=1;return}pgOpen(d,to)}
+ if(e.cancelable)e.preventDefault();const v=Math.min(1,Math.max(0,-dx*pg.d/innerWidth));cancelAnimationFrame(pg.af);pg.af=requestAnimationFrame(()=>{if(pg&&!pg.run)pgSet(v)})},{passive:false});
+app.addEventListener('touchcancel',swNo,{passive:true});
+app.addEventListener('touchend',e=>{const s=sw0;sw0=null;if(!s||e.touches.length)return;const t=e.changedTouches[0],dx=t.clientX-s.x,dy=t.clientY-s.y,ax=Math.abs(dx),d=dx<0?1:-1,quick=ax>=60&&ax>=Math.abs(dy)*2&&e.timeStamp-s.at<=800;
+ if(pg){cancelAnimationFrame(pg.af);pgRun(d===pg.d&&(quick||ax>innerWidth*.45))}else if(s.calm&&quick&&!String(getSelection())){const to=swTo(d);if(to)location.hash=to}},{passive:true});
+addEventListener('hashchange',pgGo);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(plot,120)});
 window.ATLAS={R,edges,nb,next,near,get st(){return st}};save();go();
 }
