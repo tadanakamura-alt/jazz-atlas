@@ -441,6 +441,11 @@ const net=()=>{let x=$('#off');if(navigator.onLine===false){if(!x){x=document.cr
 addEventListener('offline',net);addEventListener('online',()=>{net();if($('[data-retry]'))go()});net();
 navigator.storage?.persist?.().catch(()=>{});
 if('serviceWorker'in navigator&&(location.hostname!=='localhost'||/[?&]sw/.test(location.search)))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
+/* 時代と楽しむは、横にスワイプすると隣のタブに移る。端から始まる動き（端末の「戻る」）と、拡大中や文字の選択中は何もしない */
+let sw0=null;app.addEventListener('touchstart',e=>{const t=e.touches[0],w=innerWidth;sw0=e.touches.length===1&&app.querySelector('.rt [aria-current]')&&t.clientX>24&&t.clientX<w-24&&!((window.visualViewport?.scale||1)>1.05)&&!e.target.closest('select,input,textarea')?{x:t.clientX,y:t.clientY,at:e.timeStamp}:null},{passive:true});
+app.addEventListener('touchcancel',()=>{sw0=null},{passive:true});
+app.addEventListener('touchend',e=>{const s=sw0;sw0=null;if(!s||e.touches.length)return;const t=e.changedTouches[0],dx=t.clientX-s.x,dy=t.clientY-s.y;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*2||e.timeStamp-s.at>800||String(getSelection()))return;
+ const l=[...app.querySelectorAll('.rt a')],to=l[l.findIndex(a=>a.hasAttribute('aria-current'))+(dx<0?1:-1)];if(to)location.hash=to.getAttribute('href')},{passive:true});
 addEventListener('hashchange',go);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(plot,120)});
 window.ATLAS={R,edges,nb,next,near,get st(){return st}};save();go();
 }

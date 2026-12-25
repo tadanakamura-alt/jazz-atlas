@@ -157,3 +157,5 @@ h1,h2,h3,.tc b,.fpc b,.ml b{line-break:strict}
 .ec{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.ec a{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;background:#efebe1;font-weight:700;font-size:15px;text-decoration:none}.ec a:hover{text-decoration:underline}.ech{margin-top:36px}
 @media(min-width:720px){.egs{grid-template-columns:repeat(2,minmax(0,1fr))}.eps{grid-template-columns:repeat(2,minmax(0,1fr))}.ep{grid-template-columns:150px minmax(0,1fr)}}
 @media(min-width:1040px){.egs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 時代と楽しむの横スワイプ中に、ブラウザの「戻る」が動かないようにする */
+html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
