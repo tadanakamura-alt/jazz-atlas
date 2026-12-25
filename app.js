@@ -137,12 +137,16 @@ spots:()=>svg('0 0 200 130',`<path d="M26 62h84c2 38-12 58-28 62H54C38 118 26 98
 const TV=window.TRIVIA||[],BS=window.BOOKS||[],DK='style="--fi:#14130f;--f:#fff"',mod=(a,n)=>((a%n)+n)%n;let tvk='',tvn=-1,bkk='',tvm=16;
 const srcs=u=>`<p class="sub">典拠：${u.map(([n,h])=>`<a href="${E(h)}" target="_blank" rel="noopener">${E(n)}</a>`).join('、')}</p>`,whos=p=>p.length?`<p class="tvp">${p.map(([i,n])=>who(n,i)).join('　')}</p>`:'';
 const today=()=>{const d=new Date();return mod(Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)*37,TV.length)};
-const tvBody=t=>`<p>${E(t.x)}</p>${whos(t.p)}${srcs(t.u)}`;
+/* 話に出てくる曲とジャケット。中身は tvlink.js（work/data/tv/build.py が作る）。l=[盤の番号,盤名,年,[[人の番号,名前]],曲,ひとこと,Qobuzの盤] */
+const tvMus=t=>{const l=(window.TLINK||{})[t.t];return l?`<div class="tvm"><p class="tkd">この話の音楽</p>${l.map(([i,a,y,c,s,n,q])=>{const by=c[0][1],u=aq(i,q),b=u?'':qby(c),w=s||a;return`<div class="tvs"><a href="#r-${i}" tabindex="-1" aria-hidden="true">${cov({mb:i,by,t:a})}</a><div><h4>${s?`「${E(s)}」`:`<a href="#r-${i}">『${E(a)}』</a>`}</h4><p class="sub">${E(by)}${s?`<br><a href="#r-${i}">『${E(a)}』</a>`:''}　${y}年${n?`<br>${E(n)}`:''}</p>${b?b.replace('class="btn"','class="btn alt"'):`<a class="btn alt" ${u?qAlbum(u):qFind(by,w)}>${u?'Qobuzで聴く':'Qobuzで探す'}</a>`}<p class="tvo"><a ${olink('https://music.youtube.com/search?q='+qurl(by,w),'com.google.android.apps.youtube.music')}>YouTube</a><a ${olink('https://music.amazon.co.jp/search/'+qurl(by,w),'com.amazon.mp3')}>Amazon</a></p></div></div>`}).join('')}</div>`:''};
+const tvBody=t=>`<p>${E(t.x)}</p>${tvMus(t)}${whos(t.p)}${srcs(t.u)}`;
 const tPic=(t,eager)=>{const m=TI[t.t];return m?`<span class="duo"><img src="img/${m[0]}" alt="" width="400" height="440" ${eager?'':'loading="lazy"'} decoding="async" onerror="this.remove()"></span>`:`<span class="cut">${ART[hs(t.t)%6]()}</span>`};
 const tCred=t=>{const m=TI[t.t];return m?`<p class="sub crd">写真：${E(m[1])}。<a href="${E(m[4])}" target="_blank" rel="noopener">${E(m[2])}（${E(m[3])}）</a></p>`:''};
 const tvBox=h=>{const i=tvn<0?today():tvn,t=TV[i];return t?`<div class="tvh field c${i%6}" id="tvb"${h?' data-h':''}><div class="tvi">${tPic(t,1)}</div><div class="tvx"><p class="tkd">${tvn<0?'今日の豆知識':E(t.k)}</p><h3>${E(t.t)}</h3>${tvBody(t)}${tCred(t)}<div class="acts"><button class="btn" data-tv>別の話を読む</button>${h?`<a class="btn alt" href="#read">一覧を見る</a>`:''}</div></div></div>`:''};
-const tvCard=t=>{const i=TV.indexOf(t);return`<details class="tc field c${i%6}"><summary><b>${E(t.t)}</b>${tPic(t)}</summary><div class="tcb">${tvBody(t)}${tCred(t)}</div></details>`};
-const tvL=()=>TV.filter(t=>!tvk||t.k===tvk),tvMore=()=>{const n=tvL().length-tvm;return n>0?`<p class="mor"><button class="btn" ${DK} data-tvmore>続きを表示（残り${n}話）</button></p>`:''};
+const tvCard=t=>{const i=TV.indexOf(t);return`<details class="tc field c${i%6}" data-i="${i}"><summary><b>${E(t.t)}</b>${tPic(t)}</summary><div class="tcb">${tvBody(t)}${tCred(t)}</div></details>`};
+/* 並びは開くたびに変える。話からアルバムや人のページへ行って戻ったときだけ、同じ並びのまま元の話を開く（go で tvO を消すと次に混ぜ直す） */
+let tvO=null,tvB=-1;const tvMix=()=>{if(tvO)return;const a=TV.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}tvn=a[0];tvO=[...a.slice(1),a[0]].map(i=>TV[i]);tvm=16};
+const tvL=()=>(tvO||TV).filter(t=>!tvk||t.k===tvk),tvMore=()=>{const n=tvL().length-tvm;return n>0?`<p class="mor"><button class="btn" ${DK} data-tvmore>続きを表示（残り${n}話）</button></p>`:''};
 const bState=b=>`<div class="bst" role="group" aria-label="${E(b.t)}の印">${[['want','読みたい'],['done','読んだ']].map(([k,l])=>`<button data-bm="${k}" data-b="${b.id}" aria-pressed="${st.bk[b.id]===k}">${l}</button>`).join('')}</div>`;
 const bCov=b=>{const c=(window.COVERS||{})[b.id],t=`<b>${E(b.t.split(/　| 特集/)[0])}</b>`,n=mod(BK_.indexOf(b.k),8);if(!c){const l=(window.COVLINK||{})[b.id];return`<div><div class="bcv" data-c="${n}" aria-hidden="true">${t}</div>${l?`<p class="bcn"><a href="${E(l[1])}" target="_blank" rel="noopener">表紙を見る<br>（${E(l[0])}）</a></p>`:''}</div>`}
  return`<div><a class="bcv has" data-c="${n}" style="aspect-ratio:128/${c[1]}" href="https://books.google.com/books?id=${c[0]}" target="_blank" rel="noopener" aria-label="${E(b.t)}をGoogleブックスで見る">${t}<img src="https://books.google.com/books/content?id=${c[0]}&amp;printsec=frontcover&amp;img=1&amp;zoom=1" alt="" loading="lazy" decoding="async" onerror="this.remove()"></a>${c[2]?`<p class="bcn">画像は${E(c[2])}</p>`:''}</div>`};
@@ -154,7 +158,7 @@ const rTabs=k=>`<section class="band field rh c${RH[k][4]}"><div class="in"><nav
 const chip=(a,l,cur)=>`<div class="tabs ct sm" role="group" aria-label="種類">${l.map(([k,t])=>`<button data-${a}="${E(k)}" aria-pressed="${k===cur}">${E(t)}</button>`).join('')}</div>`;
 /* 豆知識のカードは1枚ずつ開く */
 document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches?.('.tc')||!d.open)return;document.querySelectorAll('.tc[open]').forEach(x=>{if(x!==d)x.open=false});d.scrollIntoView({block:'start'})},true);
-const read=()=>`${rTabs(0)}${tvBox()}<h2 class="rh2">すべての豆知識</h2><p class="sub">カードを押すと、続きを読めます。</p>${chip('tvk',[['','すべて'],...[...new Set(TV.map(t=>t.k))].map(k=>[k,k])],tvk)}<div class="tcs">${tvL().slice(0,tvm).map(tvCard).join('')}</div>${tvMore()}</div></section>`;
+const read=()=>(tvMix(),`${rTabs(0)}${tvBox()}<h2 class="rh2">すべての豆知識</h2><p class="sub">カードを押すと、続きを読めます。</p>${chip('tvk',[['','すべて'],...[...new Set(TV.map(t=>t.k))].map(k=>[k,k])],tvk)}<div class="tcs">${tvL().slice(0,tvm).map(tvCard).join('')}</div>${tvMore()}</div></section>`);
 let fmk='',lvk='',shk='',pf=(()=>{try{return localStorage.getItem('jazz-atlas-pref')||''}catch{return''}})();
 const ext=(h,t)=>`<a href="${E(h)}" target="_blank" rel="noopener">${E(t)}</a>`,gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const fPic=([,t],s=250)=>{const m=FI[t],i=hs(t)%6;return`<div class="fpw"><div class="fpc field c${i}" style="aspect-ratio:${m?m[2]+'/'+m[3]:'3/4'}"><b>${E(t)}</b>${ART[hs(t+'a')%6]()}${m?`<img src="${m[0][0]==='*'?`https://coverartarchive.org/release-group/${m[0].slice(1)}/front-${s}`:m[0]}" alt="${E(t)}の${E(m[1])}" ${s>250?'':'loading="lazy"'} decoding="async" onerror="ie(this)">`:''}</div>${m?`<p class="bcn">${m[4]?`<a href="${E(m[4])}" target="_blank" rel="noopener">${E(m[1])}${m[5]?`<br>${E(m[5])}`:''}</a>`:E(m[1])}</p>`:''}</div>`};
@@ -389,6 +393,7 @@ function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let
 const FOOT='<footer class="foot">JAZZ ATLAS（仮称）の試作版です。<a href="#about">情報の出どころ</a></footer>';
 const UU=/^[0-9a-f]{8}-[0-9a-f-]{27}$/;
 function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');let id=rest.join('-'),t='JAZZ ATLAS 試作';turn++;redraw=again=wkk=lk=null;L.drop();scrollTo(0,0);
+ if(!['p','r','read'].includes(k)){tvO=null;tvB=tvn=-1}
  if(k!=='p'&&k!=='r'){st.trail=[];st.why={};jump=null;save()}
  if(k==='r'&&recOf[id])id=recOf[id];
  if(k==='r'&&UU.test(id)){curAl=[];wload('album',id);live('album',id,album,d=>{curAl=d.c;for(const [i] of d.c)if(!qid(i)&&!qaOf[i])L.peek('p-'+i).then(p=>{if(p?.qa){qaOf[i]=p.qa;redraw?.()}});const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`;if(wkk&&!wkk.name){wkk.name=by+' '+d.t;wput()}});nav(k,t);return}
@@ -398,7 +403,7 @@ function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');le
  else if(k==='t'&&id==='mine'){app.innerHTML=mine();t='あなた専用の特集';mineLoad()}
  else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=feat(f);t=f.t}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
- else if(k==='read'){tvn=-1;app.innerHTML=read();t='豆知識'}
+ else if(k==='read'){app.innerHTML=read();t='豆知識';const d=tvB>=0&&document.querySelector(`.tc[data-i="${tvB}"]`);tvB=-1;if(d)d.open=true}
  else if(k==='books'){if(id)bkk='';app.innerHTML=books();t='本棚'}
  else if(k==='films'){app.innerHTML=films();t='ジャズの映画'}else if(k==='spots'||k==='shops'){app.innerHTML=places(k==='shops');t=k==='shops'?'レコード店':'ジャズが聴ける店'}
  else if(k==='wall'){const g=ER.find(x=>x.id===id);t=g?(g.k==='x'?'JAZZ×':'')+g.t:id==='year'?'年代順':id==='mix'?'JAZZ×○○':id==='label'?'ジャズのレーベル':'ジャズの種類';app.innerHTML=g?eOne(g):id==='year'?wYear():id==='mix'?wMix():id==='label'?wLab():wall()}else if(k==='tours')app.innerHTML=tours();else if(k==='cut'){app.innerHTML=cut();plot();cutFill()}else if(k==='about')app.innerHTML=about();else{tvn=-1;app.innerHTML=home();recLoad()}
@@ -408,7 +413,7 @@ function nav(k,t){document.title=t;document.querySelectorAll('#top nav a').forEa
 let ty;app.addEventListener('input',e=>{if(e.target.id!=='fq')return;const v=e.target.value.trim(),me=++turn,alive=()=>me===turn,put=(o,er)=>{if(alive()&&$('#fr'))$('#fr').innerHTML=hits(v,o,er)};clearTimeout(ty);put();if(v.length>1)ty=setTimeout(()=>L.search(v,alive,put).catch(x=>{if(!(x instanceof L.Gone))put({a:[]},FAIL)}),600)});
 /* アプリへ移る前に確実に終わるよう、同期のコピーを使う */
 const copy=t=>{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok};
-app.addEventListener('click',e=>{const tb=e.target.closest('[data-tr]');if(tb&&wkk){delete wkk.ja[tb.dataset.tr];wtr(tb.dataset.tr,1);wput();return}const pl2=e.target.closest('a[href^="#p-"]');if(pl2&&!pl2.closest('.trail')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)jump={from:location.hash.slice(1)||'home',to:pl2.getAttribute('href').slice(1),role:pl2.closest('.ppl li')?.querySelector('small')?.textContent.replace(/　（.*$/,'')||'',c:curAl,tr:[...st.trail]};
+app.addEventListener('click',e=>{const tl=e.target.closest('.tc a[href^="#"]');if(tl)tvB=+tl.closest('.tc').dataset.i;const tb=e.target.closest('[data-tr]');if(tb&&wkk){delete wkk.ja[tb.dataset.tr];wtr(tb.dataset.tr,1);wput();return}const pl2=e.target.closest('a[href^="#p-"]');if(pl2&&!pl2.closest('.trail')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)jump={from:location.hash.slice(1)||'home',to:pl2.getAttribute('href').slice(1),role:pl2.closest('.ppl li')?.querySelector('small')?.textContent.replace(/　（.*$/,'')||'',c:curAl,tr:[...st.trail]};
  const l=e.target.closest('a[data-copy]');if(l)copy(l.dataset.copy);const b=e.target.closest('button');if(!b)return;
  if(b.id==='open'){const a=$('#ans'),o=a.hidden;a.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'答えを閉じる':'答えを見る'}
  else if('retry' in b.dataset){const f=$('#fq');f?f.dispatchEvent(new Event('input',{bubbles:true})):go()}
@@ -452,7 +457,7 @@ navigator.storage?.persist?.().catch(()=>{});
 if('serviceWorker'in navigator&&(location.hostname!=='localhost'||/[?&]sw/.test(location.search)))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 /* 時代と楽しむは、横にスワイプすると隣のタブに移る。端から始まる動き（端末の「戻る」）と、拡大中や文字の選択中は何もしない。
    指の動きに合わせて左端を軸に紙をめくる。次へは今のページが起き上がって下から次が見え、前へは前のページがかぶさる。動きを減らす設定では、めくらずに切り替える。見本は最初の画面に入る分だけ作る */
-const TP={wall,'wall-year':wYear,'wall-mix':wMix,'wall-label':wLab,read:()=>{tvn=-1;return read()},books,films,spots:()=>places(false),shops:()=>places(true)};
+const TP={wall,'wall-year':wYear,'wall-mix':wMix,'wall-label':wLab,read,books,films,spots:()=>places(false),shops:()=>places(true)};
 let sw0=null,pg=null;
 const swTo=d=>{const l=[...app.querySelectorAll('.rt a')];return l[l.findIndex(a=>a.hasAttribute('aria-current'))+d]?.getAttribute('href').slice(1)};
 const pgSet=v=>{const g=pg;g.v=v;const a=90*Math.min(1,g.d>0?v:1-v)**(g.d>0?.7:1/.7);g.leaf.style.transform=`perspective(${innerWidth*5}px) rotateY(${-a}deg)`;g.leaf.style.visibility=a>89.5?'hidden':'';g.sh.style.opacity=.32*(1-v)};

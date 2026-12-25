@@ -300,6 +300,12 @@ window.QOBUZ={
 'c4cdf239-e646-4339-b064-7a94f5af6583':204460, // Brian Jackson
 '286ec4c2-b5ca-4f85-b331-280a6d73dd14':38684, // João Gilberto
 'ed801bdd-f057-41c0-94fb-76cb5676cd59':16541, // Oscar Peterson
+'a85b66d2-34df-4d5a-8c0d-d585b8a14ce1':35583, // Kenny Burrell
+'f9625cf4-1436-4f2c-bd5e-743eba86808c':35013, // Johnny Griffin
+'744b52c8-509b-4451-abfd-a17d18d4bd1d':56588, // Vince Guaraldi Trio
+'75bd5186-9d89-4da9-95de-fce055c28895':187721, // Erroll Garner
+'bc090b7f-3a8c-432e-aecc-c34b4997bcba':557078, // Clifford Brown & Max Roach
+'b370defd-86cc-42f3-85b4-7c2a8305c04a':41543, // Us3
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
@@ -437,4 +443,35 @@ window.QALBUM={
 'abac8d3d-f25a-386f-a819-5063c8df56a4':'xrf47ee30yy4b', // Bright Size Life
 'd1ec0d5f-6a56-4dc6-8d7d-fdedc9bf218e':'v3vptqgw38jub', // We Out Here
 'c34fb98e-ddf6-4f91-8a96-cd3b478b0d49':'ro7bm8jf92bna', // Starting Today
+'2af3c85d-f3e7-4cbb-a480-583aa241d78b':'0724385718458', // Blue Lights, Volume 1
+'c76507a1-6c60-31a6-b929-2f281a688547':'do25iv453fxia', // Kenny Burrell
+'ead21b33-dc38-32da-95ba-99dc5247189a':'0060253780988', // What a Wonderful World
+'2fd0a042-8c07-3c57-9189-d158e0c1cde1':'wg1hlqh942cyc', // COWBOY BEBOP
+'8ed94489-830c-3a86-9772-f9a84354ff43':'0077778088356', // Hand on the Torch
+'b481d115-5b42-316b-a525-c669c762c73b':'0060253782158', // Takin' Off
+'b6e1a652-1378-4e67-9104-04e458e7d2a4':'fxpp53abogg2a', // Ella in Berlin: Mack the Knife
+'7cca3eb7-a3ff-3f37-a5c7-674e69c48fb3':'0073145580772', // Contrasts
+'72641bf6-4da9-3cbc-8a11-2e4f03b571ec':'0886445315936', // Concert by the Sea
+'c5bfc8df-ca3a-3cd1-a8b7-b453e023a84c':'po8isu85cyvoc', // Ascenseur pour l'échafaud
+'77cf47ba-58cd-3f3d-a5f9-79bf89860421':'0060249801092', // A Love Supreme
+'2d7b07d9-9cf4-4ef1-8033-668bd98e9da1':'uxnt4u52ggcnb', // Both Directions at Once: The Lost Album
+'392e7fcf-5ae9-37f6-b8c9-57901cfbee1f':'0088807232326', // Waltz for Debby
+'8e98c716-6fb8-3dc2-aea6-2be48f804e6d':'0828765247221', // The Bridge
+'b6b1c43f-71be-4865-8472-3a55a1d9fb9b':'qkg1qe754htsc', // A Charlie Brown Christmas
+'c94229ca-d72e-3c32-b6ab-824ac68c2d4a':'op5gcv17hiuoc', // Jazz Impressions of A Boy Named Charlie Brown
+'4fa9c671-93e7-391e-aa7c-8f9df536bcf7':'z4abae2nkdi8a', // The Complete Savoy & Dial Master Takes
+'29cd2950-3d0f-3367-a2a7-25acf89ca2cf':'cqnizhlwddy1b', // Sarah Vaughan
+'80c2bb42-0c5e-35ed-8c63-392da06d5983':'0060253756705', // It Might as Well Be Swing
+'bcc4ecb8-179c-4701-ab74-fee18afc5f90':'exavuj46kssga', // BLUE GIANT
+'7bbb9f70-fdb7-32c0-871c-19cc8f2d5118':'k22b087rs1f0b', // Moondog
+'9e656f56-9d0d-34fa-82f0-b31062305588':'vy3sw5sd2kqhc', // Jazz in Silhouette
+'d9d8f602-a04f-487d-b3b7-c4d0954ad3f2':'0090266851522', // Body and Soul
+'8743886f-f38c-3441-8694-030dae089cbf':'y0boq448fk8la', // Ellington Uptown
+'dc3d3207-9505-45ba-bd06-879806c6e0fd':'0088807230678', // Portrait in Jazz
+'c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea':'0060253764850', // Maiden Voyage
+'ecdf91a1-9e2a-44db-83f2-7f6c9ff82c10':'jdj956ycsjsrc', // Study in Brown
+'5764047c-3c79-3c13-8067-e94aca768834':'e2ntip3h5ekcc', // Duet
+'f9afcb1d-6674-353e-8a8a-0dbff1054ed7':'0088807233722', // Jazz at Massey Hall
+'6d9fa1f7-59c7-3ced-b2b6-a581f75696ed':'0060254741616', // The Sermon!
+'0656829d-fa20-4c64-870f-a3bfbc3d11ed':'xy0sefue0u1xc', // THE BEST COMPILATION of LUPIN THE THIRD『LUPIN! LUPIN!! LUPINISSIMO!!!』
 };
