@@ -579,4 +579,25 @@ window.QALBUM={
 '95a6a9de-094e-3234-bca2-b7a6918b1d95':'gzd2qzzlasklc', // Porgy & Bess（The Complete Ella and Louis on Verve）
 'a119e23e-6007-3c8a-82f6-1654a0cacecd':'iz3q10mxcelmc', // My Name Is Albert Ayler
 '02de8887-e93b-3ea6-8b6d-de072a159bba':'0074646578421', // Cheap Thrills
+'249a47f5-45ec-3789-afae-bf06cddfa20a':'0884977753288', // Time Further Out
+'8e921fc1-a775-3875-9f0e-55260c5f835e':'0081227520861', // Free Jazz
+'7578abc5-2d7e-32fb-8a2c-681a8ffe5c9a':'0002521891792', // Falling in Love with Jazz
+'f17eb6cd-d1ef-3e2f-94a9-06e286368245':'dhovftlruitga', // Out There
+'63386a0e-6cf2-37a3-90e7-9dc84245e49e':'0724385718458', // Blue Lights 2（1と2をまとめた盤）
+'105ad848-00d2-39c4-8f0f-5a1b426358cd':'0074646513521', // Live-Evil
+'d8ced714-bc46-3657-9076-8577c9d50231':'0074646398029', // On the Corner
+'7b44726d-0077-39c0-8525-129e59c8e496':'evujmarwib7gb', // Big Fun
+'6356c6a7-99c5-345d-9758-f1194c61de23':'0074644679922', // Agharta
+'77fe6224-38dc-383d-ad5f-297ddaa14085':'0888880098863', // Star People
+'fffbcf97-843e-3481-9b3c-bcd93bed1a44':'0603497936106', // Amandla
+'44a7c417-f4ce-31d3-9e81-2f370126526f':'0603497942510', // Tutu
+'125b9edd-2754-3a86-ac27-9633146d82e9':'0724349900851', // Hub-Tones
+'ba746b8f-b790-32cd-8082-966bf36a8637':'0060253764840', // Unity
+'64a01eb3-4ec4-3329-a065-88c562028c00':'jj6xk81lekvkc', // 80/81
+'7260d883-056f-34e9-ba51-6c1da663d64b':'0060254729965', // Facing You
+'a77f219c-d342-4ae3-bdab-352751f19ba7':'0074646526521', // The Jazz Messengers
+'c9a599ba-766a-3198-8191-02d9f0862bf4':'ljjwnn7g91sca', // A Day in the Life
+'5b83a45b-3bcd-35e2-a462-fc98260df180':'0886443373259', // Underground
+'1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10':'0002521860842', // Monk’s Music
+'32a4aa6d-9e48-32ce-8cf9-deea48888023':'0060253744637', // Our Man in Paris
 };
