@@ -517,4 +517,66 @@ window.QALBUM={
 'c988cbde-e735-3bdb-a7e4-d418b60c4491':'0060253744478', // Happenings
 '78b00b36-8cb8-3ae5-86f9-04ed4bae3029':'0888880074003', // The Complete Hot Five & Hot Seven Recordings
 '046d718c-adde-3b40-b87d-8e7bf58d8b16':'0886445007398', // The Pink Panther
+'6905ece1-5d88-315b-9184-689fab9c4328':'0004228471352', // Tribute
+'4455c04d-9368-4dc5-b35d-6ff8c407921f':'0603497894864', // First Take
+'24bc8371-e3b6-42a5-923f-dbfa62ded181':'hqswk3sspri1a', // Vanished Gardens
+'7359fcf1-60cd-406c-a3e9-88c5f1629f46':'skjfzdqx9ffec', // Great Jazz Standards
+'3cdb714e-a620-362b-91d9-3fb33a91e63d':'0004228430282', // Sun Bear Concerts
+'ec33b3fb-1d60-3c15-8990-7aa49e0844f0':'0060253742082', // Ballads
+'dcb10e95-ce52-3b1d-9ad6-6189150ef8c0':'0060254706458', // A Night at Birdland, Volume 1
+'c4d4589f-c6d0-31d1-a9cd-38e31e7cfa70':'0081227535766', // Pithecanthropus Erectus
+'89896a3e-e309-3ed3-a1a9-36be29ae76b0':'5099708520328', // Milestones
+'c6079d41-b3cb-46ea-8d8d-22174773064a':'0060254729235', // The Scene Changes: The Amazing Bud Powell, Volume 5
+'34887975-3564-3094-831f-2476fe3b64e9':'0724353213657', // The Amazing Bud Powell
+'6be80fcf-438f-3d0a-b0e3-4834697f28e4':'0088807235192', // Groovy
+'a4361145-567d-4154-947a-58cdf31a529e':'bawn6yc5q2lqb', // Overseas
+'5fd8134c-ff96-3f48-a0a7-952a1e00e78e':'0724349900257', // Song for My Father
+'1f9c2a56-fdb7-38f1-95e2-ea4e7d946de8':'r9zuaoxlporpb', // Smokin’ at the Half Note
+'6a8ec885-544e-3b31-859a-a73289a01421':'maw7ul1wqbpoa', // Ella and Louis
+'35cb5391-a144-31e9-853b-4728b9b2a511':'gn5rc0sl9beya', // A Night at the Village Vanguard
+'cf7bc239-a3ba-3d87-80e5-261f750cb560':'0886445099942', // Lady in Satin
+'d986aa1d-42d2-308a-a54b-d0339339ae01':'5099706514329', // The Famous 1938 Carnegie Hall Jazz Concert
+'bc6c2573-bc7d-346a-8880-0e34b8fb7e50':'0060253764848', // Out to Lunch!
+'22f978cb-26e6-3757-a13a-347970574eec':'yh28to3cdg6ac', // Karma
+'3f37ff43-48f3-3032-ad5f-d7ed57841cf7':'q6tp03zz0ysja', // Now He Sings, Now He Sobs
+'fe41f8dc-9908-44ab-9574-298ae04761b6':'uv99ujk469xvb', // Left Alone
+'8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2':'scy53h0llsm0a', // The Blues and the Abstract Truth
+'2e298054-4642-3756-bc43-7ecac41da8e7':'z2acbcr23ie8b', // Blues-ette
+'a3e83453-d0ba-3cc9-8f9f-54a33a60a299':'5099750602522', // Concierto
+'a62849c1-252f-4044-a6f8-3b72aa3057ee':'vzdfowz2uikcc', // Charlie Parker With Strings
+'d3af9d64-afb5-481a-8e74-5c63a323f62c':'bgpuauc6ws21b', // South of the Border
+'a2e3e21d-4d3e-49fa-8911-209f57bba1f2':'rhgha7gx1fbqa', // The Magnificent Charlie Parker
+'069a4693-1752-36da-9707-d98b47a57146':'ne3xqww8gi33a', // Bird and Diz
+'2ccb004f-be72-3f89-aa04-be38e9d92906':'0073145575492', // West Coast Jazz
+'6219caca-b0b9-3875-84c8-dea6945e33a7':'3700551713820', // Stan Getz at The Shrine
+'ae171925-e3d4-3dac-9aba-52c25fd5ab45':'r7iltcikxdp8b', // Lester Young Trio
+'2e1af5ad-578d-3d2d-84bb-fb0790d74afd':'tqf2yrftpst8a', // Lester Young with The Oscar Peterson Trio
+'974075ce-a8f5-4085-8d2c-eb6d421baf34':'ficcmqyac8vjb', // Piano Interpretations by Bud Powell
+'7ee04535-e7db-4f33-aedc-1c5929ac7682':'eb1ly1gr3qzrb', // Toshiko’s Piano
+'440a18e0-e247-4291-802e-b1959a6bd563':'jaa6h6q5tbnqc', // The Tal Farlow Album
+'903d2146-9b9e-40d0-b771-d147bc0e20bf':'rciekf0l9vznc', // Billie Holiday Sings（曲を足した Solitude）
+'7226ee5a-1215-4aff-9622-c2ca6bd86d33':'yfugqf9ojan3a', // An Evening With Billie Holiday
+'df526db2-6620-3ce7-aeb6-a64d9f0a199d':'0004228414332', // Buddy and Sweets
+'390d253f-c50b-3674-8a0f-335a6b0dbeda':'sg6cacqq9hwob', // The Astaire Story
+'c9e02421-4053-3517-a201-d759f669fe8d':'0004228350082', // Still Live
+'aca2c479-87b3-440f-ac48-585fc90c525e':'0884977699128', // She Was Too Good To Me
+'2ee51380-5d63-36f0-82ac-e5455ad78bd7':'0002521801372', // Crazy and Mixed Up
+'f2427193-b934-38e4-9dda-a04046632950':'0074644046120', // Marsalis Standard Time, Vol. 1
+'5b1cdf6e-df3c-407a-9d20-06ffc67b0866':'ikc2imbs53cia', // Yves Montand chante Jacques Prévert
+'0fb1d5ff-bfdd-3098-ae3d-3235634d9557':'umh09xoig428b', // Live at Blues Alley
+'fa195b2f-6fe8-3b55-81a3-92ff7ad753af':'0077779548156', // The Best of the Gerry Mulligan Quartet With Chet Baker
+'2bd54233-55d8-312c-98c1-09a794c6a6f1':'0060254719693', // Songs for Young Lovers
+'3750e756-fcaa-38d7-9b43-bbea69fdadaa':'z5l0i6gqxabja', // Ella Fitzgerald Sings the Rodgers and Hart Song Book
+'6482fdfd-5db6-3fd4-9db3-f0efbf169ced':'0088807239039', // Cookin’ With the Miles Davis Quintet
+'21681a16-6223-3176-b571-094e47170ce4':'0827969359327', // My Funny Valentine: Miles Davis in Concert
+'4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c':'0060253764795', // Genius of Modern Music, Volume 1
+'07dfbfba-dc70-4e4b-9791-9eaf61a0aaba':'zmtamypiaoojb', // Thelonious Himself
+'89db6d14-c815-3521-ab86-47ed49777e54':'0088807237336', // The Wes Montgomery Trio
+'957ecf93-f184-3378-959b-c19cc8f947ec':'ndvcf1gf3pthb', // Clap Hands, Here Comes Charlie!
+'8bfbf392-a966-3db4-845c-63c6e6acdc98':'0886444331401', // Round Midnight
+'dc4436dd-53d9-3721-ab47-444405978f33':'5099996519356', // The Best of Sidney Bechet（1939年の録音が入った Triple Best Of）
+'70f3e516-4e76-3dc5-a261-e6c5cd6d71a1':'0886446473086', // Porgy and Bess (Miles Davis)
+'95a6a9de-094e-3234-bca2-b7a6918b1d95':'gzd2qzzlasklc', // Porgy & Bess（The Complete Ella and Louis on Verve）
+'a119e23e-6007-3c8a-82f6-1654a0cacecd':'iz3q10mxcelmc', // My Name Is Albert Ayler
+'02de8887-e93b-3ea6-8b6d-de072a159bba':'0074646578421', // Cheap Thrills
 };

@@ -211,5 +211,480 @@
   "id": "sevensteps",
   "title": "Seven Steps to Heaven",
   "artist": "Miles Davis"
+ },
+ {
+  "id": "waltz",
+  "title": "Waltz for Debby",
+  "artist": "Bill Evans Trio",
+  "wp": "Waltz for Debby (1962 album)",
+  "rgid": "392e7fcf-5ae9-37f6-b8c9-57901cfbee1f"
+ },
+ {
+  "id": "portrait",
+  "title": "Portrait in Jazz",
+  "artist": "Bill Evans Trio",
+  "wp": "Portrait in Jazz",
+  "rgid": "dc3d3207-9505-45ba-bd06-879806c6e0fd"
+ },
+ {
+  "id": "somethinelse",
+  "title": "Somethin' Else",
+  "artist": "Cannonball Adderley",
+  "wp": "Somethin' Else (Cannonball Adderley album)",
+  "rgid": "495c22f5-90b3-3e87-8be1-2c55aef3ed82"
+ },
+ {
+  "id": "coolstruttin",
+  "title": "Cool Struttin'",
+  "artist": "Sonny Clark",
+  "wp": "Cool Struttin'"
+ },
+ {
+  "id": "saxcolossus",
+  "title": "Saxophone Colossus",
+  "artist": "Sonny Rollins",
+  "wp": "Saxophone Colossus",
+  "rgid": "cf29d6a2-a18a-3bb6-a861-495148baee1f"
+ },
+ {
+  "id": "rollinsvanguard",
+  "title": "A Night at the Village Vanguard",
+  "artist": "Sonny Rollins",
+  "wp": "A Night at the Village Vanguard",
+  "rgid": "35cb5391-a144-31e9-853b-4728b9b2a511"
+ },
+ {
+  "id": "bluetrain",
+  "title": "Blue Train",
+  "artist": "John Coltrane",
+  "wp": "Blue Train (album)",
+  "rgid": "12349ce8-2087-3d16-93da-70cd65621774"
+ },
+ {
+  "id": "lovesupreme",
+  "title": "A Love Supreme",
+  "artist": "John Coltrane",
+  "wp": "A Love Supreme",
+  "rgid": "77cf47ba-58cd-3f3d-a5f9-79bf89860421"
+ },
+ {
+  "id": "ballads",
+  "title": "Ballads",
+  "artist": "John Coltrane Quartet",
+  "wp": "Ballads (John Coltrane album)"
+ },
+ {
+  "id": "hartman",
+  "title": "John Coltrane and Johnny Hartman",
+  "artist": "John Coltrane",
+  "wp": "John Coltrane and Johnny Hartman",
+  "rgid": "6324bb2f-8ff2-31f1-990d-cc6afc2d6614"
+ },
+ {
+  "id": "favoritethings",
+  "title": "My Favorite Things",
+  "artist": "John Coltrane",
+  "wp": "My Favorite Things (John Coltrane album)"
+ },
+ {
+  "id": "moanin",
+  "title": "Moanin'",
+  "artist": "Art Blakey",
+  "wp": "Moanin' (Art Blakey and the Jazz Messengers album)",
+  "rgid": "e809b0f3-5683-3248-b39a-e7ee8e86d2d9"
+ },
+ {
+  "id": "birdland",
+  "title": "A Night at Birdland, Volume 1",
+  "artist": "Art Blakey Quintet",
+  "wp": "A Night at Birdland Vol. 1",
+  "rgid": "dcb10e95-ce52-3b1d-9ad6-6189150ef8c0"
+ },
+ {
+  "id": "timeout",
+  "title": "Time Out",
+  "artist": "The Dave Brubeck Quartet",
+  "wp": "Time Out (Dave Brubeck album)",
+  "rgid": "035a7881-3e2c-39d2-b110-fe26a4de94e5"
+ },
+ {
+  "id": "getzgilberto",
+  "title": "Getz/Gilberto",
+  "artist": "Stan Getz",
+  "wp": "Getz/Gilberto",
+  "rgid": "b248d212-aace-3c3e-a23d-e13aaac1f87a"
+ },
+ {
+  "id": "pepper",
+  "title": "Art Pepper Meets the Rhythm Section",
+  "artist": "Art Pepper",
+  "wp": "Art Pepper Meets the Rhythm Section",
+  "rgid": "5dc7981a-c20f-361b-8365-ad677ba41b7a"
+ },
+ {
+  "id": "mingusahum",
+  "title": "Mingus Ah Um",
+  "artist": "Charles Mingus",
+  "wp": "Mingus Ah Um",
+  "rgid": "48ec720b-2fc2-35dd-8130-5b186c4abcbc"
+ },
+ {
+  "id": "blacksaint",
+  "title": "The Black Saint and the Sinner Lady",
+  "artist": "Charles Mingus",
+  "wp": "The Black Saint and the Sinner Lady",
+  "rgid": "48070ee2-1865-3b11-ba36-360b1453a37a"
+ },
+ {
+  "id": "pithecanthropus",
+  "title": "Pithecanthropus Erectus",
+  "artist": "Charles Mingus",
+  "wp": "Pithecanthropus Erectus (album)"
+ },
+ {
+  "id": "brilliant",
+  "title": "Brilliant Corners",
+  "artist": "Thelonious Monk",
+  "wp": "Brilliant Corners",
+  "rgid": "764d0d9e-68b1-39fe-b1d1-eda104926777"
+ },
+ {
+  "id": "birthcool",
+  "title": "Birth of the Cool",
+  "artist": "Miles Davis",
+  "wp": "Birth of the Cool",
+  "rgid": "903d5fe8-ab43-33b2-9411-6738af50de19"
+ },
+ {
+  "id": "roundmidnight",
+  "title": "'Round About Midnight",
+  "artist": "Miles Davis",
+  "wp": "'Round About Midnight"
+ },
+ {
+  "id": "relaxin",
+  "title": "Relaxin' With the Miles Davis Quintet",
+  "artist": "Miles Davis",
+  "wp": "Relaxin' with the Miles Davis Quintet"
+ },
+ {
+  "id": "milestones",
+  "title": "Milestones",
+  "artist": "Miles Davis",
+  "wp": "Milestones (Miles Davis album)"
+ },
+ {
+  "id": "sketches",
+  "title": "Sketches of Spain",
+  "artist": "Miles Davis",
+  "wp": "Sketches of Spain",
+  "rgid": "966fede2-31b2-3b6a-ab50-4a650d3bb97d"
+ },
+ {
+  "id": "bitchesbrew",
+  "title": "Bitches Brew",
+  "artist": "Miles Davis",
+  "wp": "Bitches Brew",
+  "rgid": "a9e30282-5b37-3f92-b897-b9659a1a312b"
+ },
+ {
+  "id": "silentway",
+  "title": "In a Silent Way",
+  "artist": "Miles Davis",
+  "wp": "In a Silent Way",
+  "rgid": "7d0a9612-7636-34fe-84d9-445c8df9c0f3"
+ },
+ {
+  "id": "studybrown",
+  "title": "Study in Brown",
+  "artist": "Clifford Brown",
+  "wp": "Study in Brown",
+  "rgid": "ecdf91a1-9e2a-44db-83f2-7f6c9ff82c10"
+ },
+ {
+  "id": "helenmerrill",
+  "title": "Helen Merrill",
+  "artist": "Helen Merrill",
+  "wp": "Helen Merrill (album)"
+ },
+ {
+  "id": "masseyhall",
+  "title": "Jazz at Massey Hall",
+  "artist": "The Quintet",
+  "wp": "Jazz at Massey Hall",
+  "rgid": "f9afcb1d-6674-353e-8a8a-0dbff1054ed7"
+ },
+ {
+  "id": "scenechanges",
+  "title": "The Scene Changes",
+  "artist": "Bud Powell",
+  "wp": "The Scene Changes (Bud Powell album)"
+ },
+ {
+  "id": "amazingbud",
+  "title": "The Amazing Bud Powell",
+  "artist": "Bud Powell",
+  "wp": "The Amazing Bud Powell"
+ },
+ {
+  "id": "groovy",
+  "title": "Groovy",
+  "artist": "Red Garland",
+  "wp": "Groovy (Red Garland album)"
+ },
+ {
+  "id": "kellyblue",
+  "title": "Kelly Blue",
+  "artist": "Wynton Kelly",
+  "wp": "Kelly Blue"
+ },
+ {
+  "id": "overseas",
+  "title": "Overseas",
+  "artist": "Tommy Flanagan",
+  "wp": "Overseas (album)"
+ },
+ {
+  "id": "getrequests",
+  "title": "We Get Requests",
+  "artist": "Oscar Peterson",
+  "wp": "We Get Requests"
+ },
+ {
+  "id": "songfather",
+  "title": "Song for My Father",
+  "artist": "Horace Silver",
+  "wp": "Song for My Father (album)"
+ },
+ {
+  "id": "concertsea",
+  "title": "Concert by the Sea",
+  "artist": "Erroll Garner",
+  "wp": "Concert by the Sea",
+  "rgid": "72641bf6-4da9-3cbc-8a11-2e4f03b571ec"
+ },
+ {
+  "id": "wesguitar",
+  "title": "The Incredible Jazz Guitar of Wes Montgomery",
+  "artist": "Wes Montgomery",
+  "wp": "The Incredible Jazz Guitar of Wes Montgomery",
+  "rgid": "ba93a16f-97a6-3167-ba35-ddfccc75ceb7"
+ },
+ {
+  "id": "halfnote",
+  "title": "Smokin' at the Half Note",
+  "artist": "Wes Montgomery",
+  "wp": "Smokin' at the Half Note"
+ },
+ {
+  "id": "midnightblue",
+  "title": "Midnight Blue",
+  "artist": "Kenny Burrell",
+  "wp": "Midnight Blue (Kenny Burrell album)"
+ },
+ {
+  "id": "chetsings",
+  "title": "Chet Baker Sings",
+  "artist": "Chet Baker",
+  "wp": "Chet Baker Sings",
+  "rgid": "a0aabd83-2341-335d-a0d6-e0ea609b0b3f"
+ },
+ {
+  "id": "ellalouis",
+  "title": "Ella and Louis",
+  "artist": "Ella Fitzgerald",
+  "wp": "Ella and Louis",
+  "rgid": "6a8ec885-544e-3b31-859a-a73289a01421"
+ },
+ {
+  "id": "ellaberlin",
+  "title": "Ella in Berlin: Mack the Knife",
+  "artist": "Ella Fitzgerald",
+  "wp": "Ella in Berlin: Mack the Knife",
+  "rgid": "b6e1a652-1378-4e67-9104-04e458e7d2a4"
+ },
+ {
+  "id": "vaughanbrown",
+  "title": "Sarah Vaughan",
+  "artist": "Sarah Vaughan",
+  "wp": "Sarah Vaughan with Clifford Brown",
+  "rgid": "29cd2950-3d0f-3367-a2a7-25acf89ca2cf"
+ },
+ {
+  "id": "ladysatin",
+  "title": "Lady in Satin",
+  "artist": "Billie Holiday",
+  "wp": "Lady in Satin"
+ },
+ {
+  "id": "ellingtonnewport",
+  "title": "Ellington at Newport",
+  "artist": "Duke Ellington",
+  "wp": "Ellington at Newport",
+  "rgid": "c7af2ab6-81b0-3f92-8253-9417d00f1361"
+ },
+ {
+  "id": "atomicbasie",
+  "title": "The Atomic Mr. Basie",
+  "artist": "Count Basie",
+  "wp": "The Atomic Mr. Basie"
+ },
+ {
+  "id": "goodman1938",
+  "title": "The Famous 1938 Carnegie Hall Jazz Concert",
+  "artist": "Benny Goodman",
+  "wp": "The Famous 1938 Carnegie Hall Jazz Concert"
+ },
+ {
+  "id": "hotfive",
+  "title": "The Complete Hot Five & Hot Seven Recordings",
+  "artist": "Louis Armstrong",
+  "wp": "Louis Armstrong Hot Five and Hot Seven Sessions",
+  "rgid": "78b00b36-8cb8-3ae5-86f9-04ed4bae3029"
+ },
+ {
+  "id": "sidewinder",
+  "title": "The Sidewinder",
+  "artist": "Lee Morgan",
+  "wp": "The Sidewinder",
+  "rgid": "24d2fedc-7976-3b88-bb91-b49a05f26e55"
+ },
+ {
+  "id": "speaknoevil",
+  "title": "Speak No Evil",
+  "artist": "Wayne Shorter",
+  "wp": "Speak No Evil (Wayne Shorter album)"
+ },
+ {
+  "id": "outtolunch",
+  "title": "Out to Lunch!",
+  "artist": "Eric Dolphy",
+  "wp": "Out to Lunch!"
+ },
+ {
+  "id": "pointdeparture",
+  "title": "Point of Departure",
+  "artist": "Andrew Hill",
+  "wp": "Point of Departure (Andrew Hill album)"
+ },
+ {
+  "id": "spiritualunity",
+  "title": "Spiritual Unity",
+  "artist": "Albert Ayler Trio",
+  "wp": "Spiritual Unity",
+  "rgid": "0299b455-5537-3b27-ba6e-396882bf3ef2"
+ },
+ {
+  "id": "unitstructures",
+  "title": "Unit Structures",
+  "artist": "Cecil Taylor",
+  "wp": "Unit Structures"
+ },
+ {
+  "id": "karma",
+  "title": "Karma",
+  "artist": "Pharoah Sanders",
+  "wp": "Karma (Pharoah Sanders album)"
+ },
+ {
+  "id": "returnforever",
+  "title": "Return to Forever",
+  "artist": "Chick Corea",
+  "wp": "Return to Forever (Chick Corea album)"
+ },
+ {
+  "id": "nowhesings",
+  "title": "Now He Sings, Now He Sobs",
+  "artist": "Chick Corea",
+  "wp": "Now He Sings, Now He Sobs"
+ },
+ {
+  "id": "heavyweather",
+  "title": "Heavy Weather",
+  "artist": "Weather Report",
+  "wp": "Heavy Weather (album)",
+  "rgid": "f1753c0a-50be-3591-8cbb-6848142e055f"
+ },
+ {
+  "id": "jaco",
+  "title": "Jaco Pastorius",
+  "artist": "Jaco Pastorius",
+  "wp": "Jaco Pastorius (album)",
+  "rgid": "346b2263-a899-3d3e-8b08-84efe58dfe10"
+ },
+ {
+  "id": "brightsize",
+  "title": "Bright Size Life",
+  "artist": "Pat Metheny",
+  "wp": "Bright Size Life"
+ },
+ {
+  "id": "go",
+  "title": "Go",
+  "artist": "Dexter Gordon",
+  "wp": "Go (Dexter Gordon album)"
+ },
+ {
+  "id": "soulstation",
+  "title": "Soul Station",
+  "artist": "Hank Mobley",
+  "wp": "Soul Station"
+ },
+ {
+  "id": "leftalone",
+  "title": "Left Alone",
+  "artist": "Mal Waldron",
+  "wp": "Left Alone (Mal Waldron album)"
+ },
+ {
+  "id": "nightlights",
+  "title": "Night Lights",
+  "artist": "Gerry Mulligan",
+  "wp": "Night Lights (Gerry Mulligan album)"
+ },
+ {
+  "id": "bluestruth",
+  "title": "The Blues and the Abstract Truth",
+  "artist": "Oliver Nelson",
+  "wp": "The Blues and the Abstract Truth",
+  "rgid": "8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2"
+ },
+ {
+  "id": "chickenshack",
+  "title": "Back at the Chicken Shack",
+  "artist": "Jimmy Smith",
+  "wp": "Back at the Chicken Shack",
+  "rgid": "10bb15b0-2d55-369a-90c3-a5131406ac9e"
+ },
+ {
+  "id": "bluesette",
+  "title": "Blues-ette",
+  "artist": "Curtis Fuller",
+  "wp": "Blues-ette"
+ },
+ {
+  "id": "concierto",
+  "title": "Concierto",
+  "artist": "Jim Hall",
+  "wp": "Concierto (album)"
+ },
+ {
+  "id": "breezin",
+  "title": "Breezin'",
+  "artist": "George Benson",
+  "wp": "Breezin'"
+ },
+ {
+  "id": "django",
+  "title": "Django",
+  "artist": "The Modern Jazz Quartet",
+  "wp": "Django (album)"
+ },
+ {
+  "id": "giantsteps",
+  "title": "Giant Steps",
+  "artist": "John Coltrane",
+  "wp": "Giant Steps",
+  "rgid": "2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6"
  }
 ]
