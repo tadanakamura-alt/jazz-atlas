@@ -73,9 +73,11 @@ const lead=(r,h,extra)=>`<section class="band field" style="${col(r)}"><div clas
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const wk=()=>{const d=new Date();return Math.floor((d-new Date(2026,11,21))/6048e5)};
 /* 今日の1枚。解説のある盤から、お気に入りや履歴とのつながりで日替わりで選ぶ。最近60回に出した盤と、開いたことのある盤は後回し。
-   d=日付 i=盤 k=理由の種類 log=出した順 near=お気に入りに近い人（ListenBrainz。前に調べた分を使う） */
+   past=前の日までの[日付,盤]（7日分）。d=日付 i=盤 k=理由の種類 log=出した順 near=お気に入りに近い人（ListenBrainz。前に調べた分を使う） */
+const WEEK=['easternsounds','sunrise','lowend','officium','maxbrown','exitsigns','displaced','scenery'].filter(i=>R[i]),wkId=()=>WEEK[((wk()%WEEK.length)+WEEK.length)%WEEK.length];
 const DKEY='jazz-atlas-day',DREC=ids.filter(i=>C.records[i]);let dy={log:[],near:{}};
 try{const v=JSON.parse(localStorage.getItem(DKEY));if(v&&Array.isArray(v.log)){dy=v;if(!v.near||typeof v.near!=='object')dy.near={}}}catch{}
+if(!Array.isArray(dy.past))dy.past=[];
 const dySave=()=>{try{localStorage.setItem(DKEY,JSON.stringify(dy))}catch{}};
 const dWho=id=>{const m=new Map();for(const [i,n] of R[id].c||[])if(!L.VA.has(i))m.set(i,[nm(i,n),'']);for(const p of R[id].people){const i=pid(p.n);if(i)m.set(i,[nm(i,p.n),p.role||''])}return m};
 function dWhy(id){const w=dWho(id),o={},f=st.fav.find(x=>w.has(x[0]));
@@ -87,7 +89,8 @@ function dWhy(id){const w=dWho(id),o={},f=st.fav.find(x=>w.has(x[0]));
  o.any='解説のある定番の名盤から選びました。';return o}
 const DW={fav:3,near:3,path:2.5,vis:1.5,any:1.5};
 function dPick(force){const d=ymd(new Date());if(!force&&dy.d===d&&DREC.includes(dy.i))return;
- const used=new Set(dy.log.slice(-60)),own=new Set(st.path);let l=DREC.filter(i=>!used.has(i)&&!own.has(i));if(!l.length)l=DREC.filter(i=>!used.has(i));if(!l.length)l=DREC.filter(i=>i!==dy.i);
+ if(dy.d&&dy.d!==d&&DREC.includes(dy.i))dy.past=[[dy.d,dy.i],...dy.past.filter(x=>x[0]!==dy.d)].slice(0,7);
+ const used=new Set([...dy.log.slice(-60),wkId()]),own=new Set(st.path);let l=DREC.filter(i=>!used.has(i)&&!own.has(i));if(!l.length)l=DREC.filter(i=>!used.has(i));if(!l.length)l=DREC.filter(i=>i!==dy.i);
  const g={};for(const i of l){const w=dWhy(i);for(const k in w)if(k!=='any'||Object.keys(w).length===1)(g[k]??=[]).push(i)}
  const ks=Object.keys(g);let x=Math.random()*ks.reduce((a,k)=>a+DW[k],0),k=ks.at(-1);for(const q of ks){x-=DW[q];if(x<0){k=q;break}}
  dy.i=g[k][Math.floor(Math.random()*g[k].length)];dy.k=k;dy.d=d;dy.log=[...dy.log.filter(i=>i!==dy.i),dy.i].slice(-80);dySave()}
@@ -108,8 +111,10 @@ function recBox(){if(!recBusy||!recNow?.length)recNow=st.fav.length?recList():[]
  return`<div class="in"><h2>あなたへのおすすめ</h2><p class="prose" style="margin-top:12px">${st.fav.length?'お気に入りの人に近く、まだページを開いていないアーティストです。':'お気に入りのアーティストを追加すると、近いアーティストが出てきます。'}</p>${l.length?`<div class="pc">${l.slice(0,6).map(recCard).join('')}</div>${l.length>6?`<details data-k="rec"><summary>ほかの${l.length-6}人を表示</summary><div class="pc">${l.slice(6).map(recCard).join('')}</div></details>`:''}`:''}${recBusy?`<p class="load" role="status">お気に入り${st.fav.length}人のうち、${n}人分を調べました</p>`:recErr?`<p class="load stop" role="alert">${l.length?'一部のお気に入りについて、':''}近いアーティストの情報を取得できませんでした。<button data-rec>もう一度試す</button></p>`:st.fav.length&&!l.length?'<p class="prose">新しい候補は見つかりませんでした。お気に入りを増やすと、候補も増えます。</p>':''}${st.skip.length?`<p class="sub"><button class="lnk" data-unskip>「興味がない」にした${st.skip.length}人を、もう一度候補に入れる</button></p>`:''}</div>`}
 const recPut=()=>{const x=$('#rec');if(!x)return;const o=x.querySelector('details')?.open;x.innerHTML=recBox();if(o&&x.querySelector('details'))x.querySelector('details').open=true};
 async function recLoad(){const me=turn,alive=()=>me===turn;recBusy=1;recErr=0;recPut();for(const [f] of st.fav.slice()){if(!alive())return;if(!RS[f]?.g)try{await L.similar(f,alive,d=>{RS[f]=d})}catch(e){if(e instanceof L.Gone)return;recErr=1}if(!alive())return;if(RS[f])dNear();recPut()}recBusy=0;recPut()}
+/* 今週の1枚（月曜に替わる）と、前の日までの「今日の1枚」 */
+function wBox(){const r=R[wkId()],l=dy.past.filter(x=>Array.isArray(x)&&/^\d{4}-\d\d-\d\d$/.test(x[0])&&DREC.includes(x[1]));return`<section class="band" id="wkr"><div class="in"><h2>今週の1枚</h2><p class="sub">月曜日に替わります。1週間、くり返し聴いてみてください。</p><article class="wkb"><a href="#r-${r.id}" tabindex="-1" aria-hidden="true">${cov(r)}</a><div><h3><a href="#r-${r.id}">${E(r.t)}</a></h3><p class="sub">${E(r.by)}　${r.y}年</p><p>${E(C.records[r.id].q)}</p><div class="acts">${qb(r)}</div></div></article>${l.length?`<h3 class="dph">最近の「今日の1枚」</h3><div class="row">${l.map(([d,i])=>{const[,m,n]=d.split('-');return`<a href="#r-${i}">${cov(R[i])}<span class="cap">${+m}月${+n}日<br>${E(R[i].t)}</span></a>`}).join('')}</div>`:''}</div></section>`}
 function home(){recNow=null;recBusy=0;
- return`<div id="dy">${dBox()}</div>`
+ return`<div id="dy">${dBox()}</div>`+wBox()
  +`<section class="band" id="rec">${recBox()}</section>`+rHome()
  +`<section class="band"><div class="in"><h2>お気に入りのアーティスト</h2>${doors()}<p style="margin-top:20px"><a class="btn" style="--fi:#14130f;--f:#fff" href="#find">アーティストを探して追加する</a></p></div></section>`+tours3()+eHome()}
 /* 特集。C.tours は盤を順に紹介する前からの形、FEAT は曲や人も紹介できる形 */
