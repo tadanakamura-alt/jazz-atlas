@@ -1,5 +1,9 @@
 /* MusicBrainzの人 → Qobuzのアーティスト番号。Qobuzの公開ページで名前と作品を見て確かめたものだけ（2026-12-22） */
 window.QOBUZ={
+'98aa0386-0d2c-4d3e-a90d-4efcc1fd0489':797834, // OMA
+'dbf0a5c5-3665-4495-b13b-99438a6a0900':922424, // El Michels Affair
+'6f45f514-a46b-4153-808b-731fccd3da74':3605151, // Abstract Orchestra
+'c0937ba4-6869-456b-afd0-10335ae50245':3647936, // Butcher Brown
 '1595addf-f76b-450a-a097-af852ff35f27':824289, // Nujabes
 'e3a263df-90e5-48e2-bcdf-23ae5fecbd5f':1374850, // Shing02
 'ff139930-ec21-4c01-8737-4e4c05bdd472':3632201, // Uyama Hiroto
@@ -600,4 +604,12 @@ window.QALBUM={
 '5b83a45b-3bcd-35e2-a462-fc98260df180':'0886443373259', // Underground
 '1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10':'0002521860842', // Monk’s Music
 '32a4aa6d-9e48-32ce-8cf9-deea48888023':'0060253744637', // Our Man in Paris
+'5c454b81-4459-4ecc-94f5-ae3f2439a48c':'niqxjqjhqbf5a', // Luv(sic) Hexalogy（OMA & Shing02のライブ）
+'0778c20f-62e4-4197-99d5-8be3745aef4a':'p16a9t398ppdc', // Enter the 37th Chamber
+'ac27762d-ee71-47b9-a91d-edbbe4d01aee':'t6zfx71crgygb', // Dilla
+'dc903eba-8525-41ee-8714-9b6faa2bded0':'ax30n4cxsnrpb', // Timeless: Suite for Ma Dukes
+'7bce4c0f-8925-4a7c-b620-86c7e781ff9f':'h5yat2f0mldgb', // #KingButch
+'8db4c09a-eeaf-3887-96fa-144ac1723651':'0072064247082', // Do You Want More?!!!??!
+'109bed29-720c-3a93-88ae-af83a464e5ed':'fghwjh4d48dca', // samurai champloo music record departure
+'538d9a87-fb36-3d06-a499-97594324fda9':'zsn8x11syn7xc', // 2nd Collection
 };
