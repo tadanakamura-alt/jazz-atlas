@@ -179,3 +179,4 @@ html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
 @media(max-width:719px){.jts>:nth-child(5):last-child{grid-column:1/-1}.jts>:nth-child(5):last-child .jp{aspect-ratio:3/1}}
 #dy .band{align-items:start}#dy .in.lead{padding-top:0;min-height:0}@media(min-width:720px){#dy .in.lead{align-items:start}}
 .dph{margin:34px 0 14px;font-size:19px}#wkr .wkb{margin-top:18px}
+.bkc .tvs .btn{padding-left:12px;padding-right:12px;white-space:nowrap}
