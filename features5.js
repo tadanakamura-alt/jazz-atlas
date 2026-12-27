@@ -1,5 +1,5 @@
 /* 特集の続き（生演奏）。形は features.js と同じ。加えて
-   v：聴き比べの段 [見出し, 曲名, 盤, 演奏者, {yt:動画, tx:ボタンの文字, sv:配信}]、yt：YouTubeのボタン [文字, URL]、sv：配信のリンク [名前, URL]、n0：番号を付けない
+   v：聴き比べの段 [見出し, 曲名, 盤, 演奏者, {yt:動画, tx:ボタンの文字, sv:配信, ym:YouTube Musicの番号, sq:配信で探す言葉}]、yt：YouTubeのボタン [文字, URL]、sv：配信のリンク [名前, URL]、n0：番号を付けない
    OMAの動画の番号と始まる時間は、YouTubeの公開ページの説明欄で確かめたもの（2026-12-27） */
 {const W=t=>[`Wikipedia「${t}」（英語版）`,'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'))],MB=i=>['MusicBrainz','https://musicbrainz.org/release-group/'+i],
 Y=(v,t)=>'https://www.youtube.com/watch?v='+v+(t?`&t=${t}s`:''),
@@ -12,15 +12,15 @@ FULL='NzNIkS4NDWg',MIX='f6jBSMP7uc8',
 WB=['The Word Is Bond「Nujabes – Samples」（英語）','https://www.thewordisbond.com/feature-nujabes-samples/'],MM=W('Metaphorical Music'),
 ML=['MusicBrainz（OMAとShing02のライブ盤）','https://musicbrainz.org/release-group/'+LV[0]],MN=['MusicBrainz（The Nujabes Mix）','https://musicbrainz.org/release-group/'+NM[0]],
 O='元の曲',N='Nujabes',G='OMAの生演奏',
-lv=(t,s)=>[G,t,LV,'OMA & Shing02',{yt:Y(FULL,s),sv:SL}],mx=(t,v)=>[G,t,NM,'OMA',v?{yt:Y(v),sv:SM}:{yt:Y(MIX),tx:'YouTubeで全曲の動画を見る',sv:SM}],
+lv=(t,s,ym)=>[G,t,LV,'OMA & Shing02',{yt:Y(FULL,s),ym,sq:['OMA Shing02','Luv(sic) Hexalogy'],sv:SL}],mx=(t,v)=>[G,t,NM,'OMA',{...v?{yt:Y(v),ym:v}:{yt:Y(MIX),tx:'YouTubeで全曲の動画を見る'},sq:['OMA','The Nujabes Mix'],sv:SM}],
 FS=['Flow State「OMA」（英語）','https://www.flowstate.fm/p/oma'],Q15=['15 Questions「OMA」（英語）','https://15questions.net/interview/oma-about-directions-hip-hop/page-1/'];
 
 window.FEAT.unshift(
 {id:'nujabes-live',k:'聴き比べ',c:'easternsounds',n:'9曲',t:'元の曲・Nujabes・生演奏を聴き比べる',d:'Nujabesがサンプリングした曲と、できあがった曲、それをバンドのOMAが生で演奏したもの。同じメロディーを3回楽しめます。',
 lead:'OMAは、イギリスのマンチェスターで生まれた4人組のバンドです。ヒップホップの曲を、楽器の生演奏でカバーしています。Nujabesは、ジャズやブラジル音楽の録音の一部を使って曲を作りました。それをOMAが、もう一度楽器の演奏に戻しています。上から順番に聴いてみてください。',s:[
-{h:'Shing02と一緒に演奏した曲',t:'Luv(sic) Part 3',p:[NU,S2,OM],v:[[O,'Tens (Calmaria)',['dd69030b-c883-439c-b37e-96036672604e','Nana Caymmi',1975,'Nana Caymmi'],'Nana Caymmi'],[N,'Luv(sic) Part 3','modalsoul','Nujabes feat. Shing02'],lv('Luv(sic) pt3',1423)],
+{h:'Shing02と一緒に演奏した曲',t:'Luv(sic) Part 3',p:[NU,S2,OM],v:[[O,'Tens (Calmaria)',['dd69030b-c883-439c-b37e-96036672604e','Nana Caymmi',1975,'Nana Caymmi'],'Nana Caymmi'],[N,'Luv(sic) Part 3','modalsoul','Nujabes feat. Shing02'],lv('Luv(sic) pt3',1423,'4R_vgi1oq9A')],
 b:'ブラジルの歌手の録音がもとになっています。元の曲では歌、あとの二つではShing02のラップが中心です。生演奏では、同じ人のラップが、バンドの音でどう聞こえるかに注目してみてください。',u:[WB,ML]},
-{t:'Luv(sic) Part 2',p:[NU,S2,OM],v:[[O,'Qualquer Dia',['595d0254-4a98-43a5-b823-439e3aa2a3d6','Somos todos iguais nesta noite',1977,'Ivan Lins'],'Ivan Lins'],[N,'Luv(sic) Part Two',['67fe48ed-458b-4c6f-ad13-053cfac1b0ea','Luv(sic) Part Two',2002,'Nujabes & Shing02'],'Nujabes & Shing02'],lv('Luv(sic) pt2',1031)],
+{t:'Luv(sic) Part 2',p:[NU,S2,OM],v:[[O,'Qualquer Dia',['595d0254-4a98-43a5-b823-439e3aa2a3d6','Somos todos iguais nesta noite',1977,'Ivan Lins'],'Ivan Lins'],[N,'Luv(sic) Part Two',['67fe48ed-458b-4c6f-ad13-053cfac1b0ea','Luv(sic) Part Two',2002,'Nujabes & Shing02'],'Nujabes & Shing02'],lv('Luv(sic) pt2',1031,'oqHBNB8-0mM')],
 b:'ブラジルのIvan Linsの曲が、もとになったとされています。Part 3と続けて聴くと、どちらもブラジルの曲から始まっていることがわかります。',u:[WB,ML]},
 {t:'F.I.L.O.',p:[NU,S2,OM],v:[[O,'Deixa',['12b0c0ef-cd31-4739-ba8b-2c0bb95824fc','A bossa do Toquinho',1966,'Toquinho'],'Toquinho'],[N,'F.I.L.O.','metaphorical','Nujabes feat. Shing02'],lv('F.I.L.O.',538)],
 b:'Toquinhoがギターで弾いた「Deixa」がもとです。ライブでは「Luv(sic)」が始まる直前に演奏されています。',u:[MM,ML]},
