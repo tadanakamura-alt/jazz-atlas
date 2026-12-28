@@ -52,7 +52,7 @@ Billy Eckstine|ビリー・エクスタイン|太く豊かな低音の歌手で�
 Joe Williams|ジョー・ウィリアムス|カウント・ベイシー楽団の歌手として、力強いブルースを聴かせました。|Count Basie Swings, Joe Williams Sings=1955
 Tony Bennett|トニー・ベネット|ポップスのスターで、ジャズの演奏家との共演も多く残しました。|The Tony Bennett / Bill Evans Album=1975
 Mose Allison|モーズ・アリソン|ピアノを弾きながら、皮肉のきいたブルースを軽く歌います。ロックの音楽家にも慕われました。|Back Country Suite=1957;I Don't Worry About a Thing=1962
-Lambert, Hendricks & Ross|ランバート、ヘンドリックス＆ロス|楽器のソロに歌詞をつけ、3人の声だけで楽団のように歌ったグループです。女性のアニー・ロスも加わっています。|Sing a Song of Basie=1958;The Hottest New Group in Jazz=1960
+Lambert, Hendricks & Ross|ランバート、ヘンドリックス＆ロス|楽器のソロに歌詞をつけ、3人の声だけで楽団のように歌ったグループです。女性のアニー・ロスも加わっています。|Sing a Song of Basie=1958;The Hottest New Group in Jazz=1959
 Mark Murphy|マーク・マーフィー|言葉を崩しながら自由に歌う、通好みの歌手です。|Rah!=1961;Stolen Moments=1978
 João Gilberto|ジョアン・ジルベルト|ささやくような声とギターで、ボサノヴァの形を作ったブラジルの歌手です。|Getz/Gilberto=1964;Amoroso=1977
 Al Jarreau|アル・ジャロウ|声で打楽器やベースのような音も出し、ポップスでも成功しました。|Look to the Rainbow=1977;Breakin' Away=1981
@@ -162,7 +162,7 @@ Paul Chambers|ポール・チェンバース|1950年代の名盤の多くで弾�
 Ray Brown|レイ・ブラウン|太く正確な音で、オスカー・ピーターソンのトリオを長く支えました。|Soular Energy=1985;This Is Ray Brown=1958
 Oscar Pettiford|オスカー・ペティフォード|ビバップの時代に、ベースのソロを大きく発展させました。チェロも弾きました。|The Oscar Pettiford Orchestra in Hi-Fi=1956;Another One=1955
 Scott LaFaro|スコット・ラファロ|ビル・エヴァンスのトリオで、ピアノと対等に会話するベースを弾きました。25歳で亡くなりました。|Sunday at the Village Vanguard=1961;Waltz for Debby=1962
-Ron Carter|ロン・カーター|1960年代のマイルス・デイヴィスのバンドの一人です。録音の数がとても多いことでも知られています。|Where?=1961;Spanish Blue=1974
+Ron Carter|ロン・カーター|1960年代のマイルス・デイヴィスのバンドの一人です。録音の数がとても多いことでも知られています。|Where?=1961;Spanish Blue=1975
 Charlie Haden|チャーリー・ヘイデン|飾りの少ない、深く温かい音です。オーネット・コールマンのバンドから出発しました。|Beyond the Missouri Sky=1997;Liberation Music Orchestra=1970
 Dave Holland|デイヴ・ホランド|イギリス出身です。マイルス・デイヴィスに見いだされ、すぐれたバンドを率いてきました。|Conference of the Birds=1973;Prime Directive=1999
 Niels-Henning Ørsted Pedersen|ニールス＝ヘニング・エルステッド・ペデルセン|デンマークの名手です。ギターのような速さで大きなベースを弾きました。|Duo=1973;Jaywalkin'=1975
@@ -177,7 +177,7 @@ Esperanza Spalding|エスペランサ・スポルディング|弾きながら歌
 Thundercat|サンダーキャット|6弦のエレキベースを弾き、高い声で歌います。ヒップホップやソウルとジャズをつなぐ人です。|Drunk=2017;Apocalypse=2013
 #drums|ドラム・打楽器|リズムを刻むだけでなく、ほかの演奏者に合図を送り、曲の流れを作ります。|右手でシンバルを鳴らしながら、左手と足で自由に音をはさむのが、モダンジャズの基本です。リーダーのドラマーに注目すると、バンドの音の違いがよくわかります。|Jazz drumming
 Art Blakey|アート・ブレイキー|雷のような太鼓の連打が有名です。「ジャズ・メッセンジャーズ」で多くの若手を育てました。|Moanin'=1958;A Night at Birdland, Volume 1=1954
-Max Roach|マックス・ローチ|ドラムで旋律を歌わせるように演奏しました。公民権運動の音楽でも知られています。|Clifford Brown & Max Roach=1954;We Insist!=1960
+Max Roach|マックス・ローチ|ドラムで旋律を歌わせるように演奏しました。公民権運動の音楽でも知られています。|Clifford Brown & Max Roach=1954;We Insist!=1961
 Philly Joe Jones|フィリー・ジョー・ジョーンズ|マイルス・デイヴィスの1950年代のバンドで活躍した、切れ味のよいドラマーです。|Blues for Dracula=1958
 Elvin Jones|エルヴィン・ジョーンズ|波のように重なるリズムで、コルトレーンのカルテットを支えました。|Puttin' It Together=1968;Heavy Sounds=1968
 Tony Williams|トニー・ウィリアムス|17歳でマイルス・デイヴィスのバンドに入りました。ロックとジャズを結んだ一人でもあります。|Emergency!=1969;Life Time=1964
@@ -223,7 +223,7 @@ Joey DeFrancesco|ジョーイ・デフランセスコ|10代でデビューし、
 Cory Henry|コリー・ヘンリー|スナーキー・パピーの出身です。教会で育てた、自由で熱い演奏をします。|The Revival=2016
 #wood|クラリネット・フルート|どちらも木管楽器の仲間です。クラリネットは丸くなめらかな音、フルートは息の混ざった軽い音がします。|クラリネットはスウィング時代の花形でした。フルートは1950年代から増え、サックス奏者が持ちかえて吹くことも多い楽器です。|Jazz flute
 Benny Goodman|ベニー・グッドマン|クラリネット奏者です。「スウィングの王様」と呼ばれ、1938年のカーネギー・ホール公演が有名です。|The Famous 1938 Carnegie Hall Jazz Concert=1950;B.G. in Hi-Fi=1954
-Buddy DeFranco|バディ・デフランコ|クラリネットでビバップの速い旋律を吹きこなしました。|Mr. Clarinet=1953;Cooking the Blues=1958
+Buddy DeFranco|バディ・デフランコ|クラリネットでビバップの速い旋律を吹きこなしました。|Sweet and Lovely=1956;Buddy DeFranco Plays Nelson Riddle's Cross-Country Suite=1958;Cooking the Blues=1958
 Jimmy Giuffre|ジミー・ジュフリー|低い音域で静かに吹くクラリネットが特徴です。サックスも吹きました。|The Jimmy Giuffre 3=1957;Free Fall=1963
 Eddie Daniels|エディ・ダニエルズ|クラシックとジャズの両方で活躍する、クラリネットの名手です。|Breakthrough=1986
 Don Byron|ドン・バイロン|クラリネットで、クレズマーや古いジャズ、ヒップホップまで幅広く演奏します。|Tuskegee Experiments=1992;Bug Music=1996

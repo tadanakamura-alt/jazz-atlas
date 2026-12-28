@@ -70,6 +70,18 @@
 ]
 ]
 ],
+"Ella Fitzgerald|Ella in Berlin: Mack the Knife": [
+"b6e1a652-1378-4e67-9104-04e458e7d2a4",
+"Mack the Knife: Ella in Berlin",
+"1960",
+[
+[
+"x",
+"Ella Fitzgerald",
+""
+]
+]
+],
 "Milt Jackson|Django": [
 "d3de7711-5732-34ee-a8aa-86322396628e",
 "Django",
@@ -153,5 +165,195 @@
 ""
 ]
 ]
+],
+"@Kai Winding": "d9566c72-7ad1-410f-9f26-f42ad7cebf1e",
+"@Shelly Manne": "94e4af5f-73a3-43da-96bc-49b759bfabdc",
+"@Buddy DeFranco": "31b265d7-e092-4649-b813-4ddac0adac02",
+"@Red Norvo": "54badd18-ff72-4409-bd06-acf6b0011529",
+"@Dave Pike": "d3b8fe27-fb57-4256-b8a9-df8586929103",
+"@Béla Fleck": "e1a889b7-5e45-447f-baa0-b9c6cbc0d39f",
+"Kai Winding|The Great Kai & J. J.": [
+"6ea566c6-f501-3a10-a00a-c5daf14408cc",
+"The Great Kai & J. J.",
+"1961",
+[
+[
+"x",
+"Kai Winding",
+" & "
+],
+[
+"x",
+"J.J. Johnson",
+""
 ]
+]
+],
+"Antonio Sánchez|Birdman: Original Motion Picture Soundtrack": [
+"cee20c52-985b-4fb4-ab0e-11ad7846224d",
+"Birdman",
+"2014",
+[
+[
+"x",
+"Antonio Sánchez",
+""
+]
+]
+],
+"Mel Tormé|Mel Tormé and the Marty Paich Dek-Tette": [
+"830ec95a-0870-477d-b380-2b502363bd9c",
+"Mel Tormé With the Marty Paich Dek-Tette",
+"1956",
+[
+[
+"x",
+"Mel Tormé",
+" & "
+],
+[
+"x",
+"The Marty Paich Dek‐Tette",
+""
+]
+]
+],
+"Clifford Brown|Clifford Brown With Strings": [
+"535caf00-b9c8-3a2a-91aa-a3ebe9dedb70",
+"Clifford Brown With Strings",
+"1955",
+[
+[
+"x",
+"Clifford Brown",
+""
+]
+]
+],
+"Cannonball Adderley|Mercy, Mercy, Mercy!": [
+"28ea51ba-f497-3bc1-9290-dc9d476c21ea",
+"Mercy, Mercy, Mercy!",
+"1967",
+[
+[
+"x",
+"The Cannonball Adderley Quintet",
+""
+]
+]
+],
+"Ryo Fukui|Mellow Dream": [
+"419e9c56-6189-48ce-9782-0df89c696513",
+"Mellow Dream",
+"1977",
+[
+[
+"x",
+"福居良",
+""
+]
+]
+],
+"Billy Eckstine|Basie and Eckstine, Inc.": [
+"f2f05fd5-48e7-34a8-bc06-3ec6e281da95",
+"Basie & Eckstine, Inc.",
+"1959",
+[
+[
+"x",
+"Count Basie",
+" & "
+],
+[
+"x",
+"Billy Eckstine",
+""
+]
+]
+],
+"Oscar Pettiford|The Oscar Pettiford Orchestra in Hi-Fi": [
+"85c6c5be-7502-4785-ac06-19c0efc03f72",
+"The Oscar Pettiford Orchestra in Hi-Fi",
+"1956",
+[
+[
+"x",
+"Oscar Pettiford Orchestra",
+""
+]
+]
+],
+"Stanley Turrentine|Up at 'Minton's', Volume 1": [
+"024541d9-f86e-3098-bf98-1601ce19b2cc",
+"Up at \"Minton's\", Volume 1",
+"1961",
+[
+[
+"x",
+"Stanley Turrentine",
+""
+]
+]
+],
+"Johnny Hodges|Everybody Knows Johnny Hodges": [
+"b763f295-f67d-394e-8f35-0cdf423c60b4",
+"Everybody Knows Johnny Hodges",
+"1964",
+[
+[
+"x",
+"Johnny Hodges",
+""
+]
+]
+],
+"Shelly Manne|2-3-4": [
+"f99b4f52-8ce6-3a3e-9701-28242897150e",
+"2-3-4",
+"1962",
+[
+[
+"x",
+"Shelly Manne",
+""
+]
+]
+],
+"Louis Armstrong|Louis Armstrong Plays W. C. Handy": [
+"3c6e5005-cad2-4444-825f-71e4b8324d51",
+"Louis Armstrong Plays W. C. Handy",
+"1954",
+[
+[
+"x",
+"Louis Armstrong",
+""
+]
+]
+],
+"Buddy DeFranco|Sweet and Lovely": [
+"0b29331f-23b4-4960-a036-69e44c6c9ee0",
+"Sweet and Lovely",
+"1956",
+[
+[
+"x",
+"Buddy DeFranco",
+""
+]
+]
+],
+"Buddy DeFranco|Buddy DeFranco Plays Nelson Riddle's Cross-Country Suite": [
+"98ae5a82-a59b-3c0d-93ae-3e4a2b040b17",
+"Cross-Country Suite",
+"1958",
+[
+[
+"x",
+"Buddy DeFranco",
+""
+]
+]
+],
+"Mary Lou Williams|Black Christ of the Andes": "x"
 }

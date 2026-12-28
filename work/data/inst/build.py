@@ -14,7 +14,7 @@ for f in L:
         r=rec(f[0],a.rsplit('=',1)[0])
         if r:
             for x in r[3]:
-                if n(x[1])==n(f[0]):c[x[0]]=c.get(x[0],0)+1
+                if x[0]!='x' and n(x[1])==n(f[0]):c[x[0]]=c.get(x[0],0)+1
     if '@'+f[0] in FIX:PID[f[0]]=FIX['@'+f[0]]
     elif c:
         PID.setdefault(f[0],max(c,key=c.get))
