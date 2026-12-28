@@ -624,4 +624,47 @@ window.QALBUM={
 '538d9a87-fb36-3d06-a499-97594324fda9':'zsn8x11syn7xc', // 2nd Collection
 '7fcbc3cb-be2f-4700-9aad-a629100532bf':'ifw2i5qpwug8b', // Spiritual State
 'f4a2bb45-6cc4-43a3-b501-84f9368e2759':'ezqkv61u4kqbc', // Kei Nishikori meets Nujabes
+'63c29e2d-69d4-3b99-9658-9e2dcb20fa6c':'0060254747371', // Oscar Peterson We Get Requests
+'0cf4e31e-14a0-3c31-bcc3-9cad55817aac':'r3oo5yzg1anaa', // Bill Evans You Must Believe in Spring
+'b19867c3-1f7d-313a-880f-d91005417a07':'gyhp6cbwh38ra', // McCoy Tyner Inception
+'298f7876-03be-3897-b4ac-86eb95607594':'onz0ge7oewoeb', // Wynton Kelly Kelly Blue
+'661b2434-1bc9-38e6-a660-1b63879eeb0a':'0060253744593', // Cassandra Wilson New Moon Daughter
+'9fba08cb-a667-349f-9996-b6c458958efb':'0060249863193', // Peggy Lee Black Coffee
+'2fa972a2-9165-3423-9ab1-38ed7b07e807':'v9bbko67jon7b', // Abbey Lincoln Abbey Is Blue
+'37b80fea-0129-3546-9ffe-00a719ee9e61':'vse176trhoosb', // Nina Simone I Put a Spell on You
+'9a513362-5439-40ae-a974-b509ddac3414':'x95616fwfgy6a', // Samara Joy Linger Awhile
+'04099e2a-3d89-331b-b447-5fddfee7a921':'n1iacthrlo91a', // Monica Zetterlund Waltz for Debby
+'8a5e1336-257c-3408-aa32-988b5a611897':'agqdfr0kp0kqb', // Anita O'Day Anita O'Day Sings the Winners
+'12421e82-3ca1-39c5-bbcf-bba54ba251e5':'psu0i5nhavvrb', // Frank Sinatra Songs for Swingin’ Lovers!
+'e248d5fe-fd96-3f46-9075-3cc01ecccee2':'tbgbdzivk71ia', // Chet Baker It Could Happen to You
+'5a5d9938-38a9-3f32-b03b-8f14f62b880a':'mh85umogkddyc', // Frank Sinatra In the Wee Small Hours
+'6477da93-2286-4919-a898-031caa34c307':'5056124608474', // Miles Davis ’Round About Midnight
+'a2cec67f-9233-3587-b0f2-3e317d8f8e4a':'b83qawju3tz2b', // Tony Bennett The Tony Bennett / Bill Evans Album
+'2840ef0d-f8c2-39f6-8fba-92945ab78506':'0603497936236', // João Gilberto Amoroso
+'5d5c4086-d79a-4331-bce9-796513a06ecd':'0088807231314', // Kurt Elling Dedicated to You
+'0601549b-99d6-4443-8181-030922032e13':'0060253795818', // José James No Beginning No End
+'ab9006a5-c505-3c00-bf84-ada1ce0bbd21':'0060254712586', // Lee Morgan Candy
+'f665d3b0-4d1b-30f0-aeca-215dfbdcf6f8':'shpey5c4lg06b', // Blue Mitchell The Thing to Do
+'199d3e56-64f8-4b06-a792-61822f99c7a2':'jznzokc14slkc', // Ambrose Akinmusire Origami Harvest
+'bef61a9c-6bd6-319f-9424-4305908985a3':'puh5p9ohwqh7b', // Ben Webster Ben Webster Meets Oscar Peterson
+'e4dd651d-3c51-4e2a-a9b0-f0f6a4f135cf':'uy5byj7yapb2b', // Ben Webster Soulville
+'ec870873-6a4c-3b0a-81f3-cae8ebf365eb':'0509999583615', // Wayne Shorter Juju
+'75ac1dd5-e8fd-3e07-b2cc-8f8574b09e74':'0077774652551', // Lou Donaldson Blues Walk
+'88999726-f7aa-4024-adcb-429c057c5edd':'b6jwrzglhyi1a', // Kamasi Washington Heaven and Earth
+'c01a251e-a981-3916-bc74-73773a74e8ac':'w2adeh5f9gp6g', // Jan Garbarek Dis
+'c04d9ebb-2aba-32d3-aecc-fbb458502d59':'0060253744600', // Curtis Fuller The Opener
+'65419bdb-d620-458e-9f68-4226cf0f3105':'nsbcybimmf0sc', // Nubya Garcia Odyssey
+'5925a825-8e0e-3f35-a238-8f77db7229dd':'mmbma301dpa4b', // Gerry Mulligan Night Lights
+'5148324e-104c-3151-8f0a-b2981f15d37c':'0088807239036', // Kenny Burrell Kenny Burrell & John Coltrane
+'88861537-d884-370c-800d-7b4a7aed782c':'0060253764832', // Kenny Burrell Midnight Blue
+'bb4014c9-b248-3eaa-8fea-8610e656f851':'gv2iojmkthooa', // Joe Pass Virtuoso
+'1bd39aae-4a62-3f64-abaf-29501ecc7f3d':'rg7z9k8b0ci4b', // Ron Carter Where?
+'05f67354-f25c-3987-9f89-062445e95c29':'0886445881196', // Ron Carter Spanish Blue
+'c7d8088c-1b62-35b8-a3d9-3e46b2b56b0d':'0603497933907', // Jaco Pastorius Word of Mouth
+'f0c89a63-6cb0-4b5f-9ced-79396b58a191':'5054429007756', // Thundercat Drunk
+'27855677-3112-30fd-85b1-47802abd3bf6':'lvxvvg1t89dic', // Paul Motian Conception Vessel
+'c39de90c-8da6-4b13-8374-c08791194b2a':'g6i9ql1vkyteb', // Yussef Dayes What Kinda Music
+'e1cf0038-677e-378f-9eef-3a0905427c2a':'h2zh0h6bmkrmc', // Dorothy Ashby Afro‐Harping
+'1a5a191a-28cd-33e4-878a-5e313bec5ce7':'0004400655542', // Regina Carter Paganini: After a Dream
+'6238c49a-71df-3532-90fe-6a0ad3091d30':'rt3vua6mia9ma', // Toots Thielemans Affinity
 };
