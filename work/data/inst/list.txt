@@ -43,7 +43,7 @@ Cécile McLorin Salvant|セシル・マクロリン・サルヴァント|古い�
 Samara Joy|サマラ・ジョイ|1999年生まれです。伝統的なジャズの歌い方で、グラミー賞の最優秀新人賞を受けました。|Linger Awhile=2022
 #male|男性ボーカル|甘いバラードから、早口言葉のような歌まで、幅の広い世界です。|低い声でゆったり歌うバラードと、楽器のソロに歌詞をつけて歌う「ボーカリーズ」は、ぜひ聴き比べてみてください。|Vocal jazz
 Frank Sinatra|フランク・シナトラ|アルバム全体で一つの気分を描く作りを広めた、アメリカを代表する歌手です。|In the Wee Small Hours=1955;Songs for Swingin' Lovers!=1956
-Nat King Cole|ナット・キング・コール|もとはすぐれたジャズピアニストです。なめらかな声で、だれからも愛されました。|After Midnight=1957;Love Is the Thing=1957
+Nat King Cole|ナット・キング・コール|もとはすぐれたジャズピアニストです。なめらかな声で、広く愛されました。|After Midnight=1957;Love Is the Thing=1957
 Louis Armstrong|ルイ・アームストロング|しわがれた温かい声の持ち主です。トランペットと同じように、歌でもジャズを変えました。|Ella and Louis=1956;Louis Armstrong Plays W. C. Handy=1954
 Johnny Hartman|ジョニー・ハートマン|深く柔らかいバリトンの声です。コルトレーンとの共演盤は、バラードの定番です。|John Coltrane and Johnny Hartman=1963;I Just Dropped By to Say Hello=1964
 Chet Baker|チェット・ベイカー|トランペット奏者です。中性的で、力の抜けた歌声にも根強い人気があります。|Chet Baker Sings=1954;It Could Happen to You=1958
@@ -83,7 +83,7 @@ Tomasz Stańko|トマシュ・スタンコ|ポーランドの奏者です。暗�
 Terumasa Hino|日野皓正|1960年代から日本のジャズを引っぱってきた、情熱的な奏者です。|Hi-Nology=1969
 Ambrose Akinmusire|アンブローズ・アキンムシーレ|ため息のような音から鋭い音まで使い分ける、いまを代表する奏者の一人です。|When the Heart Emerges Glistening=2011;Origami Harvest=2018
 #alto|アルトサックス|テナーより少し高く、明るくよく歌う音のサックスです。|チャーリー・パーカーの前と後で、吹き方が大きく変わりました。熱く吹く人と、涼しげに吹く人を聴き比べるのも楽しいです。|Alto saxophone
-Charlie Parker|チャーリー・パーカー|ビバップを作り、楽器を問わず、あとのジャズの演奏家すべてに影響を与えました。|Charlie Parker With Strings=1950;Bird and Diz=1952
+Charlie Parker|チャーリー・パーカー|ビバップを作り、楽器を問わず、あとのとても多くの演奏家に影響を与えました。|Charlie Parker With Strings=1950;Bird and Diz=1952
 Johnny Hodges|ジョニー・ホッジス|デューク・エリントン楽団の看板でした。音をなめらかにすべらせる、甘いバラードが有名です。|Blues-a-Plenty=1958;Everybody Knows Johnny Hodges=1964
 Cannonball Adderley|キャノンボール・アダレイ|明るく太い音で、ブルースやゴスペルの楽しさを伝えました。|Somethin' Else=1958;Mercy, Mercy, Mercy!=1967
 Art Pepper|アート・ペッパー|西海岸を代表する奏者です。涼しげな音に、強い感情がこもっています。|Art Pepper Meets the Rhythm Section=1957;Straight Life=1979
@@ -139,7 +139,7 @@ Phil Ranelin|フィル・ラネリン|デトロイトの「トライブ」とい
 Trombone Shorty|トロンボーン・ショーティ|ニューオーリンズ出身です。ファンクやロックを混ぜた、にぎやかな舞台で人気があります。|Backatown=2010
 #guitar|ギター|和音も旋律も弾ける楽器です。アンプにつないだことで、管楽器と並んで主役になりました。|はじめは伴奏の役でしたが、1930年代の終わりにチャーリー・クリスチャンが電気ギターで長いソロを弾き、流れが変わりました。あたたかく丸い音から、ロックのようにゆがんだ音まであります。|Jazz guitar
 Wes Montgomery|ウェス・モンゴメリー|親指で弾く温かい音と、1オクターブ離れた2つの音を重ねる奏法で知られています。|The Incredible Jazz Guitar of Wes Montgomery=1960;Smokin' at the Half Note=1965
-Django Reinhardt|ジャンゴ・ラインハルト|ロマ（ジプシー）の音楽とジャズを結びつけました。やけどで左手の2本の指が不自由でした。|Djangology=1961
+Django Reinhardt|ジャンゴ・ラインハルト|ロマの人たちの音楽とジャズを結びつけました。やけどで左手の2本の指が不自由でした。|Djangology=1961
 Charlie Christian|チャーリー・クリスチャン|電気ギターを主役の楽器にした人です。25歳で亡くなりました。|The Genius of the Electric Guitar=1987
 Barney Kessel|バーニー・ケッセル|明るく弾む演奏です。ジュリー・ロンドンの伴奏でも有名です。|The Poll Winners=1957;To Swing or Not to Swing=1955
 Tal Farlow|タル・ファーロウ|大きな手で、広い音域を飛びまわるように速く弾きました。|The Swinging Guitar of Tal Farlow=1957;Tal=1956

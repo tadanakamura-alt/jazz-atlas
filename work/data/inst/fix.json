@@ -1,0 +1,157 @@
+{
+"@Sarah Vaughan": "351d8bdf-33a1-45e2-8c04-c85fad20da55",
+"@Stan Getz": "8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+"@Airto Moreira": "dd2abaa1-0b73-4ded-82ed-c80cce8d6378",
+"@Stéphane Grappelli": "bfc03211-a3a2-4700-8fa3-00968c02c5d0",
+"@Oscar Peterson": "ed801bdd-f057-41c0-94fb-76cb5676cd59",
+"@Red Garland": "d9399921-2d82-437e-825e-16daff591a0c",
+"@Horace Silver": "d185d986-ee96-4fd3-bd61-8c848a4765b6",
+"@Ahmad Jamal": "cf816800-4e0e-4d80-9cca-50a725e93787",
+"@Dave Brubeck": "de0222a6-e1c4-403d-8b01-3f66d505061b",
+"@Ryo Fukui": "52173902-3bd0-4ed2-9eeb-899127789ffc",
+"@Hiromi": "8472f0ce-c57d-46f2-93db-d4a6f6e6473a",
+"@Billie Holiday": "d59c4cda-11d9-48db-8bfe-b557ee602aed",
+"@João Gilberto": "286ec4c2-b5ca-4f85-b331-280a6d73dd14",
+"@Roy Hargrove": "8cdf780e-b909-4d25-9060-e552e95b3414",
+"@Tomasz Stańko": "f5d729a4-66c0-4500-bd43-10de200372a3",
+"@Terumasa Hino": "60d3fa1e-05eb-457c-ae11-9eee4bcf51b8",
+"@Johnny Hodges": "881d33d8-e86f-42e8-b571-dbde156f6907",
+"@Cannonball Adderley": "a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+"@Sadao Watanabe": "378278bf-9cdd-4b4a-b319-38eddab9f1b1",
+"@George Benson": "467f69b6-8d6d-4d2c-bfad-e89adf2806ff",
+"@Dave Holland": "7ea233ad-c340-4f62-8678-dbad528aa58e",
+"@Isao Suzuki": "cf594e51-031b-453b-85cf-95bfef2ecae0",
+"@Art Blakey": "601e7466-eaf5-4a91-9909-ffd770b7e04a",
+"@Roland Kirk": "4a1f7fe0-e509-4c4a-9fa1-9cf6c3ca891c",
+"@Milt Jackson": "2e38e1de-2890-4620-8467-5b0bb4641cb9",
+"João Gilberto|Getz/Gilberto": [
+"b248d212-aace-3c3e-a23d-e13aaac1f87a",
+"Getz/Gilberto",
+"1964",
+[
+[
+"x",
+"Stan Getz",
+" & "
+],
+[
+"x",
+"João Gilberto",
+""
+]
+]
+],
+"Stan Getz|Getz/Gilberto": [
+"b248d212-aace-3c3e-a23d-e13aaac1f87a",
+"Getz/Gilberto",
+"1964",
+[
+[
+"x",
+"Stan Getz",
+" & "
+],
+[
+"x",
+"João Gilberto",
+""
+]
+]
+],
+"Sarah Vaughan|Sarah Vaughan With Clifford Brown": [
+"29cd2950-3d0f-3367-a2a7-25acf89ca2cf",
+"Sarah Vaughan With Clifford Brown",
+"1955",
+[
+[
+"x",
+"Sarah Vaughan",
+""
+]
+]
+],
+"Milt Jackson|Django": [
+"d3de7711-5732-34ee-a8aa-86322396628e",
+"Django",
+"1956",
+[
+[
+"x",
+"The Modern Jazz Quartet",
+""
+]
+]
+],
+"Sadao Watanabe|カリフォルニア・シャワー": [
+"0a84542e-7518-37b2-8a06-8471420d7ad0",
+"カリフォルニア・シャワー",
+"1978",
+[
+[
+"x",
+"渡辺貞夫",
+""
+]
+]
+],
+"Ryo Fukui|Scenery": [
+"4f560eee-a321-4d39-8293-09431b00587e",
+"Scenery",
+"1976",
+[
+[
+"x",
+"福居良",
+""
+]
+]
+],
+"Roy Hargrove|Hard Groove": [
+"855640e4-6aed-3635-aa5a-633c3474fa6d",
+"Hard Groove",
+"2003",
+[
+[
+"x",
+"The RH Factor",
+""
+]
+]
+],
+"Airto Moreira|Fingers": [
+"3ed98a84-6d44-3f12-8577-e868546367b6",
+"Fingers",
+"1973",
+[
+[
+"x",
+"Airto Moreira",
+""
+]
+]
+],
+"Barney Kessel|The Poll Winners": [
+"f73c580b-6a33-387e-b9ae-0eb7af68f198",
+"The Poll Winners",
+"1957",
+[
+[
+"x",
+"The Poll Winners",
+""
+]
+]
+],
+"Stéphane Grappelli|Djangology": [
+"8531ce16-7670-336d-9d26-0ac7b32b5806",
+"Djangology",
+"1961",
+[
+[
+"x",
+"Django Reinhardt",
+""
+]
+]
+]
+}
