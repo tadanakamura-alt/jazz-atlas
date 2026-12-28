@@ -12,7 +12,7 @@ for(const e of ERAS)for(const x of e.p||[]){p(x[0],x[1]);if(x[3])a(x[3][0],x[3][
 for(const t of TRIVIA)t.p.forEach(x=>p(x[0],x[1]));
 for(const l of Object.values(TLINK))for(const x of l){a(x[0],x[1]);x[3].forEach(y=>p(y[0],y[1]))}
 for(const l of Object.values(FIRST))for(const [k] of l)typeof k=='string'?rec(k):a(k.i,k.t);
-for(const f of FEAT)for(const s of f.s||[]){if(typeof s.al=='string')rec(s.al);else if(s.al)a(s.al[0],s.al[1]);(s.v||[]).forEach(([,,l])=>typeof l=='string'?rec(l):a(l[0],l[1]));(s.p||[]).forEach(x=>p(x[0],x[1]))}
+for(const f of FEAT)for(const s of f.s||[]){if(typeof s.al=='string')rec(s.al);else if(s.al)a(s.al[0],s.al[1]);(s.als||[]).forEach(l=>a(l[0],l[1]));(s.v||[]).forEach(([,,l])=>typeof l=='string'?rec(l):a(l[0],l[1]));(s.p||[]).forEach(x=>p(x[0],x[1]))}
 for(const [i,s] of Object.entries(SONGS)){p(i,s.n);s.l.forEach(x=>p(x[0],x[1]))}
 for(const x of KIN)p(x[1],x[2]);
 for(const b of BOOKS)b.p.forEach(x=>p(x[0],x[1]));

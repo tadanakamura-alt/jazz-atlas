@@ -119,7 +119,7 @@ function home(){recNow=null;recBusy=0;
  +`<section class="band"><div class="in"><h2>お気に入りのアーティスト</h2>${doors()}<p style="margin-top:20px"><a class="btn" style="--fi:#14130f;--f:#fff" href="#find">アーティストを探して追加する</a></p></div></section>`+tours3()+eHome()}
 /* 特集。C.tours は盤を順に紹介する前からの形、FEAT は曲や人も紹介できる形 */
 const FEAT=window.FEAT||[],alOf=x=>typeof x.al==='string'?R[x.al]:x.al&&{id:x.al[0],mb:x.al[0],t:x.al[1],y:x.al[2],by:x.al[3]};
-const ALLT=[...FEAT.map(f=>({id:f.id,k:f.k,t:f.t,d:f.d,n:f.n,c:R[f.c],m:f.s.map(alOf).filter(Boolean)})),...C.tours.map(t=>({id:t.id,k:'つながりをたどる',t:t.t,d:t.d,n:t.min,c:R[t.c],m:t.s.map(([i])=>R[i])}))];
+const ALLT=[...FEAT.map(f=>({id:f.id,k:f.k,t:f.t,d:f.d,n:f.n,c:R[f.c],m:f.s.flatMap(x=>[alOf(x),...(x.als||[]).map(a=>alOf({al:a}))]).filter(Boolean)})),...C.tours.map(t=>({id:t.id,k:'つながりをたどる',t:t.t,d:t.d,n:t.min,c:R[t.c],m:t.s.map(([i])=>R[i])}))];
 let tk='';const tile=t=>`<a class="field" style="${col(t.c)}" href="#t-${t.id}"><div><p class="tkd">${E(t.k)}　${E(t.n)}</p><h2>${E(t.t)}</h2><p style="margin-top:12px;max-width:26em">${E(t.d)}</p></div><div class="mini">${t.m.slice(0,5).map(r=>cov(r)).join('')}</div></a>`;
 const tours=()=>`<section class="band"><div class="in"><h1 style="font-size:clamp(32px,5vw,60px)">特集</h1><p class="prose" style="margin-top:12px">テーマを決めて、アルバムや曲、アーティストをまとめて紹介しています。</p><p style="margin:18px 0 26px"><a class="btn" style="--fi:#14130f;--f:#fff" href="#t-mine">あなた専用の特集を開く</a></p><div class="tabs ct" role="group" aria-label="特集の種類">${['',...new Set(ALLT.map(t=>t.k))].map(k=>`<button data-tk="${E(k)}" aria-pressed="${k===tk}">${k?E(k):'すべて'}</button>`).join('')}</div></div></section><section class="tl" aria-label="特集">${ALLT.filter(t=>!tk||t.k===tk).map(tile).join('')}</section>`;
 /* トップには3本だけ出し、毎週入れ替える */
@@ -442,13 +442,13 @@ function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');le
  if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=rec(id);wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
  else if(k==='find'){app.innerHTML=find()}
  else if(k==='t'&&id==='mine'){app.innerHTML=mine();t='あなた専用の特集';mineLoad()}
- else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=feat(f);t=f.t}
+ else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=f.nu?nuPage(f,{E,alOf,aq,recOf,qurl,qAlbum,qFind,olink,cov,moreT}):feat(f);t=f.t}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
  else if(k==='read'){app.innerHTML=read();t='豆知識';const d=tvB>=0&&document.querySelector(`.tc[data-i="${tvB}"]`);tvB=-1;if(d)d.open=true}
  else if(k==='books'){if(id)bkk='';app.innerHTML=books();t='本棚'}
  else if(k==='films'){app.innerHTML=films();t='ジャズの映画'}else if(k==='events'){app.innerHTML=events();t='ジャズのイベント'}else if(k==='spots'||k==='shops'){app.innerHTML=places(k==='shops');t=k==='shops'?'レコード店':'ジャズが聴ける店'}
  else if(k==='wall'){const g=ER.find(x=>x.id===id);t=g?(g.k==='x'?'JAZZ×':'')+g.t:id==='year'?'年代順':id==='mix'?'JAZZ×○○':id==='label'?'ジャズのレーベル':'ジャズの種類';app.innerHTML=g?eOne(g):id==='year'?wYear():id==='mix'?wMix():id==='label'?wLab():wall()}else if(k==='tours')app.innerHTML=tours();else if(k==='cut'){app.innerHTML=cut();plot();cutFill()}else if(k==='about')app.innerHTML=about();else{tvn=-1;app.innerHTML=home();recLoad()}
- app.insertAdjacentHTML('beforeend',FOOT);trailEnd();nav(['books','films','events','spots','shops'].includes(k)?'read':k,t);if(k==='books'&&id)$('#b-'+CSS.escape(id))?.scrollIntoView()}
+ app.insertAdjacentHTML('beforeend',FOOT);trailEnd();nuInit();nav(['books','films','events','spots','shops'].includes(k)?'read':k,t);if(k==='books'&&id)$('#b-'+CSS.escape(id))?.scrollIntoView()}
 function nav(k,t){document.title=t;document.querySelectorAll('#top nav a').forEach(a=>a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));app.focus({preventScroll:true})}
 /* 打ち終えて0.6秒で問い合わせる */
 let ty;app.addEventListener('input',e=>{if(e.target.id!=='fq')return;const v=e.target.value.trim(),me=++turn,alive=()=>me===turn,put=(o,er)=>{if(alive()&&$('#fr'))$('#fr').innerHTML=hits(v,o,er)};clearTimeout(ty);put();if(v.length>1)ty=setTimeout(()=>L.search(v,alive,put).catch(x=>{if(!(x instanceof L.Gone))put({a:[]},FAIL)}),600)});

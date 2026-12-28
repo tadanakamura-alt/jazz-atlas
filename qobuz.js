@@ -612,4 +612,6 @@ window.QALBUM={
 '8db4c09a-eeaf-3887-96fa-144ac1723651':'0072064247082', // Do You Want More?!!!??!
 '109bed29-720c-3a93-88ae-af83a464e5ed':'fghwjh4d48dca', // samurai champloo music record departure
 '538d9a87-fb36-3d06-a499-97594324fda9':'zsn8x11syn7xc', // 2nd Collection
+'7fcbc3cb-be2f-4700-9aad-a629100532bf':'ifw2i5qpwug8b', // Spiritual State
+'f4a2bb45-6cc4-43a3-b501-84f9368e2759':'ezqkv61u4kqbc', // Kei Nishikori meets Nujabes
 };
