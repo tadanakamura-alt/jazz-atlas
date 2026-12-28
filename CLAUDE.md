@@ -14,9 +14,11 @@
 - 自分用のWebアプリのまま育てる。端末間の同期とアプリストアへの公開は選ばれなかった。
 
 ## ファイル
-- `app.js`：画面と画面の切り替え（`#home` `#find` `#wall` `#tours` `#read` `#cut` など）。`live.js`：MusicBrainzなどからその場で取得（1秒に1回以下、端末に30日保存）。`sw.js`：オフライン対応。
+- `app.js`：画面と画面の切り替え（`#home` `#find` `#wall` `#tours` `#read` `#terms` `#cut` など）。`live.js`：MusicBrainzなどからその場で取得（1秒に1回以下、端末に30日保存）。`sw.js`：オフライン対応。
 - `content.js` `content2.js`（解説つき115枚。`content2.js` は定番の73枚）、`features.js` `features2.js` `features3.js` `features4.js` `features5.js`（特集。`g:1` はジャケットの一覧つき、`bk` は本棚の本へのボタン。本の側は `read.js` の `f` に特集の `id`）、`read.js`（読み物と本）、`episodes.js`、`media.js`（画像の一覧）、`qobuz.js`：直接編集する。
 - `tvlink.js`：豆知識（`read.js` の `TRIVIA`）の「この話の音楽」。`work/data/tv/` の `list.txt` を直し、そこで `mb.py`（番号と、曲がその盤に入っているかの照合）、`build.py`。照合の手直しは `fix.json`、Qobuzの番号は `qobuz.json`（`qobuz.js` にも同じものを足す）。豆知識の題名がつなぎ目なので、題名を変えたら `build.py` をやり直す。新しい人は `read.js` の `ID` に番号を足す。種類「噂と伝説」は、「〜という話があります」のように確かでないことを本文に書き、わかっている反証も添える。
+- `terms.js`：用語集（`#terms`、`#terms-id` でその言葉を開く）。直接編集する。形は冒頭の説明のとおり。聴きどころは典拠で確かめたものだけにする。タブの名前は、幅が足りないので「用語」にしている。
+- `find.js`：「探す」（`#find`）の、アプリの中の記事の検索。一覧は、読み込んだデータから端末の中で作るので、記事を足しても直さなくてよい（データの種類を増やしたときだけ `build` に足す）。話し言葉の余分なところは `clean`、別の呼び方は `AL`。声の入力は `app.js` の `vGo`（ブラウザーの機能。使えない端末では、キーボードのマイクを案内する）。検索からは `#read-番号` `#films-番号` `#spots-番号` `#shops-番号` で、その記事へ直接移る。番号は並び順なので、よそに控えない。
 - `eraart.js`：「時代」の詳しいページの帯のイラスト。`eras.js` の `id` ごとに1つ。項目を足したら絵も足す。
 - `insts.js`（楽器ごとの代表的な人と代表作。`#wall-inst` と `#wall-piano` など）：`work/data/inst/list.txt` を直し、そこで `mb.py`（盤の番号の照合）、`wp.py`（担当楽器の確認）、`build.py`。照合の手直しは `fix.json`（`@名前` は人の番号、`"x"` は載せない）。年は発売年で、`build.py` が食い違いを出し、`yr.py` で英語版Wikipediaと見比べる。帯のイラストは `instart.js`。
 - `qobuz.js` の番号は、Qobuzに直接問い合わせず、MusicBrainzに載っているQobuzへのリンク（`ws/2/url?query=targetid:… AND url:*qobuz*`）と、Web検索に出る公開ページの名前から集める。同名の別人に注意する。番号がないものは検索の画面が開く。
@@ -34,7 +36,7 @@
 - `media.js` を作った `media*.py` は記録として置いてある。元の画像がないので、そのままでは動かない。
 
 ## 公開の手順
-1. 変えたら `index.html` の `?v=番号` を全部同じ新しい番号に上げる（上げないと端末に古いファイルが残る）。いまはv52。
+1. 変えたら `index.html` の `?v=番号` を全部同じ新しい番号に上げる（上げないと端末に古いファイルが残る）。いまはv53。
 2. `node --check` と、幅375pxでの表示（横にはみ出さない、エラーが出ない）を確かめる。確認は `python -m http.server` で開く。
 3. `main` に入れて、公開中のファイルが同じになったか確かめる。
 
