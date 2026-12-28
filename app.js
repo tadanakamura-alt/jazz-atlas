@@ -442,7 +442,7 @@ function go(){const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');le
  if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=rec(id);wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
  else if(k==='find'){app.innerHTML=find()}
  else if(k==='t'&&id==='mine'){app.innerHTML=mine();t='あなた専用の特集';mineLoad()}
- else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=f.nu?nuPage(f,{E,alOf,aq,recOf,qurl,qAlbum,qFind,olink,cov,moreT}):feat(f);t=f.t}
+ else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=f.nu?nuPage(f,{qlink,qid,E,alOf,aq,recOf,qurl,qAlbum,qFind,olink,cov,moreT}):feat(f);t=f.t}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
  else if(k==='read'){app.innerHTML=read();t='豆知識';const d=tvB>=0&&document.querySelector(`.tc[data-i="${tvB}"]`);tvB=-1;if(d)d.open=true}
  else if(k==='books'){if(id)bkk='';app.innerHTML=books();t='本棚'}

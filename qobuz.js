@@ -1,5 +1,15 @@
 /* MusicBrainzの人 → Qobuzのアーティスト番号。Qobuzの公開ページで名前と作品を見て確かめたものだけ（2026-12-22） */
 window.QOBUZ={
+'f9288855-58f9-42ed-8001-6edc34d2f00a':827745, // Fat Jon
+'aa74f3dc-c63b-463f-a7ed-bfe42e0c59c0':763023, // Funky DL
+'807b64cd-585e-4433-95ac-b06842574bfa':707605, // CYNE
+'0a2d8d95-9cb1-48da-927c-613b4e12ae72':1071513, // MINMI
+'aa1d4315-5246-42b2-b62b-f997d046d8b2':1710890, // Emancipator
+'105ed38e-9493-4bf5-b222-bc8ed5545b7f':3128719, // Marcus D
+'c4819d25-14d2-4ac0-a226-1a9aec263af3':3402969, // clammbon
+'c64dba0f-6add-44ca-91de-c2bfad7aeab8':332390, // C.L. Smooth
+'44fd61e1-119c-479e-8301-8ac5c77148bf':39082, // Terry Callier
+'7d7308d6-080a-4c9a-8503-c2dd2425c32c':3048752, // Nitsua
 '98aa0386-0d2c-4d3e-a90d-4efcc1fd0489':797834, // OMA
 'dbf0a5c5-3665-4495-b13b-99438a6a0900':922424, // El Michels Affair
 '6f45f514-a46b-4153-808b-731fccd3da74':3605151, // Abstract Orchestra
