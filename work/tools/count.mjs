@@ -9,6 +9,7 @@ for(const o of Object.values(R)){a(o.mb,o.t);(o.c||[]).forEach(([i,n])=>p(i,n));
 for(const [i,n] of Object.entries(ids))p(n,i);
 const rec=k=>R[k]&&a(R[k].mb,R[k].t);
 for(const e of ERAS)for(const x of e.p||[]){p(x[0],x[1]);if(x[3])a(x[3][0],x[3][1])}
+for(const g of INSTS)for(const x of g.p){p(x[0],x[4]);x[3].forEach(y=>a(y[0],y[1]))}
 for(const t of TRIVIA)t.p.forEach(x=>p(x[0],x[1]));
 for(const l of Object.values(TLINK))for(const x of l){a(x[0],x[1]);x[3].forEach(y=>p(y[0],y[1]))}
 for(const l of Object.values(FIRST))for(const [k] of l)typeof k=='string'?rec(k):a(k.i,k.t);
