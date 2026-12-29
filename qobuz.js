@@ -711,4 +711,8 @@ window.QALBUM={
 'ff67b63e-1a9a-38ed-b399-2df09661817b':'0004228396182', // Keith Jarrett Changeless
 '492760bf-7bc4-4888-9550-b2c4d2b4662b':'0060253705570', // Keith Jarrett Sleeper: Tokyo, April 16, 1979
 'd12b0e77-eb78-3035-825d-ce1518e807c5':'0060254731397', // Keith Jarrett Mysteries
+'6d6a83dd-05ac-3de1-887f-e0da7a603532':'0073145479492', // Keith Jarrett The Melody at Night, With You
+'db458929-1aa3-4617-b51b-ff65b2374753':'0060254708424', // Keith Jarrett Paris / London: Testament
+'b0757053-4889-3da9-bf28-6de5f2ef8307':'0004228396222', // Keith Jarrett Goldberg Variations
+'ac9a0157-831d-40f9-b1ca-265497b0e7f0':'0060254714839', // Keith Jarrett Hamburg ’72
 };

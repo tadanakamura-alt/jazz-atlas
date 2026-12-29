@@ -206,3 +206,5 @@ html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
 @media(max-width:719px){.rt{gap:3px}.rt a{font-size:13px;padding:0 1px}}
 /* 一人の作品の案内 */.dgl{display:grid;gap:22px 32px;margin-top:16px}.dg{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start}.dg h3{font:700 17px/1.45 var(--la);overflow-wrap:anywhere}.dg h3 a{text-decoration:none}.dg h3 a:hover{text-decoration:underline}.dg p{line-height:1.75}.dg .iq{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}.dgh{scroll-margin-top:12px}.dgt{margin-top:18px}
 @media(min-width:720px){.dgl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.dk{display:flex;flex-wrap:wrap;gap:4px 6px;margin:4px 0}.dk i{font:700 12px/1.5 var(--la);padding:1px 7px;border:1px solid currentColor}.dk .lv{background:#15130f;color:#fff;border-color:#15130f}
