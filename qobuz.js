@@ -334,6 +334,22 @@ window.QOBUZ={'2437980f-513a-44fc-80f1-b90d9d7fcf8f':22732,'b6ff4fd0-03ae-41a6-9
 };
 /* MusicBrainzの作品 → Qobuzのアルバム番号。MusicBrainzにQobuzのリンクが無いもの。アーティストのページで題名と発売日を見て確かめた（2026-12-23） */
 window.QALBUM={
+'acff7642-0d20-472f-99e9-03cc17d473f3':'g6i9ql1vkyteb', // What Kinda Music
+'9093f925-21fe-3a6c-8b60-963e7652688c':'0004228234742', // Mágico
+'84b3e69f-78c0-4886-a129-2d70b9b955f8':'inyoie0u38cba', // Bring Backs
+'fcc00f8d-e9a4-35ed-8c8b-84c97ceb5630':'ilbob9kh97i0a', // Bass on Top
+'d4fbe619-8eda-3529-ac2b-974613f281d1':'0074644686821', // Shakti
+'b7e49639-b3fa-309a-92f5-1db5c333f7b8':'n2cyzgl7ms2pb', // A Garland of Red
+'afe78820-21d5-32e9-81dd-a3ee3204eba1':'0088807235092', // Outward Bound
+'6933b233-65f8-4e99-b730-4fb4248dd520':'sh859ov9knn8a', // Brand New Life
+'64fdbdf6-f449-3474-9628-94aca9eed5ac':'5099926515250', // Some Other Stuff
+'b1a75c61-df15-4823-bc2a-b4224ef66154':'0002894453692', // Officium
+'492e9fb1-5992-3efb-99ca-fda9c713fa8b':'xz25mqh0s87la', // Clifford Brown & Max Roach
+'3ec00147-068d-3ae2-82cf-444f43c60c92':'l8iuuosorl3oa', // Helen Merrill
+'0ed47a80-1525-33f0-adc8-4d2916828a47':'pf3tevf3c9usc', // Krupa and Rich
+'2c42a245-69b2-3294-912f-0f2430904b80':'0073145390582', // Trio 64
+'cf24f192-7cfc-3413-a80d-390b523dfbca':'0724353822859', // Undercurrent
+'cf154081-2678-3778-95cf-cd31c4ea5dfe':'wlphbuc9uw59a', // Journey in Satchidananda
 'bd1a0ce3-8efb-431c-bf47-bc009b850a9a':'emfz3byntmzob', // 454 CASTS OF A DREAMER
 '891cd0f7-6b49-452e-9488-2231d7446baf':'gfj61un4zm427', // 454 4 REAL
 'ebe1d14a-68ed-4b9e-92e9-8c88bd65373c':'st97833s9qlnc', // 454 FAST TRAX 3
@@ -353,7 +369,7 @@ window.QALBUM={
 '6c04b929-672e-465d-99eb-791b5be15c8a':'0088807238250', // Spark
 '5a1fb6e2-e71a-434c-b13b-1f7c6296874b':'ubr10sluh97qa', // Luv(sic) Hexalogy
 '2cdca11d-3e45-3152-93e5-4d2a4ddb1bc6':'w13y2b5td69eb', // Giant Steps
-'48ec720b-2fc2-35dd-8130-5b186c4abcbc':'0884977101638', // Mingus Ah Um
+'48ec720b-2fc2-35dd-8130-5b186c4abcbc':'5099749523128', // Mingus Ah Um
 '035a7881-3e2c-39d2-b110-fe26a4de94e5':'0074646512227', // Time Out
 '7561a4ec-6246-4397-85f0-38dbd0e31fd2':'s7qkl5qslns7a', // MELODICA
 '6b78c33a-64c4-3472-99e9-be45a392acb4':'chrfeg52ijqxb', // Donuts
@@ -371,7 +387,7 @@ window.QALBUM={
 '903d5fe8-ab43-33b2-9411-6738af50de19':'0509996365215', // Birth of the Cool
 'cf29d6a2-a18a-3bb6-a861-495148baee1f':'0088807235279', // Saxophone Colossus
 '5dc7981a-c20f-361b-8365-ad677ba41b7a':'y2p1c72gb3agc', // Art Pepper Meets the Rhythm Section
-'ba93a16f-97a6-3167-ba35-ddfccc75ceb7':'0002521860362', // The Incredible Jazz Guitar of Wes Montgomery
+'ba93a16f-97a6-3167-ba35-ddfccc75ceb7':'c3do9mi5ehs2b', // The Incredible Jazz Guitar of Wes Montgomery
 'e809b0f3-5683-3248-b39a-e7ee8e86d2d9':'0060253764808', // Moanin'
 '495c22f5-90b3-3e87-8be1-2c55aef3ed82':'0724349532953', // Somethin' Else
 '9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e':'0060253764801', // Soul Station
@@ -382,12 +398,12 @@ window.QALBUM={
 'eae0c18f-f2fd-3b97-8631-3f682a2f3957':'0060253764843', // Speak No Evil
 'd7931540-f35c-3978-9bd8-6e77ab66334d':'0060254714885', // Point of Departure
 'c60ca1d0-366c-315b-a15d-62100981795b':'0060254714896', // Complete Communion
-'10bb15b0-2d55-369a-90c3-a5131406ac9e':'fr59z5iyjs9rc', // Back at the Chicken Shack
+'10bb15b0-2d55-369a-90c3-a5131406ac9e':'0077774640251', // Back at the Chicken Shack
 '54abe394-dfae-3f4b-9975-65e17b7c2b6f':'0886443461420', // School Days
 '90059646-f8d5-3f1a-8315-0e511cae7f7f':'xxh2tua3utdab', // Eastern Sounds
 '346b2263-a899-3d3e-8b08-84efe58dfe10':'0074646497722', // Jaco Pastorius
 'f1753c0a-50be-3591-8cbb-6848142e055f':'0074646510827', // Heavy Weather
-'1f5694c1-300e-3b48-84df-fd862272f06d':'0081227690861', // Breezin'
+'1f5694c1-300e-3b48-84df-fd862272f06d':'0081227976705', // Breezin'
 'f2799018-f4bd-31e8-8718-49e626a1b5f4':'qja0zfh9roc8b', // The Colours of Chloë
 '322f18bb-5491-38e9-9044-c0a468651eec':'0074646512326', // Head Hunters
 '2089c115-8979-3dbd-84a4-902a5b13b668':'0060254711052', // Suspended Night
@@ -415,11 +431,11 @@ window.QALBUM={
 '12dee9b7-fc87-48fc-b362-e4887677ec95':'c7rzw51kgsuza', // Salute to the Sun
 '19ca48c1-af98-3000-bc9a-97ef5fa3e3be':'a7s3ipy1b5cwb', // Little Girl Blue
 '6324bb2f-8ff2-31f1-990d-cc6afc2d6614':'i1nw1rs1d0clc', // John Coltrane and Johnny Hartman
-'eb676be9-13af-42b0-9ad2-b066d3313462':'0060254708850', // Liquid Spirit
+'eb676be9-13af-42b0-9ad2-b066d3313462':'0060253743200', // Liquid Spirit
 'b452fb77-3ff0-3b22-8b04-5ac153fb0c06':'0073145391172', // Emergency!
 'bd62a5df-6643-3aef-b129-9d4e6e296022':'um2ewvxtvrz1b', // Modal Soul
 '3f974fbd-9db8-3dff-9466-b9ae6fd9146c':'sfrcmgwpzfuuc', // Hot Rats
-'d9103c72-3807-4378-9ce7-b6f3e8fdd547':'0060254728991', // To Pimp a Butterfly
+'d9103c72-3807-4378-9ce7-b6f3e8fdd547':'0060254728992', // To Pimp a Butterfly
 'c3733436-fcba-3c08-b082-d548df5c5139':'0012414141828', // The Low End Theory
 'a3ce07b4-fb8d-3413-ad8d-de15977cc5e2':'5099751066620', // These Are the Vistas
 'e4bd9276-84c9-3c90-8c90-7797f487fc8d':'0074646498422', // Thrust
@@ -432,7 +448,7 @@ window.QALBUM={
 '8588c5a5-b491-37a4-8d51-2227346a072e':'wgxlq4u72t80a', // Aja
 '935fccc4-064a-339c-ba4c-b0acee6ff5eb':'ryhxpc8yd2lta', // Wave
 'b248d212-aace-3c3e-a23d-e13aaac1f87a':'tr097unrzq42a', // Getz/Gilberto
-'ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45':'a4fusv7v0iahb', // Jazz Samba
+'ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45':'ihtdq5lp66tob', // Jazz Samba
 '650b366c-c135-418d-8edc-54482c44cf58':'tf0y8cwtdq8ya', // After Bach
 '966fede2-31b2-3b6a-ab50-4a650d3bb97d':'0886446473093', // Sketches of Spain
 '16297acb-896e-48e4-8390-f9ca95c4f0d9':'rpeljkferocja', // IV
@@ -442,7 +458,7 @@ window.QALBUM={
 '53926047-68bc-36a6-95f8-9209f285c95d':'0063757781226', // Water From an Ancient Well
 '0f8ce4c1-f224-37bc-8a2c-8c930082aebd':'5099963645750', // Tourist
 '5820e38c-cd2c-422f-8007-62044b4f13b2':'zw88eqyy9cs2a', // Could We Be More
-'ed9770a6-8946-3e04-8dc3-aba641a64ed7':'mqmkw13g8heuc', // Every Day
+'ed9770a6-8946-3e04-8dc3-aba641a64ed7':'o2j5cympntrdb', // Every Day
 '7d568f14-d86e-3584-97d0-c1824599de04':'0603497885886', // Astral Weeks
 '039f2ae4-36dd-3608-9103-67ce7f6c9288':'0603497907120', // Hejira
 '9d0ba007-2eaf-3764-894c-a74e77b49846':'0073145433032', // My Spanish Heart
@@ -465,7 +481,7 @@ window.QALBUM={
 '46fa76ea-8bed-3f13-808b-ac313db502b8':'mwlvxs29j1llb', // Return to Forever
 '68f00cab-90fb-3d31-9b9e-db974476e87e':'0074646512920', // Prelude
 '58a66044-fe3b-3b04-98b0-b955c24a2f62':'0603497899562', // Blues & Roots
-'abac8d3d-f25a-386f-a819-5063c8df56a4':'xrf47ee30yy4b', // Bright Size Life
+'abac8d3d-f25a-386f-a819-5063c8df56a4':'0004228271332', // Bright Size Life
 'd1ec0d5f-6a56-4dc6-8d7d-fdedc9bf218e':'v3vptqgw38jub', // We Out Here
 'c34fb98e-ddf6-4f91-8a96-cd3b478b0d49':'ro7bm8jf92bna', // Starting Today
 '2af3c85d-f3e7-4cbb-a480-583aa241d78b':'0724385718458', // Blue Lights, Volume 1
@@ -496,7 +512,7 @@ window.QALBUM={
 'c5e5e8ad-dc89-319e-8b2d-b3ff5e59fcea':'0060253764850', // Maiden Voyage
 'ecdf91a1-9e2a-44db-83f2-7f6c9ff82c10':'jdj956ycsjsrc', // Study in Brown
 '5764047c-3c79-3c13-8067-e94aca768834':'e2ntip3h5ekcc', // Duet
-'f9afcb1d-6674-353e-8a8a-0dbff1054ed7':'0088807233722', // Jazz at Massey Hall
+'f9afcb1d-6674-353e-8a8a-0dbff1054ed7':'0002521860442', // Jazz at Massey Hall
 '6d9fa1f7-59c7-3ced-b2b6-a581f75696ed':'0060254741616', // The Sermon!
 '0656829d-fa20-4c64-870f-a3bfbc3d11ed':'xy0sefue0u1xc', // THE BEST COMPILATION of LUPIN THE THIRD『LUPIN! LUPIN!! LUPINISSIMO!!!』
 '6ccac9d2-22ed-33de-bd5d-f2aadcacf7f8':'m44q289u7ewib', // Come Away With Me
@@ -554,7 +570,7 @@ window.QALBUM={
 '22f978cb-26e6-3757-a13a-347970574eec':'yh28to3cdg6ac', // Karma
 '3f37ff43-48f3-3032-ad5f-d7ed57841cf7':'q6tp03zz0ysja', // Now He Sings, Now He Sobs
 'fe41f8dc-9908-44ab-9574-298ae04761b6':'uv99ujk469xvb', // Left Alone
-'8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2':'scy53h0llsm0a', // The Blues and the Abstract Truth
+'8bbec9cc-ba01-4a8e-b9cc-4843654f0ac2':'5056005002445', // The Blues and the Abstract Truth
 '2e298054-4642-3756-bc43-7ecac41da8e7':'z2acbcr23ie8b', // Blues-ette
 'a3e83453-d0ba-3cc9-8f9f-54a33a60a299':'5099750602522', // Concierto
 'a62849c1-252f-4044-a6f8-3b72aa3057ee':'vzdfowz2uikcc', // Charlie Parker With Strings
@@ -635,10 +651,10 @@ window.QALBUM={
 '9a513362-5439-40ae-a974-b509ddac3414':'f9uo5sf8u08wa', // Samara Joy Linger Awhile
 '04099e2a-3d89-331b-b447-5fddfee7a921':'n1iacthrlo91a', // Monica Zetterlund Waltz for Debby
 '8a5e1336-257c-3408-aa32-988b5a611897':'agqdfr0kp0kqb', // Anita O'Day Anita O'Day Sings the Winners
-'12421e82-3ca1-39c5-bbcf-bba54ba251e5':'psu0i5nhavvrb', // Frank Sinatra Songs for Swingin’ Lovers!
+'12421e82-3ca1-39c5-bbcf-bba54ba251e5':'0724349622654', // Frank Sinatra Songs for Swingin’ Lovers!
 'e248d5fe-fd96-3f46-9075-3cc01ecccee2':'0088807232329', // Chet Baker It Could Happen to You
-'5a5d9938-38a9-3f32-b03b-8f14f62b880a':'mh85umogkddyc', // Frank Sinatra In the Wee Small Hours
-'6477da93-2286-4919-a898-031caa34c307':'5056124608474', // Miles Davis ’Round About Midnight
+'5a5d9938-38a9-3f32-b03b-8f14f62b880a':'0060253797588', // Frank Sinatra In the Wee Small Hours
+'6477da93-2286-4919-a898-031caa34c307':'0886444333917', // Miles Davis ’Round About Midnight
 'a2cec67f-9233-3587-b0f2-3e317d8f8e4a':'b83qawju3tz2b', // Tony Bennett The Tony Bennett / Bill Evans Album
 '2840ef0d-f8c2-39f6-8fba-92945ab78506':'0603497936236', // João Gilberto Amoroso
 '5d5c4086-d79a-4331-bce9-796513a06ecd':'0088807231314', // Kurt Elling Dedicated to You
@@ -646,7 +662,7 @@ window.QALBUM={
 'ab9006a5-c505-3c00-bf84-ada1ce0bbd21':'0060254712586', // Lee Morgan Candy
 'f665d3b0-4d1b-30f0-aeca-215dfbdcf6f8':'shpey5c4lg06b', // Blue Mitchell The Thing to Do
 '199d3e56-64f8-4b06-a792-61822f99c7a2':'jznzokc14slkc', // Ambrose Akinmusire Origami Harvest
-'bef61a9c-6bd6-319f-9424-4305908985a3':'puh5p9ohwqh7b', // Ben Webster Ben Webster Meets Oscar Peterson
+'bef61a9c-6bd6-319f-9424-4305908985a3':'0060253773074', // Ben Webster Ben Webster Meets Oscar Peterson
 'e4dd651d-3c51-4e2a-a9b0-f0f6a4f135cf':'uy5byj7yapb2b', // Ben Webster Soulville
 'ec870873-6a4c-3b0a-81f3-cae8ebf365eb':'0509999583615', // Wayne Shorter Juju
 '75ac1dd5-e8fd-3e07-b2cc-8f8574b09e74':'0077774652551', // Lou Donaldson Blues Walk
@@ -706,7 +722,7 @@ window.QALBUM={
 '1bfb266c-c130-485b-941d-a2a77ebde5da':'0060255702468', // Keith Jarrett A Multitude of Angels
 '38b82833-997b-4fce-89a3-51e858dea4f9':'0060254721228', // Keith Jarrett Creation
 'd45d17ce-c2f7-459d-a88d-60330ee8a485':'ltpjhbk48gw0b', // Keith Jarrett Budapest Concert
-'9a8c67d2-388b-41cf-a7d8-0051df2e311b':'wj634zp6iu3ob', // Keith Jarrett Munich 2016
+'9a8c67d2-388b-41cf-a7d8-0051df2e311b':'z9oa8udn87rha', // Keith Jarrett Munich 2016
 '83f8603a-78f4-4cdc-9b04-6eb512b55750':'0060252766370', // Keith Jarrett Somewhere
 'ff67b63e-1a9a-38ed-b399-2df09661817b':'0004228396182', // Keith Jarrett Changeless
 '492760bf-7bc4-4888-9550-b2c4d2b4662b':'0060253705570', // Keith Jarrett Sleeper: Tokyo, April 16, 1979
@@ -717,6 +733,6 @@ window.QALBUM={
 'ac9a0157-831d-40f9-b1ca-265497b0e7f0':'0060254714839', // Keith Jarrett Hamburg ’72
 };
 /* 直接開いてよい番号（work/tools/qok.py で作る） */
-window.QOK=new Set("0002521801372 0002521860842 0002894453692 0004228174362 0004228250152 0004228273372 0004228277472 0004228291192 0004228373422 0004228373612 0004228391732 0004228396182 0004228396222 0004228430282 0004228471352 0004400140052 0004400383172 0007674290462 0012414141828 0060249801092 0060249869818 0060251737326 0060251764902 0060252702352 0060252717463 0060252733485 0060252766370 0060252789555 0060253742082 0060253742097 0060253744478 0060253744600 0060253744637 0060253756705 0060253764795 0060253764808 0060253764832 0060253764835 0060253764843 0060253764848 0060253764850 0060253764852 0060253775803 0060253780526 0060253780968 0060253780988 0060253782158 0060254701173 0060254707654 0060254729235 0060254730133 0060254730153 0060254731380 0060254786527 0060255710015 0060256726277 0072064247082 0073145177202 0073145217172 0073145372682 0073145399552 0073145438162 0073145479492 0074644046120 0074644679922 0074646398029 0074646510827 0074646512326 0074646578421 0074646596227 0074646938423 0077774805957 0077778088356 0081227520861 0081227535766 0088807201473 0088807230511 0088807230678 0088807232326 0088807234199 0088807235279 0088807237336 0088807238250 0088807239039 0090266851522 0090266869022 0093624679165 0603497894864 0603497936106 0603497942510 0603497980888 0696998655621 0724349532953 0724349900257 0724353213657 0724382323457 0827969359327 0828765247221 0828766014228 0886443373259 0886443874428 0886444331401 0886444333931 0886445007398 0886445151930 0886446473093 0888880074003 0888880098863 3700368401774 5099750602522 5099996519356 apcyn38sxac5z ax30n4cxsnrpb b83qawju3tz2b bq31czp9wf94b do25iv453fxia dor3uvl81iqrb dqnpea45zuela eb1ly1gr3qzrb evujmarwib7gb ezqkv61u4kqbc f9uo5sf8u08wa fghwjh4d48dca g37qx38c25u5b gnf1yffqsjaic gnfye4mota53a gv2iojmkthooa gzd2qzzlasklc h5yat2f0mldgb hfw7alw2uxbtb hqswk3sspri1a hsjcwbef5m9ca ifw2i5qpwug8b iz3q10mxcelmc jj6xk81lekvkc jq1bm1xi9c6lc k22b087rs1f0b l9ox0qzoqcowb ljjwnn7g91sca ltpjhbk48gw0b m44q289u7ewib mwlvxs29j1llb ne3xqww8gi33a niqxjqjhqbf5a oljo8h6c7s5cb op5gcv17hiuoc p16a9t398ppdc pmwwbfqyv58ic po8isu85cyvoc q3f0go2f3evvc q6tp03zz0ysja qlrsn75jfkoua r7iltcikxdp8b r9zuaoxlporpb rciekf0l9vznc rfwy0akjr4y4a rpeljkferocja rx2gtsiik9hjb ryhxpc8yd2lta s5qtybfbb0zta s7qkl5qslns7a skjfzdqx9ffec sp13gs5jtnl0b tr097unrzq42a um2ewvxtvrz1b usjebyebewtlb v9or5htqjszvc vjz28nmtcuyua vzdfowz2uikcc w13y2b5td69eb wg1hlqh942cyc wgxlq4u72t80a wmns77489xrcb xxh2tua3utdab xy0sefue0u1xc y2p1c72gb3agc yh28to3cdg6ac yjbx049y0dy4a yl7t2idv3v15a z48u4lurs4deb z4abae2nkdi8a zc6jkg2yw7upc zmtamypiaoojb zsn8x11syn7xc".split(" "));
+window.QOK=new Set("0002521801372 0002521860442 0002521860842 0002894453692 0004228174362 0004228234742 0004228250152 0004228271332 0004228273372 0004228277472 0004228291192 0004228373422 0004228373612 0004228391732 0004228396182 0004228396222 0004228430282 0004228471352 0004400140052 0004400383172 0007674290462 0012414141828 0060249801092 0060249869818 0060251737326 0060251764902 0060252702352 0060252717463 0060252733485 0060252766370 0060252789555 0060253742082 0060253742097 0060253743200 0060253744478 0060253744600 0060253744637 0060253756705 0060253764795 0060253764801 0060253764804 0060253764808 0060253764832 0060253764835 0060253764843 0060253764848 0060253764850 0060253764852 0060253765419 0060253773074 0060253775803 0060253780526 0060253780968 0060253780988 0060253782158 0060253797588 0060254701173 0060254707654 0060254728992 0060254729235 0060254729965 0060254730118 0060254730133 0060254730153 0060254731380 0060254786527 0060255710015 0060255736891 0060256726277 0072064247082 0073145177202 0073145217172 0073145372682 0073145390582 0073145399552 0073145438162 0073145479492 0074644046120 0074644679922 0074644686821 0074646398029 0074646510827 0074646512227 0074646512326 0074646578421 0074646596227 0074646938423 0077774640251 0077774805957 0077778088356 0081227520861 0081227535766 0081227690861 0081227976705 0088807201473 0088807230511 0088807230678 0088807232326 0088807234199 0088807235092 0088807235279 0088807237336 0088807238250 0088807239039 0088807239046 0090266851522 0090266869022 0093624679165 0509996365215 0509999583615 0603497894864 0603497926039 0603497936106 0603497942510 0603497980888 0696998655621 0724349532953 0724349622654 0724349900257 0724353213657 0724353822859 0724382323457 0730003304026 0827969359327 0828765247221 0828766014228 0886443373259 0886443874428 0886444331401 0886444333917 0886444333931 0886444754507 0886445007398 0886445151930 0886445315936 0886446473093 0888880074003 0888880098863 3700368401774 5056005002445 5056124608474 5099749522428 5099749523128 5099750602522 5099926515250 5099972976753 5099996519356 apcyn38sxac5z ax30n4cxsnrpb b83qawju3tz2b bq31czp9wf94b c3do9mi5ehs2b cnjjko523sz0b do25iv453fxia dor3uvl81iqrb dqnpea45zuela eb1ly1gr3qzrb evujmarwib7gb ezqkv61u4kqbc f9uo5sf8u08wa fghwjh4d48dca g37qx38c25u5b g6i9ql1vkyteb gnf1yffqsjaic gnfye4mota53a gv2iojmkthooa gzd2qzzlasklc h5yat2f0mldgb h7my7fn3gjikc hfw7alw2uxbtb hqswk3sspri1a hsjcwbef5m9ca i1nw1rs1d0clc ifw2i5qpwug8b ihtdq5lp66tob ilbob9kh97i0a inyoie0u38cba iz3q10mxcelmc j44jtqyibxu1a jj6xk81lekvkc jq1bm1xi9c6lc k22b087rs1f0b l8iuuosorl3oa l9ox0qzoqcowb ljjwnn7g91sca ltpjhbk48gw0b m44q289u7ewib mmbma301dpa4b mwlvxs29j1llb n2cyzgl7ms2pb ne3xqww8gi33a niqxjqjhqbf5a o2j5cympntrdb oljo8h6c7s5cb op5gcv17hiuoc p16a9t398ppdc pf3tevf3c9usc pfkkdf8dr3rma pmwwbfqyv58ic po8isu85cyvoc q3f0go2f3evvc q6tp03zz0ysja qlrsn75jfkoua r7iltcikxdp8b r9zuaoxlporpb rciekf0l9vznc rdbpn7keshtxa rfwy0akjr4y4a rpeljkferocja rx2gtsiik9hjb ryhxpc8yd2lta s5qtybfbb0zta s7qkl5qslns7a sh859ov9knn8a skjfzdqx9ffec sp13gs5jtnl0b tr097unrzq42a uald2xmz9h1ka ubr10sluh97qa um2ewvxtvrz1b usjebyebewtlb v9or5htqjszvc vjz28nmtcuyua vz8zgahd1zteb vzdfowz2uikcc w13y2b5td69eb wg1hlqh942cyc wgxlq4u72t80a wlphbuc9uw59a wmns77489xrcb xxh2tua3utdab xy0sefue0u1xc xz25mqh0s87la y2p1c72gb3agc yh28to3cdg6ac yjbx049y0dy4a yl7t2idv3v15a z48u4lurs4deb z4abae2nkdi8a z9oa8udn87rha zc6jkg2yw7upc zmtamypiaoojb zsn8x11syn7xc".split(" "));
 /* 名前から人の番号（同じく qok.py で、上の注釈と data/qobuz_names.txt から作る） */
 window.QNAME={"Fat Jon":827745,"Funky DL":763023,"CYNE":707605,"MINMI":1071513,"Emancipator":1710890,"Marcus D":3128719,"clammbon":3402969,"C.L. Smooth":332390,"Terry Callier":39082,"Nitsua":3048752,"OMA":797834,"El Michels Affair":922424,"Abstract Orchestra":3605151,"Butcher Brown":3647936,"Nujabes":824289,"Shing02":1374850,"Uyama Hiroto":3632201,"Substantial":258547,"Yusef Lateef":28141,"Bill Evans":27183,"Paul Motian":28950,"Gary Peacock":25995,"Miles Davis":6760,"Ahmad Jamal":37590,"George Coleman":47773,"Herbie Hancock":10118,"Ron Carter":35587,"Tony Williams":39447,"Keith Jarrett":11302,"Charlie Haden":37598,"Dewey Redman":64199,"Jan Garbarek":8893,"Don Cherry":24253,"Ornette Coleman":6082,"D'Angelo":42620,"Robert Glasper":27936,"Kendrick Lamar":617741,"Moses Boyd":3205784,"Nubya Garcia":2884575,"Joe Armon-Jones":2475667,"Theon Cross":2999609,"Binker Golding":2770457,"Shabaka Hutchings":898745,"Mansur Brown":2762954,"Alfa Mist":1380746,"Jamie Leeming":4290990,"Kaya Thomas-Dyke":2326334,"Ashley Henry":3020021,"Makaya McCraven":2098969,"Jeff Parker":475782,"Duke Ellington":7648,"Brad Mehldau":50712,"Alice Coltrane":37595,"Yussef Dayes":2762950,"Bill Evans Trio":34625,"Robert Glasper Experiment":126942,"Yussef Kamaal":2762949,"GoGo Penguin":2022480,"Sons of Kemet":1243335,"A Tribe Called Quest":139708,"上原ひろみ":694605,"454":4786658,"Sampha":1131690,"Chet Baker":462118,"Ivan Lins":41438,"Ringo Starr":43157,"Beck":37921,"José Feliciano":53290,"Itzhak Perlman":36227,"Willie Nelson":25050,"Floating Points":574593,"James Cotton":35728,"Gigi Masin":1746431,"Pharoah Sanders":38680,"Laura Nyro":148772,"Damian “Jr. Gong” Marley":4591081,"Gábor Szabó":38679,"Simple Minds":38508,"Ramsey Lewis":37591,"John Coltrane":26028,"Charles Mingus":14756,"The Dave Brubeck Quartet":49410,"haruka nakamura":3128734,"J Dilla":259051,"DJ OKAWARI,":1432020,"Louis Armstrong":46484,"King Oliver":31188,"Jelly Roll Morton":15083,"Sidney Bechet":24663,"Bix Beiderbecke":3722,"Original Dixieland Jass Band":46121,"Count Basie":3515,"Benny Goodman":9481,"Lester Young":26029,"Coleman Hawkins":29586,"Django Reinhardt":17608,"Art Tatum":24659,"Benny Carter":28107,"Artie Shaw":19251,"Glenn Miller":121063,"Charlie Parker":16173,"Dizzy Gillespie":9248,"Bud Powell":17035,"Thelonious Monk":2036,"Max Roach":17886,"Fats Navarro":28707,"Dexter Gordon":28098,"Sonny Stitt":26027,"Tadd Dameron":6637,"J.J. Johnson":31249,"Barry Harris":34623,"Gerry Mulligan":25078,"Dave Brubeck":4906,"Paul Desmond":35389,"Stan Getz & João Gilberto":35381,"Lennie Tristano":31420,"Lee Konitz":36832,"Art Pepper":558224,"Modern Jazz Quartet":931609,"Jimmy Giuffre":9306,"Art Blakey":35562,"Horace Silver":19370,"Clifford Brown":25123,"Sonny Rollins":35032,"Cannonball Adderley":35122,"Cannonball Adderley Quintet":35122,"Lee Morgan":34544,"Hank Mobley":34609,"Sonny Clark":36314,"Kenny Dorham":28099,"Donald Byrd":32906,"Wes Montgomery":35009,"Benny Golson":28087,"Freddie Hubbard":36315,"Wayne Shorter":31729,"McCoy Tyner":35031,"Joe Henderson":34574,"George Russell":18306,"Bobby Hutcherson":35191,"Grant Green":34546,"Kenny Garrett":54501,"Cecil Taylor":36672,"Albert Ayler":39761,"Eric Dolphy":27749,"Archie Shepp":28406,"Sun Ra":20169,"Art Ensemble of Chicago":37623,"Anthony Braxton":4763,"Paul Bley":27748,"Andrew Hill":115618,"Jimmy Smith":34543,"Lou Donaldson":34548,"Stanley Turrentine":35589,"Les McCann & Eddie Harris":44134,"Eddie Harris":50707,"Jack McDuff":50953,"Dr. Lonnie Smith":62670,"Charles Earland":42618,"Bobby Timmons":35037,"Lonnie Liston Smith":124612,"Gary Bartz":35195,"Doug Carn":204459,"Charles Tolliver":466646,"Weather Report":148744,"Return to Forever":39355,"Mahavishnu Orchestra":160833,"Jaco Pastorius":42234,"Pat Metheny Group":50729,"George Benson":37588,"Stanley Clarke":34614,"Billy Cobham":42253,"Grover Washington, Jr.":154055,"Bob James":11257,"John Scofield":35377,"Michael Brecker":39346,"Eberhard Weber":38654,"Tomasz Stańko":50751,"Esbjörn Svensson Trio":460801,"John Surman":20180,"Kenny Wheeler":21929,"Bobo Stenson":35327,"Michel Petrucciani":38178,"Wynton Marsalis":14141,"Branford Marsalis":148753,"Roy Hargrove":39375,"Joshua Redman":261356,"Geri Allen":44983,"Mulgrew Miller":74801,"Terence Blanchard":35601,"Christian McBride":39076,"Nicholas Payton":39405,"Cyrus Chestnut":305438,"Kamasi Washington":1591421,"Brian Blade":43737,"Ambrose Akinmusire":572695,"Vijay Iyer":196615,"Mary Halvorson":335244,"Christian Scott":53878,"Jason Moran":36840,"Esperanza Spalding":23346,"Joel Ross":814757,"Immanuel Wilkins":4355391,"Ezra Collective":3431792,"The Comet Is Coming":2424602,"Emma-Jean Thackray":3496632,"Matthew Halsall":1454498,"Toshiko Akiyoshi":2375,"Sadao Watanabe":53812,"Terumasa Hino":958905,"Masabumi Kikuchi":31752,"Tsuyoshi Yamamoto":252977,"Otomo Yoshihide":694549,"Billie Holiday":22720,"Ella Fitzgerald & Louis Armstrong":24811,"Sarah Vaughan":26690,"Nina Simone":25046,"Helen Merrill":37692,"Carmen McRae":35926,"Betty Carter":39442,"Johnny Hartman":35052,"Cassandra Wilson":34532,"Norah Jones":34525,"Gregory Porter":725956,"Cécile McLorin Salvant":1084896,"Guru":41427,"Digable Planets":43345,"Madlib":435725,"The Roots":50245,"The Tony Williams Lifetime":39447,"Soft Machine":71492,"Frank Zappa":22424,"Steely Dan":71928,"Jeff Beck":56333,"Blood, Sweat & Tears":158246,"The Bad Plus":50826,"Snarky Puppy":2177488,"Donny McCaslin":64174,"Roy Ayers Ubiquity":34886,"The Crusaders":39391,"Medeski Martin & Wood":35213,"Marcus Miller":42232,"Antônio Carlos Jobim":11406,"Charlie Byrd":5127,"Sérgio Mendes":14531,"Airto Moreira":70981,"Azymuth":70985,"Egberto Gismonti":9303,"Eliane Elias":35612,"Machito":25651,"Mongo Santamaría":23549,"Cal Tjader":35391,"Irakere":44136,"Chucho Valdés":44137,"Gonzalo Rubalcaba":36313,"Danilo Pérez":39395,"Eddie Palmieri":23545,"Jacques Loussier Trio":13536,"Uri Caine":5165,"Claude Bolling":4407,"St Germain":38237,"Nils Petter Molvær":35322,"Bugge Wesseltoft":35025,"The Cinematic Orchestra":291271,"Flying Lotus":291266,"BADBADNOTGOOD":744791,"Portico Quartet":120604,"Shakti":159945,"Zakir Hussain":41324,"Trilok Gurtu":40171,"Charles Lloyd":36839,"Mulatu Astatke":53240,"Abdullah Ibrahim":52795,"Hugh Masekela":37600,"Tony Allen":40699,"Randy Weston":27206,"Manu Dibango":27182,"Kokoroko":2999638,"Bill Frisell":8629,"Pat Metheny":14616,"Joni Mitchell":35384,"Van Morrison":25039,"Julian Lage":111658,"Chick Corea":6251,"Chano Domínguez":69557,"Biréli Lagrène":42732,"The Rosenberg Trio":43504,"Red Garland":40578,"Gene Ammons":31376,"Hampton Hawes":39059,"Shelly Manne & His Friends":13994,"Barney Kessel":39187,"Oscar Peterson Trio":16541,"Roland Kirk":31568,"Oliver Nelson":15398,"Milt Jackson":26026,"Deodato":148749,"Jim Hall":36810,"Clifford Jordan Quartet":34981,"Gil Scott-Heron & Brian Jackson":148745,"Stanley Cowell":38182,"Maisha":3431791,"Jaimie Branch":646014,"Angel Bat Dawid":4533927,"Erykah Badu":37926,"Jack DeJohnette":35320,"Q‐Tip":67236,"Joshua Idehen":803335,"Terri Walker":437487,"Nat Adderley":35005,"Brian Jackson":204460,"João Gilberto":38684,"Oscar Peterson":16541,"Kenny Burrell":35583,"Johnny Griffin":35013,"Vince Guaraldi Trio":56588,"Erroll Garner":187721,"Clifford Brown & Max Roach":557078,"Us3":41543,"Marshall Allen":466618,"Nat King Cole":29674,"Quincy Jones":39098,"Bobby McFerrin":36509,"Billy Joel":11412,"Lou Reed":31779,"David Bowie":38326,"Stevie Wonder":22195,"Tony Bennett":27329,"Justin Hurwitz":2001308,"Julie London":34537,"Charlie Christian":47149,"Dorothy Ashby":39770,"Eva Cassidy":174395,"Frank Sinatra":23015,"Fred Astaire":22730,"Gary Burton":38179,"Jan Garbarek Group":50748,"June Christy":24805,"Larry Young":36529,"Mal Waldron":37625,"Marcin Wasilewski Trio":38612,"Moondog":65953,"Richard “Groove” Holmes":35204,"Shelly Manne":13994,"Steve Lacy":37624,"Tal Farlow":39410,"Ben Webster":31419,"Ben Webster encounters Coleman Hawkins":31419,"Tommy Flanagan":43733,"Toots Thielemans":39175,"Herbie Mann":38690,"Anita O’Day":24783,"Horace Parlan":40706,"Oscar Pettiford":28876,"Pepper Adams":28089,"Grachan Moncur III":39830,"Buddy DeFranco":46513,"Jean‐Luc Ponty":36324,"Shirley Scott":35401,"渡辺貞夫":53812,"山本剛トリオ":253016,"Billy Eckstine":31391,"Laurindo Almeida":2566,"Brandee Younger":511458,"Kronos Quartet":163624,"Bob Brookmeyer":22680,"Jack Teagarden":24599,"Hiromi":694605,"Hiromi & Edmar Castaneda":694605,"Hiromi feat. Sonicwonder":694605,"Hiromi’s Sonicbloom":694605,"Hiromi’s Sonicwonder":694605,"上原ひろみ ザ・トリオ・プロジェクト":694605,"上原ひろみ ザ・ピアノ・クインテット":694605,"The Jimmy Giuffre 3":9306,"秋吉敏子＝ルー・タバキン・ビッグバンド":2375};
