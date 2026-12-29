@@ -434,7 +434,7 @@ window.QALBUM={
 'b248d212-aace-3c3e-a23d-e13aaac1f87a':'tr097unrzq42a', // Getz/Gilberto
 'ba062f3e-1d0c-37f2-b9f3-5a8e20c5ad45':'a4fusv7v0iahb', // Jazz Samba
 '650b366c-c135-418d-8edc-54482c44cf58':'tf0y8cwtdq8ya', // After Bach
-'966fede2-31b2-3b6a-ab50-4a650d3bb97d':'0871444819295', // Sketches of Spain
+'966fede2-31b2-3b6a-ab50-4a650d3bb97d':'0886446473093', // Sketches of Spain
 '16297acb-896e-48e4-8390-f9ca95c4f0d9':'5060421565873', // IV
 'a1d4a471-bae9-4d0c-82d5-751ce37a5793':'0801061025632', // You're Dead!
 'f0838fc2-7e83-4bde-9196-13b80d043c70':'epdjnv9mvwpva', // The Source
@@ -447,7 +447,7 @@ window.QALBUM={
 '039f2ae4-36dd-3608-9103-67ce7f6c9288':'0603497907120', // Hejira
 '9d0ba007-2eaf-3764-894c-a74e77b49846':'0073145433032', // My Spanish Heart
 '48070ee2-1865-3b11-ba36-360b1453a37a':'0060253742091', // The Black Saint and the Sinner Lady
-'2e52bd6a-53e6-325c-925b-19eaa449db44':'nybcg4sruqxsh', // Metaphorical Music
+'2e52bd6a-53e6-325c-925b-19eaa449db44':'gnfye4mota53a', // Metaphorical Music
 '794ec2de-07e4-3773-84c2-9d807678746f':'0060254730153', // Standards, Vol. 1
 '2976c1d9-55fc-3a4a-913c-f117e4436df5':'0060254730109', // The Survivors’ Suite
 'bc90068b-1a16-499e-a2aa-4bd2333835ff':'0060252789555', // Sunrise
@@ -459,7 +459,7 @@ window.QALBUM={
 '12349ce8-2087-3d16-93da-70cd65621774':'0060253764852', // Blue Train
 'afb1433e-c8b6-3924-8798-c494a3040346':'0088807239046', // Relaxin’ With the Miles Davis Quintet
 'f8718b6e-ba89-3341-8f87-a7ac479dbf3f':'apcyn38sxac5z', // Soultrane
-'9ce4b9ee-9ad4-3deb-95a4-4cb4e68c145e':'gbcorhi3jvtvb', // Night Train
+'9ce4b9ee-9ad4-3deb-95a4-4cb4e68c145e':'jq1bm1xi9c6lc', // Night Train
 '3678d699-0529-42e5-ac40-5bda433a9732':'cz8l32v1lj29a', // The Cat
 '2e0a64d0-4788-3951-abac-7c42f53fca6f':'0088807201473', // Way Out West
 '46fa76ea-8bed-3f13-808b-ac313db502b8':'mwlvxs29j1llb', // Return to Forever
@@ -474,12 +474,12 @@ window.QALBUM={
 '2fd0a042-8c07-3c57-9189-d158e0c1cde1':'wg1hlqh942cyc', // COWBOY BEBOP
 '8ed94489-830c-3a86-9772-f9a84354ff43':'0077778088356', // Hand on the Torch
 'b481d115-5b42-316b-a525-c669c762c73b':'0060253782158', // Takin' Off
-'b6e1a652-1378-4e67-9104-04e458e7d2a4':'fxpp53abogg2a', // Ella in Berlin: Mack the Knife
+'b6e1a652-1378-4e67-9104-04e458e7d2a4':'usjebyebewtlb', // Ella in Berlin: Mack the Knife
 '7cca3eb7-a3ff-3f37-a5c7-674e69c48fb3':'0073145580772', // Contrasts
 '72641bf6-4da9-3cbc-8a11-2e4f03b571ec':'0886445315936', // Concert by the Sea
 'c5bfc8df-ca3a-3cd1-a8b7-b453e023a84c':'po8isu85cyvoc', // Ascenseur pour l'échafaud
 '77cf47ba-58cd-3f3d-a5f9-79bf89860421':'0060249801092', // A Love Supreme
-'2d7b07d9-9cf4-4ef1-8033-668bd98e9da1':'uxnt4u52ggcnb', // Both Directions at Once: The Lost Album
+'2d7b07d9-9cf4-4ef1-8033-668bd98e9da1':'l9ox0qzoqcowb', // Both Directions at Once: The Lost Album
 '392e7fcf-5ae9-37f6-b8c9-57901cfbee1f':'0088807232326', // Waltz for Debby
 '8e98c716-6fb8-3dc2-aea6-2be48f804e6d':'0828765247221', // The Bridge
 'b6b1c43f-71be-4865-8472-3a55a1d9fb9b':'0088807234199', // A Charlie Brown Christmas
@@ -508,12 +508,12 @@ window.QALBUM={
 'da30d0aa-1dff-34dc-be23-16b789c6d637':'0002894453692', // Officium
 'ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f':'0060253780968', // Songs in the Key of Life
 '6c8345df-f822-33af-b64a-eff2e46941b9':'0886445151930', // Transformer
-'fdbc4f51-817d-33ab-af9f-4bcc22286932':'vjz28nmtcuyua', // Tattoo You
-'7815e9a2-4a1c-4bf3-b8d3-48a794090218':'0060253797223', // Cheek to Cheek
+'fdbc4f51-817d-33ab-af9f-4bcc22286932':'0060252717463', // Tattoo You
+'7815e9a2-4a1c-4bf3-b8d3-48a794090218':'0060254701173', // Cheek to Cheek
 '9cedba59-9bfe-36bd-81fc-bed263ddfd62':'hsjcwbef5m9ca', // The Christmas Song
 'c00632c9-c7fd-3b30-b982-f345750b7615':'0060253775803', // Big Band Bossa Nova
 '74cd52d0-d51e-3915-991b-56ea216ca79c':'0060254786527', // Live at Birdland
-'eab35e92-f601-37b6-a94b-a31e6dfc1185':'0060254786544', // Crescent
+'eab35e92-f601-37b6-a94b-a31e6dfc1185':'0060251764902', // Crescent
 '0a8e97fd-457c-30bc-938a-2fba79cb04e7':'rx2gtsiik9hjb', // At the Pershing: But Not for Me
 'dcc0d723-e27f-36e8-8438-dbbde7eb9a67':'r0bzf5he9i8pb', // Ella Fitzgerald Sings the Cole Porter Song Book
 'bd0ad2df-0cb0-33e5-8619-fcee0dc0502a':'0060253742097', // Light as a Feather
@@ -539,7 +539,7 @@ window.QALBUM={
 'ec33b3fb-1d60-3c15-8990-7aa49e0844f0':'0060253742082', // Ballads
 'dcb10e95-ce52-3b1d-9ad6-6189150ef8c0':'0060254706458', // A Night at Birdland, Volume 1
 'c4d4589f-c6d0-31d1-a9cd-38e31e7cfa70':'0081227535766', // Pithecanthropus Erectus
-'89896a3e-e309-3ed3-a1a9-36be29ae76b0':'5099708520328', // Milestones
+'89896a3e-e309-3ed3-a1a9-36be29ae76b0':'0886444333931', // Milestones
 'c6079d41-b3cb-46ea-8d8d-22174773064a':'0060254729235', // The Scene Changes: The Amazing Bud Powell, Volume 5
 '34887975-3564-3094-831f-2476fe3b64e9':'0724353213657', // The Amazing Bud Powell
 '6be80fcf-438f-3d0a-b0e3-4834697f28e4':'0088807235192', // Groovy
@@ -586,14 +586,14 @@ window.QALBUM={
 '4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c':'0060253764795', // Genius of Modern Music, Volume 1
 '07dfbfba-dc70-4e4b-9791-9eaf61a0aaba':'zmtamypiaoojb', // Thelonious Himself
 '89db6d14-c815-3521-ab86-47ed49777e54':'0088807237336', // The Wes Montgomery Trio
-'957ecf93-f184-3378-959b-c19cc8f947ec':'ndvcf1gf3pthb', // Clap Hands, Here Comes Charlie!
+'957ecf93-f184-3378-959b-c19cc8f947ec':'gnf1yffqsjaic', // Clap Hands, Here Comes Charlie!
 '8bfbf392-a966-3db4-845c-63c6e6acdc98':'0886444331401', // Round Midnight
 'dc4436dd-53d9-3721-ab47-444405978f33':'5099996519356', // The Best of Sidney Bechet（1939年の録音が入った Triple Best Of）
 '70f3e516-4e76-3dc5-a261-e6c5cd6d71a1':'0886446473086', // Porgy and Bess (Miles Davis)
 '95a6a9de-094e-3234-bca2-b7a6918b1d95':'gzd2qzzlasklc', // Porgy & Bess（The Complete Ella and Louis on Verve）
 'a119e23e-6007-3c8a-82f6-1654a0cacecd':'iz3q10mxcelmc', // My Name Is Albert Ayler
 '02de8887-e93b-3ea6-8b6d-de072a159bba':'0074646578421', // Cheap Thrills
-'249a47f5-45ec-3789-afae-bf06cddfa20a':'0884977753288', // Time Further Out
+'249a47f5-45ec-3789-afae-bf06cddfa20a':'bq31czp9wf94b', // Time Further Out
 '8e921fc1-a775-3875-9f0e-55260c5f835e':'0081227520861', // Free Jazz
 '7578abc5-2d7e-32fb-8a2c-681a8ffe5c9a':'0002521891792', // Falling in Love with Jazz
 'f17eb6cd-d1ef-3e2f-94a9-06e286368245':'dhovftlruitga', // Out There
@@ -716,3 +716,5 @@ window.QALBUM={
 'b0757053-4889-3da9-bf28-6de5f2ef8307':'0004228396222', // Keith Jarrett Goldberg Variations
 'ac9a0157-831d-40f9-b1ca-265497b0e7f0':'0060254714839', // Keith Jarrett Hamburg ’72
 };
+/* 直接開いてよい番号（work/tools/qok.py で作る） */
+window.QOK=new Set("0002521801372 0002521860842 0002894453692 0004228174362 0004228250152 0004228273372 0004228277472 0004228291192 0004228373422 0004228373612 0004228391732 0004228396182 0004228396222 0004228430282 0004228471352 0004400140052 0004400383172 0007674290462 0060249801092 0060249869818 0060251737326 0060251764902 0060252702352 0060252717463 0060252733485 0060252766370 0060253742082 0060253742097 0060253744478 0060253744600 0060253744637 0060253756705 0060253764795 0060253764808 0060253764832 0060253764835 0060253764843 0060253764848 0060253764850 0060253764852 0060253775803 0060253780526 0060253780968 0060253780988 0060253782158 0060254701173 0060254707654 0060254729235 0060254730153 0060254731380 0060254786527 0060255710015 0060256726277 0072064247082 0073145177202 0073145217172 0073145372682 0073145399552 0073145438162 0073145479492 0074644046120 0074644679922 0074646398029 0074646510827 0074646512326 0074646578421 0074646596227 0074646938423 0077774805957 0077778088356 0081227520861 0081227535766 0088807201473 0088807230511 0088807230678 0088807232326 0088807234199 0088807235279 0088807237336 0088807238250 0088807239039 0090266851522 0090266869022 0093624679165 0603497894864 0603497936106 0603497942510 0603497980888 0696998655621 0724349532953 0724349900257 0724353213657 0724382323457 0827969359327 0828765247221 0828766014228 0886443373259 0886443874428 0886444331401 0886444333931 0886445007398 0886445151930 0886446473093 0888880074003 0888880098863 3700368401774 5099750602522 5099996519356 apcyn38sxac5z ax30n4cxsnrpb bq31czp9wf94b do25iv453fxia dor3uvl81iqrb eb1ly1gr3qzrb evujmarwib7gb ezqkv61u4kqbc fghwjh4d48dca g37qx38c25u5b gnf1yffqsjaic gnfye4mota53a gzd2qzzlasklc h5yat2f0mldgb hfw7alw2uxbtb hqswk3sspri1a hsjcwbef5m9ca ifw2i5qpwug8b iz3q10mxcelmc jj6xk81lekvkc jq1bm1xi9c6lc k22b087rs1f0b l9ox0qzoqcowb ljjwnn7g91sca ltpjhbk48gw0b m44q289u7ewib ne3xqww8gi33a niqxjqjhqbf5a p16a9t398ppdc pmwwbfqyv58ic po8isu85cyvoc q3f0go2f3evvc q6tp03zz0ysja qlrsn75jfkoua r7iltcikxdp8b r9zuaoxlporpb rciekf0l9vznc rfwy0akjr4y4a rx2gtsiik9hjb ryhxpc8yd2lta s5qtybfbb0zta s7qkl5qslns7a sp13gs5jtnl0b tr097unrzq42a um2ewvxtvrz1b usjebyebewtlb vzdfowz2uikcc w13y2b5td69eb wg1hlqh942cyc wgxlq4u72t80a wmns77489xrcb xxh2tua3utdab xy0sefue0u1xc y2p1c72gb3agc yh28to3cdg6ac yjbx049y0dy4a yl7t2idv3v15a z48u4lurs4deb z4abae2nkdi8a zc6jkg2yw7upc zmtamypiaoojb zsn8x11syn7xc".split(" "));
