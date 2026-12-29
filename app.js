@@ -501,7 +501,8 @@ function live(kind,id,draw,seen){const me=++turn,alive=()=>me===turn;note='';let
  L.drop();sim=null;tapped=false;redraw=paint;again=null;
  if(kind==='person'){again=()=>{sim={};paint();const s=sim;L.similar(id,alive,x=>{if(alive()){s.d=x;paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){s.err=1;if(s.d)s.d={...s.d,g:s.d.g||0};paint()}})};again()}else paint();
  L[kind](id,alive,d=>{if(!alive())return;cur=d;note='';if(first&&(kind!=='person'||nm(id,d.n))){first=0;seen(d)}paint()},()=>{if(alive()&&!note){note='<p class="load" role="status">MusicBrainzが混み合っています。もう少しお待ちください</p>';paint()}}).catch(e=>{if(alive()&&!(e instanceof L.Gone)){note=FAIL;paint()}})}
-const FOOT='<footer class="foot">JAZZ ATLAS（仮称）の試作版です。<a href="#about">情報の出どころ</a></footer>';
+/* いま読み込んでいる版。index.html の ?v= から取るので、番号をここに書かなくてよい */
+const VER=(/[?]v=(\d+)/.exec($('script[src*="app.js"]')?.src||'')||[])[1]||'',FOOT=`<footer class="foot">JAZZ ATLAS（仮称）の試作版です。<a href="#about">情報の出どころ</a>${VER?`<br>バージョン：v${VER}`:''}</footer>`;
 const UU=/^[0-9a-f]{8}-[0-9a-f-]{27}$/;
 function go(){vOff();const h=location.hash.slice(1)||'home',[k,...rest]=h.split('-');let id=rest.join('-'),t='JAZZ ATLAS 試作';turn++;redraw=again=wkk=lk=null;L.drop();scrollTo(0,0);
  if(!['p','r','read'].includes(k)){tvO=null;tvB=tvn=-1}
