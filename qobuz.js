@@ -670,4 +670,45 @@ window.QALBUM={
 '8488b996-5438-31cc-8b39-c66ab1f4530c':'0828766014228', // Bing Crosby Bing With a Beat
 'c52e64dd-8376-4368-9b4c-04412bd33dee':'ec8gxvdqlikzb', // Bing Crosby Bing Sings Whilst Bregman Swings
 'de4dfc70-cf26-37dc-a6d0-5ab56e7fa338':'pmwwbfqyv58ic', // Bing Crosby Bing & Satchmo
+'e64d5bbe-7494-3634-ac11-a4ac06b37144':'0004228277472', // Keith Jarrett Solo Concerts: Bremen/Lausanne
+'84893687-41c9-48f0-b76e-630fa9a292bb':'0060252776645', // Keith Jarrett Rio
+'5553fc5c-477a-3701-9745-1a7e7ca82a57':'0060249869818', // Keith Jarrett Radiance
+'e9daa13f-3d75-3b98-baed-8f45986badf8':'0073145134372', // Keith Jarrett Vienna Concert
+'4a055da3-1626-3840-9ffc-5ef55928f4f0':'0004228391732', // Keith Jarrett Paris Concert
+'05020f18-7389-454a-9348-8dd0e1c2b68b':'0060252733485', // Keith Jarrett Jasmine
+'3f9b64ca-d3d2-4350-95d0-952bfb207551':'0060253780526', // Keith Jarrett Last Dance
+'3e6a1e73-6e91-3e47-8f3c-074e505aff01':'0073145438162', // Keith Jarrett Whisper Not
+'656e8ab7-3ac7-4aa4-b891-a600d5f43c65':'z48u4lurs4deb', // Keith Jarrett Bordeaux Concert
+'52ca368a-a71f-3627-b65c-0b4055857d20':'0073145372682', // Keith Jarrett La Scala
+'a8cde19e-6cf8-3eec-b043-8d012aa4fecc':'0004228291192', // Keith Jarrett Nude Ants
+'bafc9193-616e-3718-9909-0ef5678b3692':'0004228373612', // Keith Jarrett Personal Mountains
+'75832078-4350-3e99-bfb6-c2c914574014':'0060254708942', // Keith Jarrett Arbour Zena
+'205aaf21-be0c-312b-aa95-431ef9277c9c':'0060254730133', // Keith Jarrett Belonging
+'218aafd2-1c0a-4378-81b7-2bae9ac38d73':'rfwy0akjr4y4a', // Keith Jarrett The Old Country: More From the Deer Head Inn
+'3f1c8b95-09ce-376e-afb2-324b3b99d51b':'0073145177202', // Keith Jarrett At the Deer Head Inn
+'1fc26879-3765-3408-b89a-b7686b1c6e44':'0060252702352', // Keith Jarrett Treasure Island
+'d14ac8ec-388f-3c48-92fe-43e2b35bb897':'0060254731380', // Keith Jarrett Fort Yawuh
+'c045faf4-175e-3272-b996-096cf2a86911':'0073145399552', // Keith Jarrett Tokyo ’96
+'886a2598-71e6-3e39-a255-2282cd88a48a':'0060256726277', // Keith Jarrett Always Let Me Go: Live in Tokyo
+'d76ffde6-7deb-3c2a-8373-c1158ae58efb':'0060251774447', // Keith Jarrett Yesterdays
+'1108c5ac-fe35-39b9-a275-42cce397e36d':'0004400140052', // Keith Jarrett Inside Out
+'3d857781-8db4-3283-b046-ef3c04b4f850':'0603497980888', // Keith Jarrett Restoration Ruin
+'58ee14a1-caf7-3152-a370-45b45eee999c':'0004400383172', // Keith Jarrett Up for It
+'cf9a0c0a-d913-3547-9d07-6a93f150ec08':'0060251737326', // Keith Jarrett My Foolish Heart: Live at Montreux
+'f7ba671c-082a-48e2-ba84-7c986f410dd6':'y4659o94otxyb', // Keith Jarrett After the Fall
+'3c165b2e-4716-3843-b544-7b8223e4de90':'0004228174362', // Keith Jarrett Changes
+'a994ec2b-1552-3ce3-9b5a-066075a141a1':'0004228250152', // Keith Jarrett Standards, Vol. 2
+'56fed9a1-ec8b-37a3-9629-f2d8bf4ff041':'0073145217172', // Keith Jarrett Standards in Norway
+'3697a2df-0d93-3daf-9604-3e47a493be0e':'0004228373422', // Keith Jarrett Dark Intervals
+'226d59c5-c127-3aee-abab-b5687deacf2d':'0004228273372', // Keith Jarrett Staircase
+'6e07bc91-7af9-3139-9d49-3a0ee317d330':'0007674290462', // Keith Jarrett Death and the Flower
+'884cd772-2368-4070-951a-9fcd30fbc307':'xt345idem5zyc', // Keith Jarrett La Fenice
+'1bfb266c-c130-485b-941d-a2a77ebde5da':'0060255702468', // Keith Jarrett A Multitude of Angels
+'38b82833-997b-4fce-89a3-51e858dea4f9':'0060254721228', // Keith Jarrett Creation
+'d45d17ce-c2f7-459d-a88d-60330ee8a485':'ltpjhbk48gw0b', // Keith Jarrett Budapest Concert
+'9a8c67d2-388b-41cf-a7d8-0051df2e311b':'wj634zp6iu3ob', // Keith Jarrett Munich 2016
+'83f8603a-78f4-4cdc-9b04-6eb512b55750':'0060252766370', // Keith Jarrett Somewhere
+'ff67b63e-1a9a-38ed-b399-2df09661817b':'0004228396182', // Keith Jarrett Changeless
+'492760bf-7bc4-4888-9550-b2c4d2b4662b':'0060253705570', // Keith Jarrett Sleeper: Tokyo, April 16, 1979
+'d12b0e77-eb78-3035-825d-ce1518e807c5':'0060254731397', // Keith Jarrett Mysteries
 };
