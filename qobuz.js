@@ -367,13 +367,13 @@ window.QALBUM={
 '764d0d9e-68b1-39fe-b1d1-eda104926777':'3610154682709', // Brilliant Corners
 '2b77fa1f-384d-3056-9491-91cb64a96eae':'0060253764804', // Go
 '00283f0e-27ed-3323-9e8e-79ddd6d5c506':'s5qtybfbb0zta', // Mulligan Meets Monk
-'a0aabd83-2341-335d-a0d6-e0ea609b0b3f':'xkamg22wp325a', // Chet Baker Sings
+'a0aabd83-2341-335d-a0d6-e0ea609b0b3f':'0724382323457', // Chet Baker Sings
 '903d5fe8-ab43-33b2-9411-6738af50de19':'0509996365215', // Birth of the Cool
-'cf29d6a2-a18a-3bb6-a861-495148baee1f':'ejqsir6q83o8a', // Saxophone Colossus
-'5dc7981a-c20f-361b-8365-ad677ba41b7a':'w6wn4xosgr8cb', // Art Pepper Meets the Rhythm Section
+'cf29d6a2-a18a-3bb6-a861-495148baee1f':'0088807235279', // Saxophone Colossus
+'5dc7981a-c20f-361b-8365-ad677ba41b7a':'y2p1c72gb3agc', // Art Pepper Meets the Rhythm Section
 'ba93a16f-97a6-3167-ba35-ddfccc75ceb7':'0002521860362', // The Incredible Jazz Guitar of Wes Montgomery
-'e809b0f3-5683-3248-b39a-e7ee8e86d2d9':'zd37uuw658erc', // Moanin'
-'495c22f5-90b3-3e87-8be1-2c55aef3ed82':'t9tywhij3q4kc', // Somethin' Else
+'e809b0f3-5683-3248-b39a-e7ee8e86d2d9':'0060253764808', // Moanin'
+'495c22f5-90b3-3e87-8be1-2c55aef3ed82':'0724349532953', // Somethin' Else
 '9b39d156-2eb2-3cb9-b1f9-c3d7c9fb726e':'0060253764801', // Soul Station
 '79a8fca9-2678-3c9c-a18f-b6f715d2375d':'qlrsn75jfkoua', // Sunday at the Village Vanguard
 '8e8a594f-2175-38c7-a871-abb68ec363e7':'5099749522428', // Kind of Blue
@@ -384,7 +384,7 @@ window.QALBUM={
 'c60ca1d0-366c-315b-a15d-62100981795b':'0060254714896', // Complete Communion
 '10bb15b0-2d55-369a-90c3-a5131406ac9e':'fr59z5iyjs9rc', // Back at the Chicken Shack
 '54abe394-dfae-3f4b-9975-65e17b7c2b6f':'0886443461420', // School Days
-'90059646-f8d5-3f1a-8315-0e511cae7f7f':'xyc2pbcfv0uwc', // Eastern Sounds
+'90059646-f8d5-3f1a-8315-0e511cae7f7f':'xxh2tua3utdab', // Eastern Sounds
 '346b2263-a899-3d3e-8b08-84efe58dfe10':'0074646497722', // Jaco Pastorius
 'f1753c0a-50be-3591-8cbb-6848142e055f':'0074646510827', // Heavy Weather
 '1f5694c1-300e-3b48-84df-fd862272f06d':'0081227690861', // Breezin'
@@ -456,12 +456,12 @@ window.QALBUM={
 'b60a80b9-5077-38f7-92df-fda49d5a73f5':'0060254730118', // My Song
 'eb84987d-15bd-3f69-bcd0-a0804c9d1130':'j44jtqyibxu1a', // Nefertiti
 'eb0c85b1-d16f-39d2-9c24-f9f2bdc006a4':'0730003304026', // Inspiration Information, Volume 3
-'12349ce8-2087-3d16-93da-70cd65621774':'gqfzhpttf1nya', // Blue Train
+'12349ce8-2087-3d16-93da-70cd65621774':'0060253764852', // Blue Train
 'afb1433e-c8b6-3924-8798-c494a3040346':'0088807239046', // Relaxin’ With the Miles Davis Quintet
 'f8718b6e-ba89-3341-8f87-a7ac479dbf3f':'apcyn38sxac5z', // Soultrane
 '9ce4b9ee-9ad4-3deb-95a4-4cb4e68c145e':'gbcorhi3jvtvb', // Night Train
 '3678d699-0529-42e5-ac40-5bda433a9732':'cz8l32v1lj29a', // The Cat
-'2e0a64d0-4788-3951-abac-7c42f53fca6f':'zm4xqoe1mcpib', // Way Out West
+'2e0a64d0-4788-3951-abac-7c42f53fca6f':'0088807201473', // Way Out West
 '46fa76ea-8bed-3f13-808b-ac313db502b8':'mwlvxs29j1llb', // Return to Forever
 '68f00cab-90fb-3d31-9b9e-db974476e87e':'0074646512920', // Prelude
 '58a66044-fe3b-3b04-98b0-b955c24a2f62':'0603497899562', // Blues & Roots
@@ -482,7 +482,7 @@ window.QALBUM={
 '2d7b07d9-9cf4-4ef1-8033-668bd98e9da1':'uxnt4u52ggcnb', // Both Directions at Once: The Lost Album
 '392e7fcf-5ae9-37f6-b8c9-57901cfbee1f':'0088807232326', // Waltz for Debby
 '8e98c716-6fb8-3dc2-aea6-2be48f804e6d':'0828765247221', // The Bridge
-'b6b1c43f-71be-4865-8472-3a55a1d9fb9b':'qkg1qe754htsc', // A Charlie Brown Christmas
+'b6b1c43f-71be-4865-8472-3a55a1d9fb9b':'0088807234199', // A Charlie Brown Christmas
 'c94229ca-d72e-3c32-b6ab-824ac68c2d4a':'op5gcv17hiuoc', // Jazz Impressions of A Boy Named Charlie Brown
 '4fa9c671-93e7-391e-aa7c-8f9df536bcf7':'z4abae2nkdi8a', // The Complete Savoy & Dial Master Takes
 '29cd2950-3d0f-3367-a2a7-25acf89ca2cf':'cqnizhlwddy1b', // Sarah Vaughan
@@ -547,7 +547,7 @@ window.QALBUM={
 '5fd8134c-ff96-3f48-a0a7-952a1e00e78e':'0724349900257', // Song for My Father
 '1f9c2a56-fdb7-38f1-95e2-ea4e7d946de8':'r9zuaoxlporpb', // Smokin’ at the Half Note
 '6a8ec885-544e-3b31-859a-a73289a01421':'maw7ul1wqbpoa', // Ella and Louis
-'35cb5391-a144-31e9-853b-4728b9b2a511':'gn5rc0sl9beya', // A Night at the Village Vanguard
+'35cb5391-a144-31e9-853b-4728b9b2a511':'0060253764709', // A Night at the Village Vanguard
 'cf7bc239-a3ba-3d87-80e5-261f750cb560':'0886445099942', // Lady in Satin
 'd986aa1d-42d2-308a-a54b-d0339339ae01':'5099706514329', // The Famous 1938 Carnegie Hall Jazz Concert
 'bc6c2573-bc7d-346a-8880-0e34b8fb7e50':'0060253764848', // Out to Lunch!
@@ -625,9 +625,9 @@ window.QALBUM={
 '7fcbc3cb-be2f-4700-9aad-a629100532bf':'ifw2i5qpwug8b', // Spiritual State
 'f4a2bb45-6cc4-43a3-b501-84f9368e2759':'ezqkv61u4kqbc', // Kei Nishikori meets Nujabes
 '63c29e2d-69d4-3b99-9658-9e2dcb20fa6c':'0060254747371', // Oscar Peterson We Get Requests
-'0cf4e31e-14a0-3c31-bcc3-9cad55817aac':'r3oo5yzg1anaa', // Bill Evans You Must Believe in Spring
+'0cf4e31e-14a0-3c31-bcc3-9cad55817aac':'yl7t2idv3v15a', // Bill Evans You Must Believe in Spring
 'b19867c3-1f7d-313a-880f-d91005417a07':'gyhp6cbwh38ra', // McCoy Tyner Inception
-'298f7876-03be-3897-b4ac-86eb95607594':'onz0ge7oewoeb', // Wynton Kelly Kelly Blue
+'298f7876-03be-3897-b4ac-86eb95607594':'0088807230511', // Wynton Kelly Kelly Blue
 '661b2434-1bc9-38e6-a660-1b63879eeb0a':'0060253744593', // Cassandra Wilson New Moon Daughter
 '9fba08cb-a667-349f-9996-b6c458958efb':'0060249863193', // Peggy Lee Black Coffee
 '2fa972a2-9165-3423-9ab1-38ed7b07e807':'v9bbko67jon7b', // Abbey Lincoln Abbey Is Blue
@@ -636,10 +636,10 @@ window.QALBUM={
 '04099e2a-3d89-331b-b447-5fddfee7a921':'n1iacthrlo91a', // Monica Zetterlund Waltz for Debby
 '8a5e1336-257c-3408-aa32-988b5a611897':'agqdfr0kp0kqb', // Anita O'Day Anita O'Day Sings the Winners
 '12421e82-3ca1-39c5-bbcf-bba54ba251e5':'psu0i5nhavvrb', // Frank Sinatra Songs for Swingin’ Lovers!
-'e248d5fe-fd96-3f46-9075-3cc01ecccee2':'tbgbdzivk71ia', // Chet Baker It Could Happen to You
+'e248d5fe-fd96-3f46-9075-3cc01ecccee2':'0088807232329', // Chet Baker It Could Happen to You
 '5a5d9938-38a9-3f32-b03b-8f14f62b880a':'mh85umogkddyc', // Frank Sinatra In the Wee Small Hours
 '6477da93-2286-4919-a898-031caa34c307':'5056124608474', // Miles Davis ’Round About Midnight
-'a2cec67f-9233-3587-b0f2-3e317d8f8e4a':'b83qawju3tz2b', // Tony Bennett The Tony Bennett / Bill Evans Album
+'a2cec67f-9233-3587-b0f2-3e317d8f8e4a':'0088807230177', // Tony Bennett The Tony Bennett / Bill Evans Album
 '2840ef0d-f8c2-39f6-8fba-92945ab78506':'0603497936236', // João Gilberto Amoroso
 '5d5c4086-d79a-4331-bce9-796513a06ecd':'0088807231314', // Kurt Elling Dedicated to You
 '0601549b-99d6-4443-8181-030922032e13':'0060253795818', // José James No Beginning No End
@@ -657,7 +657,7 @@ window.QALBUM={
 '5925a825-8e0e-3f35-a238-8f77db7229dd':'mmbma301dpa4b', // Gerry Mulligan Night Lights
 '5148324e-104c-3151-8f0a-b2981f15d37c':'0088807239036', // Kenny Burrell Kenny Burrell & John Coltrane
 '88861537-d884-370c-800d-7b4a7aed782c':'0060253764832', // Kenny Burrell Midnight Blue
-'bb4014c9-b248-3eaa-8fea-8610e656f851':'gv2iojmkthooa', // Joe Pass Virtuoso
+'bb4014c9-b248-3eaa-8fea-8610e656f851':'0088807231990', // Joe Pass Virtuoso
 '1bd39aae-4a62-3f64-abaf-29501ecc7f3d':'rg7z9k8b0ci4b', // Ron Carter Where?
 '05f67354-f25c-3987-9f89-062445e95c29':'0886445881196', // Ron Carter Spanish Blue
 'c7d8088c-1b62-35b8-a3d9-3e46b2b56b0d':'0603497933907', // Jaco Pastorius Word of Mouth
