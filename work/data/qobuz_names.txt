@@ -1,0 +1,47 @@
+# Qobuzの人の番号と名前（タブ区切り）。別の書き方の名義など
+47149	Charlie Christian
+39770	Dorothy Ashby
+174395	Eva Cassidy
+23015	Frank Sinatra
+22730	Fred Astaire
+38179	Gary Burton
+50748	Jan Garbarek Group
+24805	June Christy
+36529	Larry Young
+37625	Mal Waldron
+38612	Marcin Wasilewski Trio
+65953	Moondog
+35204	Richard “Groove” Holmes
+13994	Shelly Manne
+37624	Steve Lacy
+39410	Tal Farlow
+31419	Ben Webster
+31419	Ben Webster encounters Coleman Hawkins
+43733	Tommy Flanagan
+39175	Toots Thielemans
+38690	Herbie Mann
+24783	Anita O’Day
+40706	Horace Parlan
+28876	Oscar Pettiford
+28089	Pepper Adams
+39830	Grachan Moncur III
+46513	Buddy DeFranco
+36324	Jean‐Luc Ponty
+35401	Shirley Scott
+53812	渡辺貞夫
+253016	山本剛トリオ
+31391	Billy Eckstine
+2566	Laurindo Almeida
+511458	Brandee Younger
+163624	Kronos Quartet
+22680	Bob Brookmeyer
+24599	Jack Teagarden
+694605	Hiromi
+694605	Hiromi & Edmar Castaneda
+694605	Hiromi feat. Sonicwonder
+694605	Hiromi’s Sonicbloom
+694605	Hiromi’s Sonicwonder
+694605	上原ひろみ ザ・トリオ・プロジェクト
+694605	上原ひろみ ザ・ピアノ・クインテット
+9306	The Jimmy Giuffre 3
+2375	秋吉敏子＝ルー・タバキン・ビッグバンド
