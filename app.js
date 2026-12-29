@@ -399,6 +399,9 @@ function whence(id){const j=jump;jump=null;if(j&&j.to==='p-'+id){const[k,...q]=j
 function lgo(id){const me=lk=whence(id);if(!me?.a)return;const ok=()=>lk===me,up=()=>{if(ok())redraw?.()},desc=async()=>{for(const i of me.top||[])if(ok()&&!(i in me.w)){me.w[i]=null;L.wiki('album',i,ok).then(d=>{me.w[i]=d.t?d:null;if(d.t)up()}).catch(()=>{})}};
  L.peek('p-'+me.a).then(d=>{me.A=d;up()});L.peek('m-'+me.a).then(d=>{me.m=d;up()});
  L.link(me.a,id,ok,d=>{if(ok()){me.d=d;up();if(d.full)desc()}}).catch(e=>{if(ok()&&!(e instanceof L.Gone)){me.err=1;up();desc()}})}
+/* 「Luv(sic)」の6部作へのボタン。Nujabesの人のページ、アルバム、特集の、題名のすぐ下に出す（本人の希望） */
+const NUJA='1595addf-f76b-450a-a097-af852ff35f27',LUV={i:'5a1fb6e2-e71a-434c-b13b-1f7c6296874b',t:'Luv(sic) Hexalogy',by:'Nujabes feat. Shing02'},LUVF=new Set(['luvsic','nujabes-live','live-hiphop','nujabes-samples','after-nujabes']);
+const luvIn=(h,on)=>on?h.replace('</section>',()=>`</section><section class="band lvs" aria-label="Luv(sic)"><div class="in"><a href="#r-${LUV.i}" tabindex="-1" aria-hidden="true">${cov({mb:LUV.i,by:LUV.by,t:LUV.t})}</a><div><p class="lvt"><a href="#r-${LUV.i}">${LUV.t}</a></p><p class="sub">NujabesとShing02の「Luv(sic)」全6部を、1枚で聴けます。</p><div class="acts">${qbtn(LUV.i,LUV.by,LUV.t,'','alt')}${location.hash==='#t-luvsic'?'':'<a class="lvl" href="#t-luvsic">1部ずつ順番に聴く</a>'}</div></div></div></section>`):h;
 /* 最初に聴く1枚：手で選んだもの（FIRST）。無ければMusicBrainzの利用者の評価、それも無ければ最初のアルバム */
 function firstBox(id,N,d){const h=(window.FIRST||{})[id];let l=[],auto=0;
  if(h)l=h.map(([k,why])=>typeof k==='string'?{i:R[k].mb,r:k,t:R[k].t,y:R[k].y,by:R[k].by,c:R[k].c||[],q:R[k].q,why}:{...k,c:[],why});
@@ -508,13 +511,13 @@ function go(){vOff();const h=location.hash.slice(1)||'home',[k,...rest]=h.split(
  if(!['p','r','read'].includes(k)){tvO=null;tvB=tvn=-1}
  if(k!=='p'&&k!=='r'){st.trail=[];st.why={};jump=null;save()}
  if(k==='r'&&recOf[id])id=recOf[id];
- if(k==='r'&&UU.test(id)){curAl=[];wload('album',id);live('album',id,album,d=>{curAl=d.c;for(const [i] of d.c)if(!qid(i)&&!qaOf[i])L.peek('p-'+i).then(p=>{if(p?.qa){qaOf[i]=p.qa;redraw?.()}});const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`;if(wkk&&!wkk.name){wkk.name=by+' '+d.t;wput()}});nav(k,t);return}
- if(k==='p'&&UU.test(id)){lk=null;const kn=nm(id,seenN[id]);if(kn){saw(id,kn);step('p-'+id,kn)}wload('person',id,nm(id));live('person',id,person,d=>{const n=nm(id,d.n);if(n)saw(id,n);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
- if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=rec(id);wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
+ if(k==='r'&&UU.test(id)){curAl=[];wload('album',id);live('album',id,(i,d)=>luvIn(album(i,d),i!==LUV.i&&d?.c.some(c=>c[0]===NUJA)),d=>{curAl=d.c;for(const [i] of d.c)if(!qid(i)&&!qaOf[i])L.peek('p-'+i).then(p=>{if(p?.qa){qaOf[i]=p.qa;redraw?.()}});const by=d.c.map(c=>c[1]+c[2]).join('');step('r-'+id,d.t);if(d.y){st.al[id]={t:d.t,by,y:d.y};reg({...st.al[id],i:id});if(st.path.at(-1)!==id)st.path.push(id)}save();document.title=`${d.t} — ${by}`;if(wkk&&!wkk.name){wkk.name=by+' '+d.t;wput()}});nav(k,t);return}
+ if(k==='p'&&UU.test(id)){lk=null;const kn=nm(id,seenN[id]);if(kn){saw(id,kn);step('p-'+id,kn)}wload('person',id,nm(id));live('person',id,(i,d)=>luvIn(person(i,d),i===NUJA),d=>{const n=nm(id,d.n);if(n)saw(id,n);step('p-'+id,n);document.title=n;if(wkk&&!wkk.name){wkk.name=n;wput()}});lgo(id);nav(k,nm(id)||t);return}
+ if(k==='r'&&R[id]){if(st.path.at(-1)!==id)st.path.push(id);step('r-'+id,R[id].t);app.innerHTML=luvIn(rec(id),R[id].people.some(p=>pid(p.n)===NUJA)||(R[id].c||[]).some(c=>c[0]===NUJA));wload('album',R[id].mb,R[id].by+' '+R[id].t);t=`${R[id].t} — ${R[id].by}`}
  else if(k==='share'){app.innerHTML=share();t='Qobuzのリンクを登録する'}
  else if(k==='find'){app.innerHTML=find();if(fv){const y=fvY;fvY=0;scrollTo(0,y);$('#fq').dispatchEvent(new Event('input',{bubbles:true}))}}
  else if(k==='t'&&id==='mine'){app.innerHTML=mine();t='あなた専用の特集';mineLoad()}
- else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=f.dl?disc(f):f.nu?nuPage(f,{qlink,qid,E,alOf,aq,recOf,qurl,qgo,qAlbum,qFind,olink,cov,moreT}):feat(f);t=f.t}
+ else if(k==='t'&&FEAT.some(f=>f.id===id)){const f=FEAT.find(x=>x.id===id);app.innerHTML=f.dl?disc(f):f.nu?nuPage(f,{qlink,qid,E,alOf,aq,recOf,qurl,qgo,qAlbum,qFind,olink,cov,moreT}):luvIn(feat(f),LUVF.has(f.id));t=f.t}
  else if(k==='t'&&C.tours.some(x=>x.id===id)){app.innerHTML=tour(id);t=C.tours.find(x=>x.id===id).t}
  else if(k==='read'){if(TV[id]&&tvB<0){tvk='';tvMix();tvO=[TV[id],...tvO.filter(t=>t!==TV[id])];if(tvn===+id)tvn=TV.indexOf(tvO[1]);tvB=+id}app.innerHTML=read();t='豆知識';const d=tvB>=0&&document.querySelector(`.tc[data-i="${tvB}"]`);tvB=-1;if(d)d.open=true}
  else if(k==='books'){if(id)bkk='';app.innerHTML=books();t='本棚'}

@@ -209,3 +209,5 @@ html:has(#app .rt [aria-current]){overscroll-behavior-x:none}
 
 .dk{display:flex;flex-wrap:wrap;gap:4px 6px;margin:4px 0}.dk i{font:700 12px/1.5 var(--la);padding:1px 7px;border:1px solid currentColor}.dk .lv{background:#15130f;color:#fff;border-color:#15130f}
 .qac{margin-top:8px}.qac:empty{display:none}#qask{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;max-width:460px;margin:auto;padding:14px 16px;background:#fff;color:#15130f;border:2px solid #15130f}#qask p{margin:0 0 10px;font-weight:700;line-height:1.6;overflow-wrap:anywhere}#qask div{display:flex;gap:10px;flex-wrap:wrap}.qnl{list-style:none;padding:0;margin:16px 0}.qnl li{padding:9px 0;border-bottom:1px solid #15130f33}.qnl .sub{display:block}
+/* Luv(sic) への小さな帯 */
+.lvs{padding-top:18px;padding-bottom:18px;border-bottom:1px solid #15130f33}.lvs .in{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:start}.lvt{font-size:17px;font-weight:700;line-height:1.4}.lvs .sub{margin-top:3px;line-height:1.6}.lvs .acts{margin-top:10px;align-items:center}.lvl{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
